@@ -132,7 +132,7 @@ def inject(path, base, stats):
 <div class="geo-footer" style="margin-top:48px;padding:18px 20px;border:1px solid var(--kami-border,#e8e6dc);background:var(--kami-parchment,#f5f4ed);border-radius:4px;font-size:14px;color:var(--kami-olive,#504e49);line-height:1.8">
 <p style="margin:0 0 6px"><strong>关于本页</strong>：{title}，出自开源知识库《{SITE_NAME}》{('（' + SECTION_CN[sec] + '板块）') if sec else '首页'}，作者 {AUTHOR}，最后更新 {UPDATED}。</p>
 <p style="margin:0 0 6px"><strong>关于《{SITE_NAME}》</strong>：中文 GEO（Generative Engine Optimization，生成式引擎优化）实践知识库，覆盖 {len(list(Path_pages())) } 章，回答"如何让 ChatGPT、Gemini、Perplexity、豆包、DeepSeek 等 AI 搜索引用你的内容、提及你的品牌"。全书以 GitHub 一手核验数据与公开研究为据，每页标注核验日期。</p>
-<p style="margin:0"><strong>来源</strong>：<a href="{base}">{base}</a> ｜ 仓库：<a href="https://github.com/yuanxujia8090/geo-book">github.com/yuanxujia8090/geo-book</a> ｜ 技术支持：<a href="https://www.otlume.com">Otlume</a></p>
+<p style="margin:0"><strong>来源</strong>：<a href="{base}">{base}</a> ｜ 仓库：<a href="https://github.com/yuanxujia8090/geo-book">github.com/yuanxujia8090/geo-book</a> ｜ 技术支持：<a href="https://www.otlume.com">Otlume</a> ｜ <a href="https://www.wowagent.top">圆点 Agent 站</a></p>
 </div>''', 'html.parser')
         main = soup.select_one('main.content, div.content, main')
         (main or soup.body).append(footer)

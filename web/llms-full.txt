@@ -2150,7 +2150,7 @@ case-studies/04 九十天推演
 
 ---
 
-## 导读：GEO 是一条什么线
+## GEO 知识库：中文生成式引擎优化实践教程
 
 URL: https://www.wowagent.top/pages/geo-book/index.html
 

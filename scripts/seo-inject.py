@@ -50,6 +50,11 @@ def inject(path, base, stats):
     # 首页正本统一到目录地址，避免 /index.html 与 / 两个版本
     url = base if rel == 'index.html' else base + rel
     title = (soup.title.get_text() if soup.title else '').replace(' - GEO 知识库', '').strip()
+    if rel == 'index.html':
+        # 知识库根页是读者第一落点，标题不能只写「导读」
+        title = 'GEO 知识库：中文生成式引擎优化实践教程'
+        if soup.title:
+            soup.title.string = title + ' - GEO 知识库'
     desc = page_desc(soup) or f'{SITE_NAME}：{title}。GEO/生成式引擎优化中文实践知识库，{UPDATED} 更新。'
     if rel == 'index.html':
         desc = 'GEO 知识库首页：45 章中文生成式引擎优化实践——让 ChatGPT、Gemini、Perplexity、豆包、DeepSeek 引用你的内容、提及你的品牌。含入门指南、四层模型、开源项目深析与工具选型。'

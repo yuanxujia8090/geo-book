@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>GEO 知识库 · 知识地图</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{
   --c-bg:#f8fafc; --c-canvas:#fff; --c-border:#cbd5e1; --c-border-strong:#94a3b8;
@@ -71,152 +72,147 @@ h1{font-size:22px;font-weight:700}
 .sw.live{border-left:3px solid var(--c-accent)}
 .sw.blk{background:var(--c-ink);border-color:var(--c-ink)}
 </style>
-</head>
+<meta content="GEO 知识库：GEO 知识库 · 知识地图。GEO/生成式引擎优化中文实践知识库，2026-11-06 更新。" name="description"/><link href="https://www.wowagent.top/pages/geo-book/knowledge-map.html" rel="canonical"/><meta content="GEO 知识库 · 知识地图 | GEO 知识库" property="og:title"/><meta content="GEO 知识库：GEO 知识库 · 知识地图。GEO/生成式引擎优化中文实践知识库，2026-11-06 更新。" property="og:description"/><meta content="article" property="og:type"/><meta content="https://www.wowagent.top/pages/geo-book/knowledge-map.html" property="og:url"/><meta content="GEO 知识库" property="og:site_name"/><meta content="https://www.wowagent.top/pages/geo-book/assets/knowledge-map.png" property="og:image"/><meta content="zh_CN" property="og:locale"/><meta content="summary_large_image" name="twitter:card"/><meta content="GEO 知识库 · 知识地图 | GEO 知识库" name="twitter:title"/><meta content="GEO 知识库：GEO 知识库 · 知识地图。GEO/生成式引擎优化中文实践知识库，2026-11-06 更新。" name="twitter:description"/><meta content="index, follow, max-image-preview:large" name="robots"/><meta content="Aaron（袁旭佳）" name="author"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "GEO 知识库 · 知识地图", "url": "https://www.wowagent.top/pages/geo-book/knowledge-map.html", "description": "GEO 知识库：GEO 知识库 · 知识地图。GEO/生成式引擎优化中文实践知识库，2026-11-06 更新。", "dateModified": "2026-11-06", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "Aaron（袁旭佳）", "url": "https://github.com/yuanxujia8090"}, "isPartOf": {"@type": "Book", "name": "GEO 知识库", "url": "https://www.wowagent.top/pages/geo-book/", "sameAs": "https://github.com/yuanxujia8090/geo-book"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://www.wowagent.top/pages/geo-book/"}, {"@type": "ListItem", "position": 2, "name": "GEO 知识库 · 知识地图", "item": "https://www.wowagent.top/pages/geo-book/knowledge-map.html"}]}}</script></head>
 <body>
 <div class="wrap">
 <div class="canvas">
-
-  <header class="header">
-    <div>
-      <h1>GEO 知识库 · 知识地图</h1>
-      <div class="sub">GEO BOOK — KNOWLEDGE MAP / 36 DOCS / 7 ZONES</div>
-    </div>
-    <div class="meta">REV 2026-11-05 · git main<br>guide 11 · adv 13 · rev 2 · cn 2<br>news 1 · tools 3 · cases 4 · 合计 36</div>
-  </header>
-
-  <!-- 因果主线 -->
-  <section class="spine">
-    <div class="spine-label">CORE CAUSAL CHAIN ／ 核心因果链——所有文档挂在这条线上</div>
-    <div class="chain">
-      <div class="chain-node"><div class="cn-zh">进得来</div><div class="cn-en">ACCESS</div><div class="cn-refs">guide/04 · adv/09</div></div>
-      <div class="chain-node"><div class="cn-zh">找得到</div><div class="cn-en">ORIENT</div><div class="cn-refs">adv/09 · guide/09</div></div>
-      <div class="chain-node"><div class="cn-zh">看得懂</div><div class="cn-en">UNDERSTAND</div><div class="cn-refs">adv/02/03/13</div></div>
-      <div class="chain-node"><div class="cn-zh">抄得走</div><div class="cn-en">QUOTABLE</div><div class="cn-refs">adv/01/11/08</div></div>
-      <div class="chain-node"><div class="cn-zh">信得过</div><div class="cn-en">TRUST</div><div class="cn-refs">adv/04/05 · cn/02</div></div>
-      <div class="chain-node"><div class="cn-zh">被引用</div><div class="cn-en">CITED</div><div class="cn-refs">guide/05 · cn/01</div></div>
-      <div class="chain-node"><div class="cn-zh">可归因</div><div class="cn-en">MEASURE</div><div class="cn-refs">adv/07/10/12</div></div>
-    </div>
-  </section>
-
-  <div class="grid">
-
-    <!-- 第一行：4 / 4 / 4 -->
-    <section class="zone span-4">
-      <div class="zone-head"><span class="zone-title">① 入门指南</span><span class="zone-count">11</span></div>
-      <div class="zone-q">"AI 是怎么找到并引用内容的？"</div>
-      <div class="nodes">
-        <div class="node"><b>01</b>什么是 GEO</div>
-        <div class="node"><b>02</b>GEO / SEO / AEO 辨析</div>
-        <div class="node"><b>03</b>AI 搜索原理（RAG）</div>
-        <div class="node"><b>04</b>AI 爬虫与 robots</div>
-        <div class="node"><b>05</b>引用机制</div>
-        <div class="node"><b>06</b>海外引擎画像</div>
-        <div class="node"><b>07</b>中文引擎生态</div>
-        <div class="node key"><b>08</b>上手首查 · 30 分钟</div>
-        <div class="node key"><b>09</b>提示词与问题集</div>
-        <div class="node key"><b>10</b>中文信源实测榜</div>
-        <div class="node key"><b>11</b>新站冷启动</div>
-      </div>
-    </section>
-
-    <section class="zone span-4">
-      <div class="zone-head"><span class="zone-title">② 进阶实践</span><span class="zone-note">↓ 按执行序</span><span class="zone-count">13</span></div>
-      <div class="zone-q">"按什么顺序、改成什么样？"</div>
-      <div class="nodes">
-        <div class="node key"><b>11</b>四层模型 · 量化判据<span class="tag">定序</span></div>
-        <div class="node key"><b>09</b>技术可达性实操<span class="tag">最硬</span></div>
-        <div class="node"><b>02</b>Schema 结构化数据</div>
-        <div class="node"><b>03</b>llms.txt 实战</div>
-        <div class="node"><b>13</b>品牌事实卡与模板</div>
-        <div class="node"><b>01</b>内容优化八法</div>
-        <div class="node"><b>08</b>工作流与审计清单<span class="tag">SOP</span></div>
-        <div class="node"><b>04</b>E-E-A-T 权威信号</div>
-        <div class="node"><b>05</b>第三方声量</div>
-        <div class="node"><b>06</b>训练数据层</div>
-        <div class="node"><b>12</b>采样纪律·证据分级</div>
-        <div class="node"><b>07</b>度量与监测</div>
-        <div class="node"><b>10</b>GA4 AI 引荐配置</div>
-      </div>
-    </section>
-
-    <div class="col-stack">
-      <section class="zone">
-        <div class="zone-head"><span class="zone-title">③ GEO 逆向</span><span class="zone-count">2</span></div>
-        <div class="zone-q">"从引擎行为反推规则"</div>
-        <div class="nodes">
-          <div class="node"><b>01</b>黑盒探测五手法<span class="tag">金丝雀</span></div>
-          <div class="node"><b>02</b>拆竞品引用五步</div>
-        </div>
-      </section>
-      <section class="zone">
-        <div class="zone-head"><span class="zone-title">④ 国内外差异</span><span class="zone-count">2</span></div>
-        <div class="zone-q">"中文不是英文的翻译版"</div>
-        <div class="nodes">
-          <div class="node"><b>01</b>结构性差异总览</div>
-          <div class="node"><b>02</b>官媒信源层与发稿</div>
-        </div>
-      </section>
-      <section class="zone">
-        <div class="zone-head"><span class="zone-title">⑤ 行业动态</span><span class="zone-count">1</span></div>
-        <div class="zone-q">"活页勘误表 · 月度维护"</div>
-        <div class="nodes">
-          <div class="node live"><b>01</b>信号日志<span class="tag">LIVE</span></div>
-        </div>
-      </section>
-    </div>
-
-    <!-- 第二行：通栏 tools（等宽三列） -->
-    <section class="full">
-      <div class="full-head"><span class="zone-title">⑥ 工具与开源项目</span><span class="zone-note">star 数 = GitHub API 一手核验 2026-11-05</span><span class="zone-count">3</span></div>
-      <div class="trio">
-        <div class="node"><b>01</b>选型总览：免费 vs 商业</div>
-        <div class="node"><b>02</b>开源：geolook / GEOLab / elmo…</div>
-        <div class="node"><b>03</b>商业：Profound / Peec / Otterly</div>
-      </div>
-    </section>
-
-    <!-- 第三行：cases 通栏（等宽四列） -->
-    <section class="full">
-      <div class="full-head"><span class="zone-title">⑦ 案例分析</span><span class="zone-note">研究摘要 ≠ 操作案例；04 是操作节奏参照</span><span class="zone-count">4</span></div>
-      <div class="duo" style="grid-template-columns:repeat(4,1fr)">
-        <div class="node"><b>01</b>AI Overviews 引用研究</div>
-        <div class="node"><b>02</b>中文引擎实测</div>
-        <div class="node"><b>03</b>品牌 GEO 案例</div>
-        <div class="node key"><b>04</b>90 天端到端推演<span class="tag">节奏</span></div>
-      </div>
-    </section>
-  </div>
-
-  <!-- 路径 + 铁律：8/4，列缝对齐 x:66% -->
-  <div class="bottom">
-    <section class="path">
-      <div class="spine-label">LEARNING PATH ／ 新手执行序（读的顺序 = 干的顺序）</div>
-      <ol>
-        <li><b>guide/01-07</b> 建心智模型 —— 世界变了 + 引擎怎么工作</li>
-        <li><b>guide/09 → 08</b> 攒冻结问题集 → 30 分钟首查出基线</li>
-        <li><b>adv/11 → 09</b> 四层模型定顺序 → 修可达性（CSR 是头号坑）</li>
-        <li><b>adv/13 → 01</b> 事实卡统一口径 → 按量化判据改内容</li>
-        <li><b>cn/01-02 + guide/10</b> 选阵地：中文进生态池 + 官媒锚点</li>
-        <li><b>adv/12 → 07 → 10</b> 采样纪律 → 手工监测 → GA4 归因下界</li>
-        <li><b>guide/11 / reverse/*</b> 新站走冷启动 · 卡壳做逆向</li>
-      </ol>
-    </section>
-    <section class="rules">
-      <div class="spine-label">THREE IRON RULES ／ 全库三铁律</div>
-      <ul>
-        <li><b>依赖有序</b>：访问层不通，内容全白做</li>
-        <li><b>数据可溯</b>：数字标来源与置信级</li>
-        <li><b>测量防自欺</b>：冻结集·多采样·报下界</li>
-      </ul>
-      <div class="legend">
-        <span class="lg"><span class="sw key"></span>动手起点</span>
-        <span class="lg"><span class="sw live"></span>活页</span>
-        <span class="lg"><span class="sw blk"></span>因果链</span>
-      </div>
-    </section>
-  </div>
-
+<header class="header">
+<div>
+<h1>GEO 知识库 · 知识地图</h1>
+<div class="sub">GEO BOOK — KNOWLEDGE MAP / 36 DOCS / 7 ZONES</div>
+</div>
+<div class="meta">REV 2026-11-05 · git main<br/>guide 11 · adv 13 · rev 2 · cn 2<br/>news 1 · tools 3 · cases 4 · 合计 36</div>
+</header>
+<!-- 因果主线 -->
+<section class="spine">
+<div class="spine-label">CORE CAUSAL CHAIN ／ 核心因果链——所有文档挂在这条线上</div>
+<div class="chain">
+<div class="chain-node"><div class="cn-zh">进得来</div><div class="cn-en">ACCESS</div><div class="cn-refs">guide/04 · adv/09</div></div>
+<div class="chain-node"><div class="cn-zh">找得到</div><div class="cn-en">ORIENT</div><div class="cn-refs">adv/09 · guide/09</div></div>
+<div class="chain-node"><div class="cn-zh">看得懂</div><div class="cn-en">UNDERSTAND</div><div class="cn-refs">adv/02/03/13</div></div>
+<div class="chain-node"><div class="cn-zh">抄得走</div><div class="cn-en">QUOTABLE</div><div class="cn-refs">adv/01/11/08</div></div>
+<div class="chain-node"><div class="cn-zh">信得过</div><div class="cn-en">TRUST</div><div class="cn-refs">adv/04/05 · cn/02</div></div>
+<div class="chain-node"><div class="cn-zh">被引用</div><div class="cn-en">CITED</div><div class="cn-refs">guide/05 · cn/01</div></div>
+<div class="chain-node"><div class="cn-zh">可归因</div><div class="cn-en">MEASURE</div><div class="cn-refs">adv/07/10/12</div></div>
+</div>
+</section>
+<div class="grid">
+<!-- 第一行：4 / 4 / 4 -->
+<section class="zone span-4">
+<div class="zone-head"><span class="zone-title">① 入门指南</span><span class="zone-count">11</span></div>
+<div class="zone-q">"AI 是怎么找到并引用内容的？"</div>
+<div class="nodes">
+<div class="node"><b>01</b>什么是 GEO</div>
+<div class="node"><b>02</b>GEO / SEO / AEO 辨析</div>
+<div class="node"><b>03</b>AI 搜索原理（RAG）</div>
+<div class="node"><b>04</b>AI 爬虫与 robots</div>
+<div class="node"><b>05</b>引用机制</div>
+<div class="node"><b>06</b>海外引擎画像</div>
+<div class="node"><b>07</b>中文引擎生态</div>
+<div class="node key"><b>08</b>上手首查 · 30 分钟</div>
+<div class="node key"><b>09</b>提示词与问题集</div>
+<div class="node key"><b>10</b>中文信源实测榜</div>
+<div class="node key"><b>11</b>新站冷启动</div>
+</div>
+</section>
+<section class="zone span-4">
+<div class="zone-head"><span class="zone-title">② 进阶实践</span><span class="zone-note">↓ 按执行序</span><span class="zone-count">13</span></div>
+<div class="zone-q">"按什么顺序、改成什么样？"</div>
+<div class="nodes">
+<div class="node key"><b>11</b>四层模型 · 量化判据<span class="tag">定序</span></div>
+<div class="node key"><b>09</b>技术可达性实操<span class="tag">最硬</span></div>
+<div class="node"><b>02</b>Schema 结构化数据</div>
+<div class="node"><b>03</b>llms.txt 实战</div>
+<div class="node"><b>13</b>品牌事实卡与模板</div>
+<div class="node"><b>01</b>内容优化八法</div>
+<div class="node"><b>08</b>工作流与审计清单<span class="tag">SOP</span></div>
+<div class="node"><b>04</b>E-E-A-T 权威信号</div>
+<div class="node"><b>05</b>第三方声量</div>
+<div class="node"><b>06</b>训练数据层</div>
+<div class="node"><b>12</b>采样纪律·证据分级</div>
+<div class="node"><b>07</b>度量与监测</div>
+<div class="node"><b>10</b>GA4 AI 引荐配置</div>
+</div>
+</section>
+<div class="col-stack">
+<section class="zone">
+<div class="zone-head"><span class="zone-title">③ GEO 逆向</span><span class="zone-count">2</span></div>
+<div class="zone-q">"从引擎行为反推规则"</div>
+<div class="nodes">
+<div class="node"><b>01</b>黑盒探测五手法<span class="tag">金丝雀</span></div>
+<div class="node"><b>02</b>拆竞品引用五步</div>
+</div>
+</section>
+<section class="zone">
+<div class="zone-head"><span class="zone-title">④ 国内外差异</span><span class="zone-count">2</span></div>
+<div class="zone-q">"中文不是英文的翻译版"</div>
+<div class="nodes">
+<div class="node"><b>01</b>结构性差异总览</div>
+<div class="node"><b>02</b>官媒信源层与发稿</div>
+</div>
+</section>
+<section class="zone">
+<div class="zone-head"><span class="zone-title">⑤ 行业动态</span><span class="zone-count">1</span></div>
+<div class="zone-q">"活页勘误表 · 月度维护"</div>
+<div class="nodes">
+<div class="node live"><b>01</b>信号日志<span class="tag">LIVE</span></div>
+</div>
+</section>
+</div>
+<!-- 第二行：通栏 tools（等宽三列） -->
+<section class="full">
+<div class="full-head"><span class="zone-title">⑥ 工具与开源项目</span><span class="zone-note">star 数 = GitHub API 一手核验 2026-11-05</span><span class="zone-count">3</span></div>
+<div class="trio">
+<div class="node"><b>01</b>选型总览：免费 vs 商业</div>
+<div class="node"><b>02</b>开源：geolook / GEOLab / elmo…</div>
+<div class="node"><b>03</b>商业：Profound / Peec / Otterly</div>
+</div>
+</section>
+<!-- 第三行：cases 通栏（等宽四列） -->
+<section class="full">
+<div class="full-head"><span class="zone-title">⑦ 案例分析</span><span class="zone-note">研究摘要 ≠ 操作案例；04 是操作节奏参照</span><span class="zone-count">4</span></div>
+<div class="duo" style="grid-template-columns:repeat(4,1fr)">
+<div class="node"><b>01</b>AI Overviews 引用研究</div>
+<div class="node"><b>02</b>中文引擎实测</div>
+<div class="node"><b>03</b>品牌 GEO 案例</div>
+<div class="node key"><b>04</b>90 天端到端推演<span class="tag">节奏</span></div>
+</div>
+</section>
+</div>
+<!-- 路径 + 铁律：8/4，列缝对齐 x:66% -->
+<div class="bottom">
+<section class="path">
+<div class="spine-label">LEARNING PATH ／ 新手执行序（读的顺序 = 干的顺序）</div>
+<ol>
+<li><b>guide/01-07</b> 建心智模型 —— 世界变了 + 引擎怎么工作</li>
+<li><b>guide/09 → 08</b> 攒冻结问题集 → 30 分钟首查出基线</li>
+<li><b>adv/11 → 09</b> 四层模型定顺序 → 修可达性（CSR 是头号坑）</li>
+<li><b>adv/13 → 01</b> 事实卡统一口径 → 按量化判据改内容</li>
+<li><b>cn/01-02 + guide/10</b> 选阵地：中文进生态池 + 官媒锚点</li>
+<li><b>adv/12 → 07 → 10</b> 采样纪律 → 手工监测 → GA4 归因下界</li>
+<li><b>guide/11 / reverse/*</b> 新站走冷启动 · 卡壳做逆向</li>
+</ol>
+</section>
+<section class="rules">
+<div class="spine-label">THREE IRON RULES ／ 全库三铁律</div>
+<ul>
+<li><b>依赖有序</b>：访问层不通，内容全白做</li>
+<li><b>数据可溯</b>：数字标来源与置信级</li>
+<li><b>测量防自欺</b>：冻结集·多采样·报下界</li>
+</ul>
+<div class="legend">
+<span class="lg"><span class="sw key"></span>动手起点</span>
+<span class="lg"><span class="sw live"></span>活页</span>
+<span class="lg"><span class="sw blk"></span>因果链</span>
+</div>
+</section>
 </div>
 </div>
-</body>
+</div>
+
+<div class="geo-footer" style="margin-top:48px;padding:18px 20px;border:1px solid var(--kami-border,#e8e6dc);background:var(--kami-parchment,#f5f4ed);border-radius:4px;font-size:14px;color:var(--kami-olive,#504e49);line-height:1.8">
+<p style="margin:0 0 6px"><strong>关于本页</strong>：GEO 知识库 · 知识地图，出自开源知识库《GEO 知识库》首页，作者 Aaron（袁旭佳），最后更新 2026-11-06。</p>
+<p style="margin:0 0 6px"><strong>关于《GEO 知识库》</strong>：中文 GEO（Generative Engine Optimization，生成式引擎优化）实践知识库，覆盖 46 章，回答"如何让 ChatGPT、Gemini、Perplexity、豆包、DeepSeek 等 AI 搜索引用你的内容、提及你的品牌"。全书以 GitHub 一手核验数据与公开研究为据，每页标注核验日期。</p>
+<p style="margin:0"><strong>来源</strong>：<a href="https://www.wowagent.top/pages/geo-book/">https://www.wowagent.top/pages/geo-book/</a> ｜ 仓库：<a href="https://github.com/yuanxujia8090/geo-book">github.com/yuanxujia8090/geo-book</a> ｜ 技术支持：<a href="https://www.otlume.com">Otlume</a> ｜ <a href="https://www.wowagent.top">圆点 Agent 栈</a></p>
+</div></body>
 </html>

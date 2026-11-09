@@ -21,5 +21,5 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://yuanxujia8090.github.io/geo-book/sitemap.xml
-Sitemap: https://yuanxujia8090.github.io/geo-book/sitemap-news.xml
+Sitemap: https://www.wowagent.top/pages/geo-book/sitemap.xml
+Sitemap: https://www.wowagent.top/pages/geo-book/sitemap-news.xml

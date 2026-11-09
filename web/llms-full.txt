@@ -1,6 +1,6 @@
 # GEO 知识库（全文版）
 
-> 更新时间 2026-11-06。来源 <https://yuanxujia8090.github.io/geo-book/>，仓库 <https://github.com/yuanxujia8090/geo-book>。作者 Aaron（袁旭佳）。
+> 更新时间 2026-11-06。来源 <https://www.wowagent.top/pages/geo-book/>，仓库 <https://github.com/yuanxujia8090/geo-book>。作者 Aaron（袁旭佳）。
 
 
 
@@ -8,7 +8,7 @@
 
 ## 导读：GEO 是一条什么线
 
-URL: https://yuanxujia8090.github.io/geo-book/WALKTHROUGH.html
+URL: https://www.wowagent.top/pages/geo-book/WALKTHROUGH.html
 
 零基础先读这一篇。读完知道整个库在讲什么、按什么顺序读、每篇解决什么。
 现在的人有问题不问百度了，问 AI。
@@ -132,7 +132,7 @@ case-studies/04 九十天实战推演
 
 ## GEO 内容优化：让 AI 想引用的写法
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/01-content-optimization.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/01-content-optimization.html
 
 内容可引用性（quotability）是 GEO 的第一杠杆。这一篇给可直接套用的写作规范。
 AI 引用的是
@@ -203,7 +203,7 @@ Backlinko GEO 指南：https://backlinko.com/generative-engine-optimization-geo
 
 ## 结构化数据与 Schema
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/02-schema-structured-data.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/02-schema-structured-data.html
 
 JSON-LD 是给机器的“标准答案卡“：把实体、关系、答案用标准词汇表声明出来。
 LLM 检索管线解析 JSON-LD 比解析渲染后的 HTML 准确得多：实体（Organization、Person）、问答（Q&A）、步骤（HowTo）直接是机器可读三元组。
@@ -274,7 +274,7 @@ llms.txt 实战
 
 ## llms.txt 实战
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/03-llms-txt.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/03-llms-txt.html
 
 给 LLM 的一张“网站导览图“：提案是什么、支持现状如何、怎么生成。
 提出者
@@ -336,7 +336,7 @@ E-E-A-T 与权威信号
 
 ## E-E-A-T 与权威信号
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/04-eeat-authority.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/04-eeat-authority.html
 
 AI 判断“这个来源值不值得引用“的信号体系。
 E-E-A-T = Experience（经验）、Expertise（专业）、Authoritativeness（权威性）、Trustworthiness（可信度），Google 质量评估框架（Search Quality Rater Guidelines），2022 年加入首个 E。2026 年的 agentic GEO 研究（Agent2UCB，arXiv:2608.29063）明确把 E-E-A-T 式可信度检查纳入自动优化循环——说明这框架已被 AI 系统采纳为可计算信号。
@@ -371,7 +371,7 @@ llms.txt 实战
 
 ## 第三方声量建设
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/05-third-party-presence.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/05-third-party-presence.html
 
 AI 交叉验证你的品牌时，看的是别人怎么说你。
 训练数据层面
@@ -425,7 +425,7 @@ E-E-A-T 与权威信号
 
 ## 进入 LLM 训练数据（长期层）
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/06-training-data-visibility.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/06-training-data-visibility.html
 
 检索层见效快，训练数据层是护城河。品牌“被 AI 记住“是季度到年的慢变量。
 AI 提到你时来自两层之一（subscribepr.com 框架）：
@@ -480,7 +480,7 @@ GEO 度量与监测
 
 ## GEO 度量与监测
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/07-measurement.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/07-measurement.html
 
 不能测量就不能优化。这一篇定义 GEO 的核心指标与监测方法。
 指标
@@ -563,7 +563,7 @@ Semrush AI 工具盘点：https://www.semrush.com/blog/best-ai-visibility-tools/
 
 ## GEO 工作流与审计清单
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/08-workflow-checklist.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/08-workflow-checklist.html
 
 把前面所有知识串成一套可复制的执行流程：诊断 → 优化 → 监测 → 迭代。
 Phase 1 诊断(1周) → Phase 2 地基修复(1-2周) → Phase 3 内容与声量(持续) → Phase 4 监测迭代(每周)
@@ -680,7 +680,7 @@ GEO 度量与监测
 
 ## 技术可达性实操：让爬虫真正拿到内容
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/09-technical-accessibility.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/09-technical-accessibility.html
 
 robots.txt 放行只是“允许进门“，这一篇解决“门开了但屋里没东西“——JS 渲染、验证、提交索引。
 多数 AI 爬虫不执行 JavaScript
@@ -760,7 +760,7 @@ GA4 AI 引荐流量配置
 
 ## GA4 配置 AI 引荐流量
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/10-ga4-ai-referral.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/10-ga4-ai-referral.html
 
 把“AI 带来的访客“从普通流量里剥出来单独看——这是老板唯一愿意听的 GEO 证据。
 GA4 记录 AI 引荐的条件：用户浏览器携带 referrer（如 chatgpt.com）或 AI 平台给链接加了 UTM。
@@ -802,7 +802,7 @@ GA4 识别不到的部分：https://wandered.io/guides/track-ai-traffic-google-a
 
 ## 四层依赖模型与量化判据
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/11-four-layer-model.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/11-four-layer-model.html
 
 六维评分回答“哪里差“，四层模型回答“先修哪个“。附全库最硬的量化阈值。
 访问 Access → 定向 Orientation → 理解 Understanding → 可引用 Quotability
@@ -901,7 +901,7 @@ GA4 AI 引荐流量配置
 
 ## 采样纪律与证据分级
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/12-sampling-discipline.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/12-sampling-discipline.html
 
 采样不严谨，所有 GEO 数据都是噪音。这一篇是防自欺的操作规程。
 等级
@@ -995,7 +995,7 @@ sandbox.sh
 
 ## 品牌事实卡与内容模板
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/13-brand-facts-templates.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/13-brand-facts-templates.html
 
 事实卡是所有 GEO 资产的单一事实源；内容模板让每块都能被单独摘走。
 llms.txt、JSON-LD、内容草稿全部从这张卡生成——口径统一从源头开始。存
@@ -1068,7 +1068,7 @@ GEO 逆向（一）：黑盒里探规则
 
 ## 引擎偏好规则与内容重写
 
-URL: https://yuanxujia8090.github.io/geo-book/advanced/14-preference-rules-rewriting.html
+URL: https://www.wowagent.top/pages/geo-book/advanced/14-preference-rules-rewriting.html
 
 前述内容优化（
 advanced/01
@@ -1144,7 +1144,7 @@ news/01
 
 ## 案例 1：AI Overviews 引用行为研究
 
-URL: https://yuanxujia8090.github.io/geo-book/case-studies/01-ai-overview-studies.html
+URL: https://www.wowagent.top/pages/geo-book/case-studies/01-ai-overview-studies.html
 
 三组独立数据研究，说明 AI Overviews 的引用规律与优化空间。
 方法：分析 100 条 Google AI Overview 引用，定位被引片段在源页面内的位置。
@@ -1173,7 +1173,7 @@ URL: https://yuanxujia8090.github.io/geo-book/case-studies/01-ai-overview-studie
 
 ## 案例 2：中文引擎实测
 
-URL: https://yuanxujia8090.github.io/geo-book/case-studies/02-cn-engine-tests.html
+URL: https://www.wowagent.top/pages/geo-book/case-studies/02-cn-engine-tests.html
 
 国产六大引擎引用行为的一手实测数据与研究方法。
 方法
@@ -1209,7 +1209,7 @@ AI Overviews 引用研究
 
 ## 案例 3：品牌 GEO 案例与效应
 
-URL: https://yuanxujia8090.github.io/geo-book/case-studies/03-brand-cases.html
+URL: https://www.wowagent.top/pages/geo-book/case-studies/03-brand-cases.html
 
 品牌层面可借鉴的 GEO 效应数据与打法。
 数据：有详细 Wikipedia 词条的品牌获得 AI 提及是无词条品牌的
@@ -1240,7 +1240,7 @@ B2B 品牌在 Reddit 垂直子版块的真实讨论被 AI 大量检索引用。
 
 ## 案例 4：端到端 90 天 GEO 实战（虚拟推演）
 
-URL: https://yuanxujia8090.github.io/geo-book/case-studies/04-end-to-end-90days.html
+URL: https://www.wowagent.top/pages/geo-book/case-studies/04-end-to-end-90days.html
 
 一个虚构但按真实方法论推演的完整案例：从零到被引用，每步对应本库哪一篇。
 性质声明
@@ -1326,7 +1326,7 @@ GA4 AI 引荐配置
 
 ## 国内外 GEO 结构性差异总览
 
-URL: https://yuanxujia8090.github.io/geo-book/cn-vs-global/01-structural-differences.html
+URL: https://www.wowagent.top/pages/geo-book/cn-vs-global/01-structural-differences.html
 
 中文 GEO 不是英文 GEO 的翻译版。信源、阵地、规则全不同，一套打法不能两地用。
 维度
@@ -1410,7 +1410,7 @@ DeepSeek 试验田（中立）+ 字节系铺量
 
 ## 中国官媒信源层与发稿打法
 
-URL: https://yuanxujia8090.github.io/geo-book/cn-vs-global/02-cn-official-media.html
+URL: https://www.wowagent.top/pages/geo-book/cn-vs-global/02-cn-official-media.html
 
 中文引擎给官方媒体内容的引用权重，是海外没有的独特层。这一篇讲清它是什么、怎么合规地用。
 本节因 2026-11-03 X 帖
@@ -1462,7 +1462,7 @@ CN-GEO 实测信源分布：
 
 ## 什么是 GEO（Generative Engine Optimization）
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/01-what-is-geo.html
+URL: https://www.wowagent.top/pages/geo-book/guide/01-what-is-geo.html
 
 生成式引擎优化：让 AI 搜索引擎在生成答案时引用、提及你的内容。
 GEO 是通过组织、结构化、增强内容，使生成式引擎（Generative Engine，简称 GE，即基于大语言模型的搜索/问答引擎）在回答用户问题时更愿意检索、信任并引用你的内容的优化实践。
@@ -1508,7 +1508,7 @@ GEO vs SEO vs AEO
 
 ## GEO vs SEO vs AEO
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/02-geo-vs-seo-vs-aeo.html
+URL: https://www.wowagent.top/pages/geo-book/guide/02-geo-vs-seo-vs-aeo.html
 
 三个概念优化的是同一条链路上的不同环节，不是互相替代关系。
 维度
@@ -1563,7 +1563,7 @@ AI 搜索的工作原理
 
 ## AI 搜索的工作原理（RAG 入门）
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/03-how-ai-search-works.html
+URL: https://www.wowagent.top/pages/geo-book/guide/03-how-ai-search-works.html
 
 不理解 RAG，GEO 就是玄学。这一篇讲清 AI 引擎从查询到引用的完整管线。
 AI 搜索像开卷考试：
@@ -1614,7 +1614,7 @@ AI 爬虫与抓取
 
 ## AI 爬虫与抓取（robots.txt 决策）
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/04-ai-crawlers.html
+URL: https://www.wowagent.top/pages/geo-book/guide/04-ai-crawlers.html
 
 先让机器进得来，才谈得上被引用。这一篇认清主要 AI 爬虫并做出放行/拦截决策。
 爬虫
@@ -1721,7 +1721,7 @@ AI 引用机制
 
 ## AI 引用机制：引擎如何选中一个来源
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/05-how-ai-engines-cite.html
+URL: https://www.wowagent.top/pages/geo-book/guide/05-how-ai-engines-cite.html
 
 被检索到 ≠ 被引用。这一篇拆解从召回到 cite 的决策链。
 查询 → 召回候选(top 数十) → 可信度过滤 → 片段匹配 → 生成时决定 cite 谁
@@ -1776,7 +1776,7 @@ AI 爬虫与抓取
 
 ## 主流海外 AI 引擎画像
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/06-major-engines.html
+URL: https://www.wowagent.top/pages/geo-book/guide/06-major-engines.html
 
 每个引擎的信源偏好不同，GEO 策略要按引擎分轨。
 引擎
@@ -1829,7 +1829,7 @@ AI 引用机制
 
 ## 中文 AI 引擎生态
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/07-chinese-ai-engines.html
+URL: https://www.wowagent.top/pages/geo-book/guide/07-chinese-ai-engines.html
 
 中文用户的提问发生在另一个生态：豆包、DeepSeek、Kimi、元宝。信源逻辑与海外完全不同。
 引擎
@@ -1884,7 +1884,7 @@ Kimi
 
 ## 上手首查：30 分钟站点自检
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/08-first-audit.html
+URL: https://www.wowagent.top/pages/geo-book/guide/08-first-audit.html
 
 新手第一篇动手文：不装任何工具，30 分钟搞清楚“AI 现在能不能看到你“。
 读完这篇你能独立完成：查 AI 引擎对你的现状认知、验证页面可达性、记录基线数据。这是所有后续优化的起点。
@@ -1959,7 +1959,7 @@ ChatGPT 引文跟踪工作流：https://www.earlyseo.com/blogs/how-to-track-chat
 
 ## 提示词与问题集研究（Prompt Research）
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/09-prompt-research.html
+URL: https://www.wowagent.top/pages/geo-book/guide/09-prompt-research.html
 
 AI 时代的关键词研究 = 提示词研究。问题集选错了，后面全白做。
 传统 SEO 优化“关键词“，GEO 优化“提示词“：用户不再敲 3 个词，而是对 AI 说一整句甚至一段话（Semrush 定义：prompt research 追踪人们在 AI 工具里问什么、工具推荐了谁）。你的内容要匹配的是
@@ -2006,7 +2006,7 @@ Similarweb 分步方法：https://aisearch.similarweb.com/blog/prompt-research/
 
 ## 中文信源生态实测榜
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/10-cn-source-ranking.html
+URL: https://www.wowagent.top/pages/geo-book/guide/10-cn-source-ranking.html
 
 187,818 条中文 AI 引用记录实算：官网只占 1.37%。这一篇改变你的资源分配。
 CN-GEO 数据集 v2.0.1（2026-07-14 发布），187,818 条去重引用、19,190 条域名×平台记录、12 个平台终端。上游为开源数据集
@@ -2080,7 +2080,7 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 
 ## 新站冷启动：从零到第一次被引用
 
-URL: https://yuanxujia8090.github.io/geo-book/guide/11-cold-start.html
+URL: https://www.wowagent.top/pages/geo-book/guide/11-cold-start.html
 
 没有域名权重、没有外链、没有内容历史的新站，怎么拿到第一次 AI 引用。
 里程碑
@@ -2152,7 +2152,7 @@ case-studies/04 九十天推演
 
 ## 导读：GEO 是一条什么线
 
-URL: https://yuanxujia8090.github.io/geo-book/index.html
+URL: https://www.wowagent.top/pages/geo-book/index.html
 
 零基础先读这一篇。读完知道整个库在讲什么、按什么顺序读、每篇解决什么。
 现在的人有问题不问百度了，问 AI。
@@ -2274,9 +2274,164 @@ case-studies/04 九十天实战推演
 
 ---
 
+## GEO 知识库 · 知识地图
+
+URL: https://www.wowagent.top/pages/geo-book/knowledge-map.html
+
+CORE CAUSAL CHAIN ／ 核心因果链——所有文档挂在这条线上
+进得来
+ACCESS
+guide/04 · adv/09
+找得到
+ORIENT
+adv/09 · guide/09
+看得懂
+UNDERSTAND
+adv/02/03/13
+抄得走
+QUOTABLE
+adv/01/11/08
+信得过
+TRUST
+adv/04/05 · cn/02
+被引用
+CITED
+guide/05 · cn/01
+可归因
+MEASURE
+adv/07/10/12
+① 入门指南
+11
+"AI 是怎么找到并引用内容的？"
+01
+什么是 GEO
+02
+GEO / SEO / AEO 辨析
+03
+AI 搜索原理（RAG）
+04
+AI 爬虫与 robots
+05
+引用机制
+06
+海外引擎画像
+07
+中文引擎生态
+08
+上手首查 · 30 分钟
+09
+提示词与问题集
+10
+中文信源实测榜
+11
+新站冷启动
+② 进阶实践
+↓ 按执行序
+13
+"按什么顺序、改成什么样？"
+11
+四层模型 · 量化判据
+定序
+09
+技术可达性实操
+最硬
+02
+Schema 结构化数据
+03
+llms.txt 实战
+13
+品牌事实卡与模板
+01
+内容优化八法
+08
+工作流与审计清单
+SOP
+04
+E-E-A-T 权威信号
+05
+第三方声量
+06
+训练数据层
+12
+采样纪律·证据分级
+07
+度量与监测
+10
+GA4 AI 引荐配置
+③ GEO 逆向
+2
+"从引擎行为反推规则"
+01
+黑盒探测五手法
+金丝雀
+02
+拆竞品引用五步
+④ 国内外差异
+2
+"中文不是英文的翻译版"
+01
+结构性差异总览
+02
+官媒信源层与发稿
+⑤ 行业动态
+1
+"活页勘误表 · 月度维护"
+01
+信号日志
+LIVE
+⑥ 工具与开源项目
+star 数 = GitHub API 一手核验 2026-11-05
+3
+01
+选型总览：免费 vs 商业
+02
+开源：geolook / GEOLab / elmo…
+03
+商业：Profound / Peec / Otterly
+⑦ 案例分析
+研究摘要 ≠ 操作案例；04 是操作节奏参照
+4
+01
+AI Overviews 引用研究
+02
+中文引擎实测
+03
+品牌 GEO 案例
+04
+90 天端到端推演
+节奏
+LEARNING PATH ／ 新手执行序（读的顺序 = 干的顺序）
+guide/01-07
+建心智模型 —— 世界变了 + 引擎怎么工作
+guide/09 → 08
+攒冻结问题集 → 30 分钟首查出基线
+adv/11 → 09
+四层模型定顺序 → 修可达性（CSR 是头号坑）
+adv/13 → 01
+事实卡统一口径 → 按量化判据改内容
+cn/01-02 + guide/10
+选阵地：中文进生态池 + 官媒锚点
+adv/12 → 07 → 10
+采样纪律 → 手工监测 → GA4 归因下界
+guide/11 / reverse/*
+新站走冷启动 · 卡壳做逆向
+THREE IRON RULES ／ 全库三铁律
+依赖有序
+：访问层不通，内容全白做
+数据可溯
+：数字标来源与置信级
+测量防自欺
+：冻结集·多采样·报下界
+动手起点
+活页
+因果链
+
+
+---
+
 ## 行业动态信号日志
 
-URL: https://yuanxujia8090.github.io/geo-book/news/01-signal-log.html
+URL: https://www.wowagent.top/pages/geo-book/news/01-signal-log.html
 
 GEO 领域行为漂移快，静态知识库会过期。这一篇是“活页“：只记已核实的信号，低频维护。
 只收改变打法的信号
@@ -2338,7 +2493,7 @@ GEO-Bench 反制机制是否上线生产环境（黑帽窗口期倒计时）
 
 ## GEO 开源项目选型地图
 
-URL: https://yuanxujia8090.github.io/geo-book/projects/01-selection-map.html
+URL: https://www.wowagent.top/pages/geo-book/projects/01-selection-map.html
 
 全部数据 GitHub API 一手核验于 2026-11-06。深析见本板块后续各篇。
 先问自己要哪种物种，再进对应篇挑具体项目。
@@ -2462,7 +2617,7 @@ geoptimize/dualmark/语言组件
 
 ## 实施平台深析：geolook / GEORank / GEOFlow / GEOInflow
 
-URL: https://yuanxujia8090.github.io/geo-book/projects/02-implementation-platforms.html
+URL: https://www.wowagent.top/pages/geo-book/projects/02-implementation-platforms.html
 
 物种定义见
 01 选型地图
@@ -2592,7 +2747,7 @@ MIT 无
 
 ## 监测类平台对比：elmo / limelit / geo-aeo-tracker / oneglanse / gego
 
-URL: https://yuanxujia8090.github.io/geo-book/projects/03-monitoring-trackers.html
+URL: https://www.wowagent.top/pages/geo-book/projects/03-monitoring-trackers.html
 
 物种定义见
 01 选型地图
@@ -2687,7 +2842,7 @@ advanced/12
 
 ## Agent 技能包深析：gtm-engineer-skills / geo-optimizer-skill / yao-geo-skills / geo-doctor / recomby-geo
 
-URL: https://yuanxujia8090.github.io/geo-book/projects/04-agent-skills.html
+URL: https://www.wowagent.top/pages/geo-book/projects/04-agent-skills.html
 
 物种定义见
 01 选型地图
@@ -2836,7 +2991,7 @@ recomby-geo
 
 ## 研究框架与数据集深析：AutoGEO / GEOLab / E-GEO / SafeGEO / AgenticGEO / MAGEO
 
-URL: https://yuanxujia8090.github.io/geo-book/projects/05-research-frameworks.html
+URL: https://www.wowagent.top/pages/geo-book/projects/05-research-frameworks.html
 
 物种定义见
 01 选型地图
@@ -2902,7 +3057,7 @@ advanced/14
 
 ## 内容工厂与工程组件：GEOFlow 生产侧 / geoptimize / dualmark / 语言级组件
 
-URL: https://yuanxujia8090.github.io/geo-book/projects/06-content-factories.html
+URL: https://www.wowagent.top/pages/geo-book/projects/06-content-factories.html
 
 物种定义见
 01 选型地图
@@ -2968,7 +3123,7 @@ advanced/08
 
 ## GEO 逆向（一）：黑盒里探规则
 
-URL: https://yuanxujia8090.github.io/geo-book/reverse/01-black-box-probing.html
+URL: https://www.wowagent.top/pages/geo-book/reverse/01-black-box-probing.html
 
 引擎不公开规则，但它的行为泄漏了规则。这一篇讲怎么从“问它问题“反推它的选择逻辑。
 正面 GEO 是“我改内容 → 祈祷引擎引用“。逆向 GEO 反过来：
@@ -3024,7 +3179,7 @@ GEO 逆向（二）：拆竞品的引用
 
 ## GEO 逆向（二）：拆竞品的引用
 
-URL: https://yuanxujia8090.github.io/geo-book/reverse/02-competitor-reverse.html
+URL: https://www.wowagent.top/pages/geo-book/reverse/02-competitor-reverse.html
 
 竞品被引用是现成的答案——它已经替你通过了引擎的考试。逆向它，比自创快。
 你零引用、竞品高引用，差距一定藏在可观测的差异里：
@@ -3077,7 +3232,7 @@ URL: https://yuanxujia8090.github.io/geo-book/reverse/02-competitor-reverse.html
 
 ## GEO 工具总览
 
-URL: https://yuanxujia8090.github.io/geo-book/tools/01-tools-overview.html
+URL: https://www.wowagent.top/pages/geo-book/tools/01-tools-overview.html
 
 三类工具：监测（你在 AI 里长什么样）、优化（改写与生成）、审计（技术可达性）。
 需求
@@ -3127,7 +3282,7 @@ Semrush 官方盘点：https://www.semrush.com/blog/best-ai-visibility-tools/
 
 ## GEO 开源项目
 
-URL: https://yuanxujia8090.github.io/geo-book/tools/02-open-source.html
+URL: https://www.wowagent.top/pages/geo-book/tools/02-open-source.html
 
 GitHub 高星 GEO 开源项目速查目录（star/许可/活跃度核验于 2026-11-06，GitHub API 一手数据）。
 每个项目“优势/不足/场景“的深度分析见
@@ -3353,7 +3508,7 @@ projects/01 选型地图
 
 ## 商业 GEO 监测平台
 
-URL: https://yuanxujia8090.github.io/geo-book/tools/03-commercial-platforms.html
+URL: https://www.wowagent.top/pages/geo-book/tools/03-commercial-platforms.html
 
 花钱买自动化：多引擎 SOV 追踪、情感分析、竞品对标。
 平台

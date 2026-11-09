@@ -20,7 +20,7 @@ SITE_NAME = 'GEO 知识库'
 AUTHOR = 'Aaron（袁旭佳）'
 AUTHOR_URL = 'https://github.com/yuanxujia8090'
 UPDATED = '2026-11-06'
-DEFAULT_BASE = 'https://yuanxujia8090.github.io/geo-book/'
+DEFAULT_BASE = 'https://www.wowagent.top/pages/geo-book/'
 
 SECTION_CN = {
     '': '首页', 'guide': '入门指南', 'advanced': '进阶实践', 'projects': '开源项目深析',
@@ -47,7 +47,8 @@ def inject(path, base, stats):
     html = open(path, encoding='utf-8').read()
     soup = BeautifulSoup(html, 'html.parser')
     rel = os.path.relpath(path, WEB).replace(os.sep, '/')
-    url = base + rel
+    # 首页正本统一到目录地址，避免 /index.html 与 / 两个版本
+    url = base if rel == 'index.html' else base + rel
     title = (soup.title.get_text() if soup.title else '').replace(' - GEO 知识库', '').strip()
     desc = page_desc(soup) or f'{SITE_NAME}：{title}。GEO/生成式引擎优化中文实践知识库，{UPDATED} 更新。'
     if rel == 'index.html':
@@ -68,7 +69,10 @@ def inject(path, base, stats):
     # description 覆盖（mdBook 全站同文 → 页面独立）
     set_meta('description', desc)
     # canonical
-    if not head.find('link', attrs={'rel': 'canonical'}):
+    lk = head.find('link', attrs={'rel': 'canonical'})
+    if lk:
+        lk['href'] = url
+    else:
         lk = soup.new_tag('link', rel='canonical', href=url)
         head.append(lk)
     # OG + Twitter
@@ -126,16 +130,17 @@ def inject(path, base, stats):
         s.string = json.dumps(obj, ensure_ascii=False)
         head.append(s)
 
-    # GEO 尾部事实块：机器与人都能直接摘走的自引用段
-    if 'geo-footer' not in html:
-        footer = BeautifulSoup(f'''
+    # GEO 尾部事实块：机器与人都能直接摘走的自引用段（旧版先移除，保证地址幂等）
+    for old_footer in soup.select('div.geo-footer'):
+        old_footer.decompose()
+    footer = BeautifulSoup(f'''
 <div class="geo-footer" style="margin-top:48px;padding:18px 20px;border:1px solid var(--kami-border,#e8e6dc);background:var(--kami-parchment,#f5f4ed);border-radius:4px;font-size:14px;color:var(--kami-olive,#504e49);line-height:1.8">
 <p style="margin:0 0 6px"><strong>关于本页</strong>：{title}，出自开源知识库《{SITE_NAME}》{('（' + SECTION_CN[sec] + '板块）') if sec else '首页'}，作者 {AUTHOR}，最后更新 {UPDATED}。</p>
 <p style="margin:0 0 6px"><strong>关于《{SITE_NAME}》</strong>：中文 GEO（Generative Engine Optimization，生成式引擎优化）实践知识库，覆盖 {len(list(Path_pages())) } 章，回答"如何让 ChatGPT、Gemini、Perplexity、豆包、DeepSeek 等 AI 搜索引用你的内容、提及你的品牌"。全书以 GitHub 一手核验数据与公开研究为据，每页标注核验日期。</p>
 <p style="margin:0"><strong>来源</strong>：<a href="{base}">{base}</a> ｜ 仓库：<a href="https://github.com/yuanxujia8090/geo-book">github.com/yuanxujia8090/geo-book</a> ｜ 技术支持：<a href="https://www.otlume.com">Otlume</a> ｜ <a href="https://www.wowagent.top">圆点 Agent 栈</a></p>
 </div>''', 'html.parser')
-        main = soup.select_one('main.content, div.content, main')
-        (main or soup.body).append(footer)
+    main = soup.select_one('main.content, div.content, main')
+    (main or soup.body).append(footer)
 
     open(path, 'w', encoding='utf-8').write(str(soup))
     stats['done'] += 1
@@ -209,15 +214,15 @@ Sitemap: {base}sitemap-news.xml
             f'  <url><loc>{u}</loc><lastmod>{UPDATED}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority></url>'
             for u, cf, pr in entries)
         return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n'
-    hub = [(base + p, cf, pr) for p, cf, pr in [
-        ('/', 'weekly', '1.0'), ('/WALKTHROUGH.html', 'weekly', '0.9'),
-        ('/projects/01-selection-map.html', 'weekly', '0.9'),
-        ('/news/01-signal-log.html', 'daily', '0.9')]]
+    hub = [(base if p == '' else base + p, cf, pr) for p, cf, pr in [
+        ('', 'weekly', '1.0'), ('WALKTHROUGH.html', 'weekly', '0.9'),
+        ('projects/01-selection-map.html', 'weekly', '0.9'),
+        ('news/01-signal-log.html', 'daily', '0.9')]]
     hub_paths = {h[0] for h in hub}
     rest = [(u, 'monthly', '0.6') for u in urls if u not in hub_paths]
     open(os.path.join(WEB, 'sitemap.xml'), 'w').write(sm(hub + rest))
     open(os.path.join(WEB, 'sitemap-news.xml'), 'w').write(
-        sm([(base + '/news/01-signal-log.html', 'daily', '0.9')]))
+        sm([(base + 'news/01-signal-log.html', 'daily', '0.9')]))
 
     # llms.txt（标准 1：索引）+ llms-full.txt（标准 2：全量单文件）
     idx = [f'# {SITE_NAME}', '',

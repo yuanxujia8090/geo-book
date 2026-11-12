@@ -37,7 +37,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "coal";
-            window.path_to_searchindex_js = "searchindex-e4e8339b.js";
+            window.path_to_searchindex_js = "searchindex-139ed529.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-40a2f85a.js"></script>
@@ -329,39 +329,84 @@
 <blockquote>
 <p>三个概念优化的是同一条链路上的不同环节，不是互相替代关系。</p>
 </blockquote>
+<h2 id="定义"><a class="header" href="#定义">定义</a></h2>
+<p><strong>GEO（Generative Engine Optimization，生成式引擎优化）</strong> 是指针对生成式引擎的检索与生成两个环节优化内容，让内容被召回、被引用、品牌被提及。它与 SEO 不是替代关系：SEO 优化的是搜索结果页排名，GEO 优化的是答案里出不出现你。</p>
+<p><strong>SEO（Search Engine Optimization，搜索引擎优化）</strong> 是指让网页进入搜索引擎索引并排到靠前位置，用户点进来才算成功。</p>
+<p><strong>AEO（Answer Engine Optimization，答案引擎优化）</strong> 是指让内容被答案框、精选摘要、语音助手这类「直接给答案」的入口摘走，用户看完就走。</p>
+<p>三个词的分野不在技术，在<strong>成功标志</strong>：SEO 数点击，AEO 数被摘录，GEO 数被引用和被提及。</p>
 <h2 id="三者定义"><a class="header" href="#三者定义">三者定义</a></h2>
 <div class="table-wrapper">
 <table>
 <thead>
-<tr><th>维度</th><th>SEO（Search Engine Optimization 搜索引擎优化）</th><th>AEO（Answer Engine Optimization 答案引擎优化）</th><th>GEO（Generative Engine Optimization 生成式引擎优化）</th></tr>
+<tr><th>维度</th><th>SEO</th><th>AEO</th><th>GEO</th></tr>
 </thead>
 <tbody>
-<tr><td>优化对象</td><td>Google/Bing 传统搜索结果页（SERP）</td><td>答案框、精选摘要、语音助手等“直接给答案“的入口</td><td>ChatGPT、Perplexity、AI Overviews 等 LLM 生成式引擎</td></tr>
-<tr><td>成功标志</td><td>排名进前十、获得点击</td><td>内容被摘为答案</td><td>内容被引用/品牌被提及于 AI 生成的回答中</td></tr>
+<tr><td>优化对象</td><td>Google/Bing 传统搜索结果页（SERP）</td><td>答案框、精选摘要、语音助手等「直接给答案」的入口</td><td>ChatGPT、Perplexity、AI Overviews 等 LLM 生成式引擎</td></tr>
+<tr><td>成功标志</td><td>排名进前十、获得点击</td><td>内容被摘为答案</td><td>内容被引用、品牌被提及于 AI 生成的回答中</td></tr>
 <tr><td>用户行为</td><td>点击链接到站</td><td>看完答案即走</td><td>与 AI 对话中消费合成信息</td></tr>
 <tr><td>核心手段</td><td>关键词、外链、技术 SEO</td><td>问答结构、精选摘要片段</td><td>语义完整、可信信号、结构化、多阵地引用</td></tr>
-<tr><td>时间尺度</td><td>周-月</td><td>周-月</td><td>即时检索层：天-周；训练数据层：季度-年</td></tr>
+<tr><td>时间尺度</td><td>周–月</td><td>周–月</td><td>即时检索层：天–周；训练数据层：季度–年</td></tr>
+<tr><td>谁来验收</td><td>排名工具、Search Console</td><td>答案框截图</td><td>采样记录：提到率、引用率、引用域名分布</td></tr>
 </tbody>
 </table>
 </div>
+<h2 id="数字事实三组实测数据"><a class="header" href="#数字事实三组实测数据">数字事实：三组实测数据</a></h2>
+<p>这三个数字决定了资源该怎么分，都来自可复核的公开研究，不是经验判断。</p>
+<ul>
+<li><strong>97% 的 AI Overviews 引用来自自然排名前 20</strong>（Shadow 研究，2026，置信中等）。排名第 1 的页面大约只有 12% 被引用。意味着 SEO 是入场券，进了前 20 才有资格谈被引用。</li>
+<li><strong>中文 AI 引用里，品牌官网只占 1.37%</strong>（CN-GEO 数据集，187,818 条去重引用、12 个平台终端，置信高）。这个样本只能支撑分布结论，不支撑趋势与推荐率。</li>
+<li><strong>豆包 App 的 iesdouyin 占 28.1%，元宝的 qq.com 占 20.5%，百度 AI 的 baidu.com 占 29–37.7%</strong>（同数据集）。在中国，选哪个内容池站队，比页面写得多好更早决定结果。</li>
+</ul>
+<p>一句话读法：<strong>海外是「同一批网页不同排序」，中国是「各自住在自家内容池里」。</strong></p>
 <h2 id="关系怎么理解"><a class="header" href="#关系怎么理解">关系怎么理解</a></h2>
 <ul>
-<li>前端类比：SEO 像“让搜索引擎收录并排序你的页面“，GEO 像“让 LLM 的 RAG 检索管线召回你的 chunk，并且生成时愿意 cite 你“。AEO 介于两者之间，聚焦“答案“这个展示形态。</li>
-<li>业界观点（存在争议）：有从业者认为 GEO/AEO 本质上就是 SEO 在 RAG 管线里的延伸，术语是营销造词（X 上 @Hobo_Web 的 “3 Laws of AI SEO” 论点：GEO 若独立存在，必须住在 RAG 管线的某个环节里）。务实结论：<strong>不管叫什么，检索层 + 生成层两个环节都要优化</strong>。</li>
-<li>共识部分：GEO 不要求放弃 SEO——AI Overviews 的引用绝大多数仍来自自然排名前 20 的页面（见 <a href="#ai-引用机制引擎如何选中一个来源">AI 引用机制</a>）。</li>
+<li>前端类比：SEO 像让搜索引擎收录并排序你的页面；GEO 像让 LLM 的 RAG 检索管线召回你的 chunk，并且在生成时愿意 cite 你。AEO 介于两者之间，聚焦「答案」这个展示形态。</li>
+<li>业界观点（存在争议）：有从业者认为 GEO/AEO 本质上就是 SEO 在 RAG 管线里的延伸，术语是营销造词（X 上 @Hobo_Web 的「3 Laws of AI SEO」论点：GEO 若独立存在，必须住在 RAG 管线的某个环节里）。务实结论：不管叫什么，检索层和生成层两个环节都要优化。</li>
+<li>共识部分：GEO 不要求放弃 SEO。AI Overviews 的引用绝大多数仍来自自然排名前 20 的页面，地基没打好，上层白做。</li>
 </ul>
 <h2 id="一个查询的三层竞争"><a class="header" href="#一个查询的三层竞争">一个查询的三层竞争</a></h2>
-<p>用户问“最好的 CRM 软件“：</p>
+<p>用户问「最好的 CRM 软件」时，三件事同时发生。</p>
 <ol>
-<li><strong>SEO 层</strong>：谁排在 Google 前十（拿到点击）。</li>
-<li><strong>检索层</strong>：谁的内容被向量检索召回进 AI 上下文（拿到入场券）。</li>
-<li><strong>生成层</strong>：LLM 合成答案时引用谁、提及谁（拿到最终曝光）。</li>
+<li><strong>SEO 层</strong>：谁排在 Google 前十，拿到点击。</li>
+<li><strong>检索层</strong>：谁的内容被向量检索召回进 AI 上下文，拿到入场券。</li>
+<li><strong>生成层</strong>：LLM 合成答案时引用谁、提及谁，拿到最终曝光。</li>
 </ol>
-<p>GEO 同时打第 2、3 层，且第 1 层是它的地基。</p>
+<p>GEO 同时打第 2、3 层，且第 1 层是它的地基。三层里任何一层断掉，用户都看不到你的名字。</p>
+<p>对国内引擎还要多一层：<strong>内容池准入</strong>。你在官网写得再好，如果该引擎只从自家生态取信源，官网就不在采样范围内。</p>
+<h2 id="操作步骤三条分工"><a class="header" href="#操作步骤三条分工">操作步骤：三条分工</a></h2>
+<p>不确定先做哪个，按这三步走。</p>
+<p>第一步，<strong>先测现状</strong>。用固定的一组问题（10–20 个）在各引擎问一遍，记录有没有提到你、引用了哪些域名。这一步不做，后面所有优化都不知道有没有用。</p>
+<p>第二步，<strong>补地基</strong>。确认页面能被抓取（<code>curl</code> 拿到的 HTML 有正文）、有 canonical、有结构化数据、有可独立引用的段落。地基不通，加内容等于往漏桶里倒水。</p>
+<p>第三步，<strong>按市场分资源</strong>。海外侧重官网内容深度与第三方引用；国内侧重进对内容池（百科、官方媒体、垂直站），官网同时保持事实源完整。</p>
+<p>三步做完，再谈「内容写得好不好」。</p>
+<h2 id="什么时候只做-seo-就够"><a class="header" href="#什么时候只做-seo-就够">什么时候只做 SEO 就够</a></h2>
+<p>不是所有生意都需要 GEO，判断标准是客户在哪提问。</p>
+<ul>
+<li>用户习惯在搜索引擎里挑链接、比参数、看评论后自己决策：SEO 收益更高，GEO 是加分项。</li>
+<li>用户开始直接问 AI「推荐一个 X」「A 和 B 哪个好」：GEO 变成主战场，因为链接根本不出现在答案里。</li>
+<li>品类决策周期长、需要多轮比较（软件选型、医疗器械、留学）：AI 对话是高频入口，值得提前布局。</li>
+<li>本地小生意（装修、餐饮）：AI 引用的本地信源仍以地图与点评平台为主，先做那些平台比做官网有效。</li>
+</ul>
+<p>一个可执行的判断：去目标引擎问 5 个自己的核心问题，答案里出现过你的品类品牌，就说明这条链路已经成立。</p>
+<h2 id="常见问题"><a class="header" href="#常见问题">常见问题</a></h2>
+<p><strong>问：做了 GEO 还需要做 SEO 吗？</strong></p>
+<p>需要。97% 的 AI Overviews 引用来自自然排名前 20，SEO 是入场券。GEO 是在 SEO 之上加一层「可被引用性」。</p>
+<p><strong>问：GEO 多久见效？</strong></p>
+<p>分两层。即时检索层（AI 搜索实时检索网页）改动上线后数天到数周可观察；训练数据层（模型把内容学进参数）以季度到年计，且不可控。所以验收看采样记录，不看排名。</p>
+<p><strong>问：AEO 和 GEO 是同一个东西吗？</strong></p>
+<p>不是同一层。AEO 优化的是「答案展示形态」（答案框、精选摘要、语音），GEO 优化的是「生成式引擎的检索与生成」。实际工作中两者手法大量重叠：问答结构、定义句、数据锚点对两边都有用。</p>
+<p><strong>问：中文市场和海外市场的打法是同一套吗？</strong></p>
+<p>不是。海外引擎之间是同一批公开网页不同排序，重点在内容质量与外链；中文引擎各自从自家内容池取信源（官网占比仅 1.37%），重点在阵地选择。</p>
+<p><strong>问：怎么判断 GEO 有没有做对？</strong></p>
+<p>看三件事：页面能被抓到正文、核心问题里有品牌被提及、答案里的引用域名在往你控制的阵地迁移。三件事都可量化，不需要凭感觉。</p>
 <h2 id="延伸阅读-1"><a class="header" href="#延伸阅读-1">延伸阅读</a></h2>
 <ul>
 <li>seo.com 对比指南：https://www.seo.com/ai/geo-vs-seo/</li>
 <li>systemsarchitect 定义：https://systemsarchitect.net/geo-vs-seo-generative-engine-optimization/</li>
+<li>CXL 引用位置研究：https://cxl.com/blog/google-ai-overview-citation-sources/</li>
+<li>Shadow 引用范围研究：https://www.shadow.inc/resources/cited-google-ai-overviews</li>
+<li>Wellows 七因素分析：https://wellows.com/blog/google-ai-overviews-ranking-factors/</li>
+<li>CN-GEO 数据集与论文库：https://github.com/yaojingang/GEOLab</li>
 <li>X 讨论（GEO 是否冗余）：https://x.com/Hobo_Web/status/2114455504994877902</li>
 </ul>
 <hr>
@@ -371,26 +416,38 @@
 <blockquote>
 <p>不理解 RAG，GEO 就是玄学。这一篇讲清 AI 引擎从查询到引用的完整管线。</p>
 </blockquote>
+<h2 id="定义-1"><a class="header" href="#定义-1">定义</a></h2>
+<p><strong>AI 搜索（生成式搜索）</strong> 是指用户提问后，系统先从网页索引检索若干候选片段，再把片段与问题一起交给大模型合成答案并标注来源的过程。它与传统搜索的关键差别是检索与生成分两步，排名高不等于被引用。</p>
 <h2 id="小白版"><a class="header" href="#小白版">小白版</a></h2>
-<p>AI 搜索像开卷考试：</p>
+<p>AI 搜索像开卷考试。</p>
 <ol>
 <li>你提问（query）。</li>
-<li>系统先去“书库“里翻出最相关的几页纸（检索）。</li>
-<li>把这几页纸和你的问题一起塞给“考生“（LLM）。</li>
+<li>系统先去「书库」里翻出最相关的几页纸（检索）。</li>
+<li>把这几页纸和你的问题一起塞给「考生」（LLM）。</li>
 <li>考生用自己的话写出答案，并标注抄自哪页纸（引用）。</li>
 </ol>
-<p>GEO 就是让你的“页纸“更容易被翻到、更容易被采信。</p>
+<p>GEO 就是让你的「页纸」更容易被翻到、更容易被采信。</p>
+<p>这个比方能解释一个常见困惑：为什么排名第一的页面也可能不被引用？因为翻书的人只看自己要的那几页，不是按书架的排序取书。</p>
 <h2 id="专业版rag-管线四步"><a class="header" href="#专业版rag-管线四步">专业版：RAG 管线四步</a></h2>
-<p>RAG = Retrieval-Augmented Generation = 检索增强生成，AI 搜索的底层架构（奠基论文 arXiv:2005.11401）。</p>
+<p>RAG 是 Retrieval-Augmented Generation 的缩写，中文叫检索增强生成，是 AI 搜索的底层架构（奠基论文 arXiv:2005.11401）。</p>
 <pre><code>网页 → [Ingestion 摄取] → [Chunking 切块] → [Embedding 向量化] → 向量库
 用户query → [Retrieval 检索] → [Rerank 重排] → [Augmentation 拼装上下文] → [Generation 生成+引用]
 </code></pre>
 <ol>
-<li><strong>Ingestion + Chunking（摄取与切块）</strong>：爬虫抓取网页，切成几百 token 的块（chunk）。标题层级、列表、表格边界都会影响切块质量——结构混乱的页面切出残缺语义块。</li>
-<li><strong>Embedding（嵌入/向量化）</strong>：用嵌入模型把每个块映射成高维向量（如 2560 维），语义相近的文本向量距离近。</li>
-<li><strong>Retrieval + Rerank（检索与重排）</strong>：查询向量化后在向量库做相似度搜索（常混合 BM25 关键词检索），再经重排模型选出 top-k 块。</li>
-<li><strong>Generation（生成）</strong>：LLM 基于选中的块合成答案。系统提示通常要求标注来源，引用标记（[1][2]）即来自这一步的上下文编号。</li>
+<li><strong>Ingestion 与 Chunking（摄取与切块）</strong>：爬虫抓取网页，切成几百 token 的块。标题层级、列表、表格边界都会影响切块质量，结构混乱的页面切出的是残缺语义块。</li>
+<li><strong>Embedding（嵌入或向量化）</strong>：用嵌入模型把每个块映射成高维向量，语义相近的文本向量距离近。</li>
+<li><strong>Retrieval 与 Rerank（检索与重排）</strong>：查询向量化后在向量库做相似度搜索（常混合 BM25 关键词检索），再经重排模型选出 top-k 块。</li>
+<li><strong>Generation（生成）</strong>：LLM 基于选中的块合成答案。系统提示通常要求标注来源，引用标记就是这一步的上下文编号。</li>
 </ol>
+<h2 id="数字事实四个能对照的量级"><a class="header" href="#数字事实四个能对照的量级">数字事实：四个能对照的量级</a></h2>
+<p>管线参数不同厂商不公开，但有几个量级是公开且稳定的。</p>
+<ul>
+<li><strong>几百 token</strong>：单个切块的常见规模。块太大上下文挤，太小语义不全。</li>
+<li><strong>5 到 20 个块</strong>：重排后交给模型的候选块数。这个窗口决定了你的段落有没有机会被读到。</li>
+<li><strong>3 次</strong>：同一问题的最小采样次数，低于这个数无法区分「稳定被引用」与「偶发被引用」。</li>
+<li><strong>97%</strong>：AI Overviews 的引用来自自然排名前 20 的页面（Shadow 研究，2026，置信中等）。说明检索层与排名层高度耦合，不是两套独立体系。</li>
+</ul>
+<p>对比一个常见误解：以为「进了索引就等于有机会被引用」。实际上从索引到答案，中间还要过切块、向量召回、重排窗口三道筛，进了索引只是站到起跑线。</p>
 <h2 id="对-geo-的直接推论"><a class="header" href="#对-geo-的直接推论">对 GEO 的直接推论</a></h2>
 <div class="table-wrapper">
 <table>
@@ -398,24 +455,47 @@
 <tr><th>管线环节</th><th>GEO 动作</th></tr>
 </thead>
 <tbody>
-<tr><td>切块</td><td>每段自包含：小标题+完整答案，别让关键句依赖上文</td></tr>
+<tr><td>切块</td><td>每段自包含：小标题加完整答案，别让关键句依赖上文</td></tr>
 <tr><td>嵌入</td><td>关键词自然密集、语义清晰，避免营销黑话</td></tr>
-<tr><td>检索</td><td>覆盖用户真实提问句式（问句式标题）</td></tr>
+<tr><td>检索</td><td>覆盖用户真实提问句式，用问句式标题</td></tr>
 <tr><td>重排</td><td>权威信号、新鲜度、数据密度影响排序</td></tr>
-<tr><td>生成</td><td>可摘录性（quotability）：简洁、可独立引用的句子更易被 cite</td></tr>
+<tr><td>生成</td><td>可摘录性：简洁、可独立引用的句子更易被 cite</td></tr>
 </tbody>
 </table>
 </div>
+<p>每一条都指向同一个方向：让内容在「被切碎之后」仍然成立。整篇写好但每段不完整，等于把材料切坏。</p>
 <h2 id="两种满足查询的方式"><a class="header" href="#两种满足查询的方式">两种满足查询的方式</a></h2>
 <ul>
-<li><strong>实时检索（live retrieval）</strong>：引擎现场搜网再答（Perplexity、ChatGPT Search、AI Overviews）。GEO 见效快。</li>
-<li><strong>参数记忆（parametric memory）</strong>：答案来自训练数据（模型“记得“你）。见效慢但持久，见<a href="#进入-llm-训练数据长期层">进阶-训练数据</a>。</li>
+<li><strong>实时检索（live retrieval）</strong>：引擎现场搜网再答（Perplexity、ChatGPT Search、AI Overviews）。GEO 见效快，改动上线后数天可观察。</li>
+<li><strong>参数记忆（parametric memory）</strong>：答案来自训练数据，模型「记得」你。见效慢但持久，见<a href="#进入-llm-训练数据长期层">进阶-训练数据</a>。</li>
 </ul>
+<p>两条路不冲突。多数引擎是混合的：优先实时检索，检索不到再依赖记忆。所以「查不到你」和「模型不认识你」是两个不同的问题，要分开诊断。</p>
+<h2 id="操作步骤按管线顺序排查"><a class="header" href="#操作步骤按管线顺序排查">操作步骤：按管线顺序排查</a></h2>
+<p>不知道从哪下手时，顺着管线倒着查最快。</p>
+<p>第一步，<strong>先查生成层</strong>。拿一个你的核心问题去问引擎，看答案里有没有提到你。完全没有，往下查；提到了但没给链接，重点在可摘录性。</p>
+<p>第二步，<strong>再查重排层</strong>。同一个问题，看答案引用了谁。如果被引的都是大站与官方文档，说明你的权威信号不够，先补第三方与结构化数据。</p>
+<p>第三步，<strong>查检索层</strong>。拿你页面上一句独有的话去引擎里检索，能搜到说明进了索引，搜不到说明抓取或索引有问题。</p>
+<p>第四步，<strong>查切块层</strong>。打开被引用的页面，看被引片段是不是恰好一段完整的话。如果没有一段能独立成义，就改结构：每节开头给结论。</p>
+<p>第五步，<strong>查抓取层</strong>。用命令行抓一次页面，确认静态 HTML 里有正文。这一步不过，前面四步都是白查。</p>
+<p>五步查完，问题基本能定位到具体环节。跳过顺序直接改内容，是最常见的浪费。</p>
+<h2 id="常见问题-1"><a class="header" href="#常见问题-1">常见问题</a></h2>
+<p><strong>问：RAG 和把内容塞进训练数据有什么区别？</strong></p>
+<p>答：RAG 是提问时现查现用，内容更新后下一次检索就可能生效；训练数据是模型权重的一部分，受训练周期限制。要短期见效，先优化检索层。</p>
+<p><strong>问：为什么搜索排名高，AI 却不引用我？</strong></p>
+<p>答：排名解决的是「候选」，引用还要过三关：能不能抓到、片段是否语义完整、生成时是否选你。任何一关不过，排名再高也不会出现在答案里。</p>
+<p><strong>问：内容要多长才容易被召回？</strong></p>
+<p>答：没有统一阈值。关键是单段能独立成义：一段话讲清一件事，带术语与数字，切出来就是完整答案，而不是靠上下文才能读懂。</p>
+<p><strong>问：一个页面能被引用几次？</strong></p>
+<p>答：取决于它能回答多少问题。一个页面覆盖多个具体问题，就有多次被召回的入口；只讲一个宽泛概念，通常只在一个问题上出现。</p>
+<p><strong>问：llms.txt 会影响检索吗？</strong></p>
+<p>答：目前影响有限。少数引擎较早采纳，多数未公开承诺使用。成本低可以放，但不能替代可抓取与可引用性这两件基础工作。</p>
 <h2 id="延伸阅读-2"><a class="header" href="#延伸阅读-2">延伸阅读</a></h2>
 <ul>
 <li>RAG 奠基论文：https://arxiv.org/abs/2005.11401</li>
 <li>Databricks RAG 工作流详解：https://www.databricks.com/blog/rag-workflow</li>
 <li>RAG 管线深度解析：https://dev.to/derrickryangiggs/rag-pipeline-deep-dive-ingestion-chunking-embedding-and-vector-search-2877</li>
+<li>AI Overviews 引用研究：https://www.shadow.inc/resources/cited-google-ai-overviews</li>
+<li>训练数据可见性（本站进阶篇）：<a href="#进入-llm-训练数据长期层">06-training-data-visibility.md</a></li>
 </ul>
 <hr>
 <p><em>上一篇：<a href="#geo-vs-seo-vs-aeo">GEO vs SEO vs AEO</a> ｜ 下一篇：<a href="#ai-爬虫与抓取robotstxt-决策">AI 爬虫与抓取</a></em></p>
@@ -424,6 +504,8 @@
 <blockquote>
 <p>先让机器进得来，才谈得上被引用。这一篇认清主要 AI 爬虫并做出放行/拦截决策。</p>
 </blockquote>
+<h2 id="定义-2"><a class="header" href="#定义-2">定义</a></h2>
+<p><strong>AI 爬虫</strong> 是指为 AI 产品的训练或实时检索而抓取网页的自动程序。同一家公司的爬虫用途可能完全不同——OpenAI 的 GPTBot 采训练数据、OAI-SearchBot 供 ChatGPT 搜索实时检索，两者的放行与拦截要分开决定。</p>
 <h2 id="主要-ai-爬虫名录"><a class="header" href="#主要-ai-爬虫名录">主要 AI 爬虫名录</a></h2>
 <div class="table-wrapper">
 <table>
@@ -484,6 +566,15 @@ Allow: /
 </ol>
 <p><strong>robots 放行 ≠ 真放行</strong>：WAF/CDN（Cloudflare Bot Fight、阿里云 WAF）可对 AI 爬虫 UA 单独返回 403，浏览器里一切正常，站长自己看不出来。必须用真实 UA（GPTBot/ClaudeBot/PerplexityBot）逐个抓一次首页做差异探测。</p>
 <p><strong>X-Robots-Tag 响应头 noindex</strong>：页面源码里看不到，常是 CDN/中间件全局注入，最容易带病上线——检查响应头而不只查 meta。</p>
+<h2 id="常见问题-2"><a class="header" href="#常见问题-2">常见问题</a></h2>
+<p><strong>问：GPTBot 和 OAI-SearchBot 要分开设置吗？</strong></p>
+<p>要。两者用途独立：GPTBot 对应训练数据采集，OAI-SearchBot 对应 ChatGPT 搜索的实时检索。放行搜索、拦掉训练是官方支持的做法，只拦一个不会连带影响另一个。</p>
+<p><strong>问：只放行 OAI-SearchBot，站点还能出现在 ChatGPT 回答里吗？</strong></p>
+<p>能出现的范围是搜索类回答。OpenAI 文档写明：选择退出 OAI-SearchBot 的站点不会出现在 ChatGPT 搜索的答案里，但仍可能作为导航链接出现。</p>
+<p><strong>问：改了 robots.txt，多久生效？</strong></p>
+<p>OpenAI 官方说明是搜索场景约 24 小时，其后按抓取节奏更新已抓内容。</p>
+<p><strong>问：ChatGPT-User 是爬虫吗？</strong></p>
+<p>是用户触发的那一类：用户在对话里让 ChatGPT 访问某个页面时才会请求，不是后台批量爬。它对 robots.txt 的处理与其他爬虫不同，别把它当训练爬虫拦。</p>
 <h2 id="延伸阅读-3"><a class="header" href="#延伸阅读-3">延伸阅读</a></h2>
 <ul>
 <li>GPTBot 抓取机制（2026）：https://georion.app/blog/how-gptbot-crawls-websites-in-2026-block-or-allow</li>
@@ -498,6 +589,8 @@ Allow: /
 <blockquote>
 <p>被检索到 ≠ 被引用。这一篇拆解从召回到 cite 的决策链。</p>
 </blockquote>
+<h2 id="定义-3"><a class="header" href="#定义-3">定义</a></h2>
+<p><strong>AI 引用</strong> 是指生成式引擎在答案中明确标出某条信息来自哪个网页。被检索到只是进入候选集，能否被引用还要过可信度过滤、片段匹配与生成时选择三道关。</p>
 <h2 id="引用决策链"><a class="header" href="#引用决策链">引用决策链</a></h2>
 <pre><code>查询 → 召回候选(top 数十) → 可信度过滤 → 片段匹配 → 生成时决定 cite 谁
 </code></pre>
@@ -530,6 +623,15 @@ Allow: /
 </tbody>
 </table>
 </div>
+<h2 id="常见问题-3"><a class="header" href="#常见问题-3">常见问题</a></h2>
+<p><strong>问：被检索到和被引用差在哪？</strong></p>
+<p>检索是进入候选集，引用是答案里明确标注来源。前者是入场券，后者是曝光；绝大多数页面停在第一步。</p>
+<p><strong>问：同一问题，不同引擎为什么引用不同来源？</strong></p>
+<p>各引擎的索引、可信度过滤与信源偏好不同。海外引擎偏权威媒体与论坛，中文引擎偏公众号、头条与知乎，所以 GEO 要按引擎分轨。</p>
+<p><strong>问：作者和发布日期会影响被引用吗？</strong></p>
+<p>会。引擎倾向「看起来可负责」的来源：作者实体、更新时间、站点一致性都是过滤信号。缺作者与日期的页面更容易被跳过。</p>
+<p><strong>问：结构化的 FAQ 一定能被摘走吗？</strong></p>
+<p>不保证。结构化让机器更容易读懂，但摘不摘取决于检索与生成。标记必须与可见正文一致，否则算垃圾信号。</p>
 <h2 id="延伸阅读-4"><a class="header" href="#延伸阅读-4">延伸阅读</a></h2>
 <ul>
 <li>AI Overview 引用来源分析：https://www.stackmatix.com/blog/ai-overview-citation-analysis</li>
@@ -543,6 +645,9 @@ Allow: /
 <blockquote>
 <p>每个引擎的信源偏好不同，GEO 策略要按引擎分轨。</p>
 </blockquote>
+<h2 id="定义-4"><a class="header" href="#定义-4">定义</a></h2>
+<p><strong>主流海外 AI 引擎</strong> 是指面向英文与全球用户、自带检索能力的生成式搜索产品，如 ChatGPT Search、Google AI Overviews、Perplexity、Gemini。它们共用相似的 RAG 管线，但信源偏好不同，所以 GEO 要按引擎分轨。</p>
+<p>同一个页面，在 Perplexity 上可能被引用三次，在 AI Overviews 上一次都进不去。原因不在内容质量，在引擎各自的检索池与排序规则。</p>
 <h2 id="引擎对比表"><a class="header" href="#引擎对比表">引擎对比表</a></h2>
 <div class="table-wrapper">
 <table>
@@ -559,20 +664,57 @@ Allow: /
 </tbody>
 </table>
 </div>
+<h2 id="数字事实五个可引用的锚点"><a class="header" href="#数字事实五个可引用的锚点">数字事实：五个可引用的锚点</a></h2>
+<p>引擎画像要靠数据支撑，不靠印象。</p>
+<ul>
+<li><strong>97%</strong>：AI Overviews 的引用来自自然排名前 20 的页面（Shadow 研究，2026，置信中等）。排名第一的页面约 12% 被引用。</li>
+<li><strong>2025 年 2 月</strong>：ChatGPT Search 对所有用户开放的时间点，此前只对付费用户开放。</li>
+<li><strong>10 亿</strong>：Google AI Mode 的月活量级（awesome-geo 汇编口径，中等置信）。</li>
+<li><strong>29% 到 37.7%</strong>：baidu.com 在百度 AI 中文引用中的占比（CN-GEO 数据集，187,818 条去重引用），可以对比看出中文引擎的池化程度。</li>
+<li><strong>6 家</strong>：做一次完整监测建议覆盖的引擎数量（ChatGPT、AI Overviews、Perplexity、Gemini、Copilot、Grok），核心四家占绝大多数查询量。</li>
+</ul>
 <h2 id="值得记住的差异"><a class="header" href="#值得记住的差异">值得记住的差异</a></h2>
 <ol>
-<li><strong>X 是 Grok 的护城河</strong>：品牌在 X 上的真实讨论会直接影响 Grok 回答——这是唯一以社交平台为第一信源的主流引擎。</li>
+<li><strong>X 是 Grok 的护城河</strong>：品牌在 X 上的真实讨论会直接影响 Grok 的回答。这是唯一以社交平台为第一信源的主流引擎。</li>
 <li><strong>Perplexity 是小站最大机会</strong>：对新鲜、小众、深度内容最友好，引用格式清晰，适合新站冷启动验证 GEO 效果。</li>
 <li><strong>AI Overviews 是 SEO 的延长线</strong>：没有自然排名基本没有引用资格，先做好传统 SEO。</li>
-<li><strong>2026 数据点</strong>：Google AI Mode 月活已破 10 亿（awesome-geo 汇编口径，medium 置信）。</li>
+<li><strong>Gemini 与 AI Overviews 高度重叠</strong>：同一套动作能覆盖两家，别重复投入。</li>
+<li><strong>Copilot 走 Bing 体系</strong>：很多站点只提交了 Google，Bing 索引缺内容，Copilot 自然不引你。</li>
 </ol>
-<h2 id="引擎覆盖率建议"><a class="header" href="#引擎覆盖率建议">引擎覆盖率建议</a></h2>
-<p>做 GEO 监测时至少覆盖：ChatGPT、Google AI Overviews、Perplexity、Gemini 四家（占查询量绝大多数），B2B 加 Claude，社交驱动品牌加 Grok。</p>
+<h2 id="怎么判断某个引擎用哪个索引"><a class="header" href="#怎么判断某个引擎用哪个索引">怎么判断某个引擎用哪个索引</a></h2>
+<p>判断方法不需要读源码，做三个观察就够。</p>
+<ul>
+<li>查 robots 日志。看这个引擎的爬虫有没有来过，来的频率是多少。没来过，说明你不在它的抓取范围。</li>
+<li>用 site: 或检索限定做对照。同一段独有文字，在两个引擎里检索，谁能搜到，就说明谁索引了你。</li>
+<li>看引用域名分布。同一个问题在多个引擎各问一遍，记录引用域名，重叠高的说明共用索引。</li>
+</ul>
+<p>三个观察做完，就能排出「先修哪家」的顺序。顺序本身比工具重要，修错引擎等于白做半个月。</p>
+<h2 id="按引擎排优先级的三步"><a class="header" href="#按引擎排优先级的三步">按引擎排优先级的三步</a></h2>
+<p>第一步，<strong>锁核心四家</strong>。ChatGPT、AI Overviews、Perplexity、Gemini。这四家覆盖绝大多数查询，先保证能被抓取、被索引。</p>
+<p>第二步，<strong>查门禁</strong>。用各家爬虫的 User-Agent 实测一次首页，确认返回 200 而不是 403。放行 robots 不等于放行 WAF，很多站在 CDN 层就把 AI 爬虫挡了，站长自己看不出来。</p>
+<p>第三步，<strong>按短板补</strong>。B2B 品牌加 Claude（长文档与研究报告场景多）；社交驱动品牌加 Grok（X 讨论直接影响答案）；企业内网导向的加 Copilot（Bing 体系）。</p>
+<h2 id="一个常见误判"><a class="header" href="#一个常见误判">一个常见误判</a></h2>
+<p>很多人把「引擎」当成一个整体优化，做完 SEO 就以为 GEO 也做完了。</p>
+<p>实际差别在生成层。同一个检索结果，不同引擎的合成策略不同：Perplexity 倾向逐条引用并给链接，AI Overviews 倾向摘一段话不给链接，ChatGPT Search 会在答案里点名但链接收起。</p>
+<p>这意味着同一段内容要有两种写法：一段能独立成句（供无链接场景摘用），一段带明确数据与出处（供有链接场景引用）。只写一种，另一半场景就浪费了。</p>
+<p>对比一下两种写法的差别：独立成句那段通常 30 到 60 字，含一个判断；带出处的段通常 80 到 150 字，含数字与来源链接。两种都写，覆盖才完整。</p>
+<h2 id="常见问题-4"><a class="header" href="#常见问题-4">常见问题</a></h2>
+<p><strong>问：只做 Google 系够不够？</strong></p>
+<p>答：不够。Perplexity 与 ChatGPT 有各自爬虫和检索池，Google 排名好不等于它们会引你。至少四家要分别验证。</p>
+<p><strong>问：为什么我的站 robots 放行了 AI 爬虫，还是不被引用？</strong></p>
+<p>答：robots 只是第一道门。CDN 或 WAF 可能按 User-Agent 拦截，返回 403 或空页。要用真实爬虫 UA 实测一次响应码。</p>
+<p><strong>问：llms.txt 有用吗？</strong></p>
+<p>答：有用但要看清阶段。Perplexity 等少数引擎较早采纳，多数引擎尚未公开承诺使用。它的成本低，值得放；但不能替代页面本身的可抓取与可引用。</p>
+<p><strong>问：新站先优化哪个引擎？</strong></p>
+<p>答：先 Perplexity。对新鲜内容容忍度高、引用透明，能最快看到有没有效果。AI Overviews 需要自然排名，新站短期内拿不到。</p>
 <h2 id="延伸阅读-5"><a class="header" href="#延伸阅读-5">延伸阅读</a></h2>
 <ul>
 <li>引擎对比（B2B 视角）：https://mydigipal.com/en/blog/geo-vs-seo-2026-rank-chatgpt-perplexity-ai-overviews</li>
 <li>完整平台指南：https://rankscope.ai/blog/complete-guide-generative-engine-optimization-2026</li>
 <li>三框架实测对比（GEO/AEO/LLM-SEO）：https://wetheflywheel.com/en/ai-search/generative-engine-optimization/</li>
+<li>AI Overviews 引用研究：https://www.shadow.inc/resources/cited-google-ai-overviews</li>
+<li>CXL 引用位置研究：https://cxl.com/blog/google-ai-overview-citation-sources/</li>
+<li>CN-GEO 数据集（中文侧对照）：https://github.com/yaojingang/GEOLab</li>
 </ul>
 <hr>
 <p><em>上一篇：<a href="#ai-引用机制引擎如何选中一个来源">AI 引用机制</a> ｜ 下一篇：<a href="#中文-ai-引擎生态">中文 AI 引擎生态</a></em></p>
@@ -581,6 +723,8 @@ Allow: /
 <blockquote>
 <p>中文用户的提问发生在另一个生态：豆包、DeepSeek、Kimi、元宝。信源逻辑与海外完全不同。</p>
 </blockquote>
+<h2 id="定义-5"><a class="header" href="#定义-5">定义</a></h2>
+<p><strong>中文 AI 引擎</strong> 是指以中文语料为主、服务中文用户提问的生成式产品，如豆包、DeepSeek、Kimi、腾讯元宝。它们的信源生态与海外差异很大，公众号、头条号、知乎、技术社区各占一块，所以中文 GEO 的重点在内容阵地，不只在官网。</p>
 <h2 id="中文引擎与信源依赖"><a class="header" href="#中文引擎与信源依赖">中文引擎与信源依赖</a></h2>
 <div class="table-wrapper">
 <table>
@@ -624,6 +768,8 @@ Allow: /
 <blockquote>
 <p>新手第一篇动手文：不装任何工具，30 分钟搞清楚“AI 现在能不能看到你“。</p>
 </blockquote>
+<h2 id="定义-6"><a class="header" href="#定义-6">定义</a></h2>
+<p><strong>站点自检</strong> 是指不装任何工具、用 30 分钟确认三件事：AI 引擎现在怎么描述你、页面能不能被抓到、当前基线数据是什么。它是优化的起点，不是一次性的验收。</p>
 <p>读完这篇你能独立完成：查 AI 引擎对你的现状认知、验证页面可达性、记录基线数据。这是所有后续优化的起点。</p>
 <h2 id="第-1-步问引擎你了解我吗5-分钟"><a class="header" href="#第-1-步问引擎你了解我吗5-分钟">第 1 步：问引擎“你了解我吗“（5 分钟）</a></h2>
 <p>分别打开 ChatGPT（开联网搜索）、Perplexity、豆包/Kimi（中文站），问：</p>
@@ -675,6 +821,15 @@ curl -s https://你的域名/sitemap.xml | grep -c "&lt;loc&gt;"
 <li><strong>认识、正确、但推荐时不出现</strong> → 内容层与第三方声量问题（advanced/01、05）。</li>
 <li><strong>已经偶尔出现</strong> → 直接进入工作流放大（advanced/08）。</li>
 </ul>
+<h2 id="常见问题-5"><a class="header" href="#常见问题-5">常见问题</a></h2>
+<p><strong>问：30 分钟自检要测几个引擎？</strong></p>
+<p>最少三个：一个海外联网引擎（如 ChatGPT）、一个中文引擎（豆包或 Kimi）、一个带引用的引擎（如 Perplexity）。少测一个，结论就会偏。</p>
+<p><strong>问：没有账号能测吗？</strong></p>
+<p>海外引擎多数可访客使用并开启联网；中文引擎通常需要登录。访客与登录的结果会不同，记录时要写明用的哪种状态。</p>
+<p><strong>问：怎么判断「没被抓到」而不是「抓了但不引用」？</strong></p>
+<p>分两步：先看服务器日志里有没有对应爬虫的请求，再看站点地图提交后是否被索引。抓到但不引用是内容与信源问题，抓不到是可达性问题。</p>
+<p><strong>问：基线要记哪些字段？</strong></p>
+<p>记四个：日期、引擎与登录状态、问题原文、回答里是否出现品牌名或域名，以及有没有给出链接。四项都记，后面才比得了。</p>
 <h2 id="延伸阅读-7"><a class="header" href="#延伸阅读-7">延伸阅读</a></h2>
 <ul>
 <li>免费手工监测协议（含表格模板）：https://www.wizgrowth.com/blog/how-to-track-ai-citations-manually/</li>
@@ -688,43 +843,81 @@ curl -s https://你的域名/sitemap.xml | grep -c "&lt;loc&gt;"
 <blockquote>
 <p>AI 时代的关键词研究 = 提示词研究。问题集选错了，后面全白做。</p>
 </blockquote>
+<h2 id="定义-7"><a class="header" href="#定义-7">定义</a></h2>
+<p><strong>提示词研究（prompt research）</strong> 是指收集并归类目标用户会向 AI 提的真实问题，用问题集而不是关键词表来规划内容与测量。问题集选错，后面的内容与指标都会偏。</p>
+<p>一句话区分：SEO 研究「用户搜什么词」，GEO 研究「用户问什么问题」。词是碎片，问题才带着场景与约束。</p>
 <h2 id="为什么这是第一步"><a class="header" href="#为什么这是第一步">为什么这是第一步</a></h2>
-<p>传统 SEO 优化“关键词“，GEO 优化“提示词“：用户不再敲 3 个词，而是对 AI 说一整句甚至一段话（Semrush 定义：prompt research 追踪人们在 AI 工具里问什么、工具推荐了谁）。你的内容要匹配的是<strong>问题</strong>，不是词。</p>
+<p>传统 SEO 优化关键词，GEO 优化提示词。用户不再敲 3 个词，而是对 AI 说一整句甚至一段话。</p>
+<p>比如「CRM 中小团队 报价」是关键词堆，真实问法是「我们 5 人团队想要个简单的 CRM，一年预算 1 万，有什么推荐」。后者带着团队规模、预算、偏好，答案也会因此不同。</p>
+<p>内容要匹配的是问题，不是词。问题集同时是三样东西：内容选题清单、页面结构依据、监测验收口径。</p>
 <h2 id="五路找问题按性价比排序"><a class="header" href="#五路找问题按性价比排序">五路找问题（按性价比排序）</a></h2>
 <h3 id="1-自问发散免费10-分钟"><a class="header" href="#1-自问发散免费10-分钟">1. 自问发散（免费，10 分钟）</a></h3>
-<p>让 ChatGPT 扮演你的目标用户：</p>
+<p>让 ChatGPT 扮演你的目标用户，直接要问题清单。</p>
 <pre><code>我是[目标人群]，想买/选/用[品类]。列出我会向 AI 助手问的 30 个问题，
 包括新手问题、对比问题、避坑问题、预算问题。
 </code></pre>
-<p>产出通常 80% 可用，去重后留 20-30 个。</p>
+<p>产出通常 80% 可用，去重后留 20 到 30 个。缺点是有模型偏见，要跟真实语料对照。</p>
 <h3 id="2-真实语料挖掘免费效果最好"><a class="header" href="#2-真实语料挖掘免费效果最好">2. 真实语料挖掘（免费，效果最好）</a></h3>
 <ul>
-<li><strong>Google 搜索框</strong>：输入品牌词/品类词看下拉联想，切“People Also Ask“逐层展开。</li>
-<li><strong>Reddit/知乎垂直版块</strong>：搜品类关键词，高赞帖标题就是真实问法。</li>
-<li><strong>客服记录/销售问题</strong>（有客户的 B2B 必做）：客户真实问过什么，用户就会问 AI 什么。</li>
+<li><strong>Google 搜索框</strong>：输入品牌词或品类词看下拉联想，切「People Also Ask」逐层展开。</li>
+<li><strong>Reddit 或知乎垂直版块</strong>：搜品类关键词，高赞帖标题就是真实问法。</li>
+<li><strong>客服记录与销售问题</strong>（有客户的 B2B 必做）：客户真实问过什么，用户就会问 AI 什么。</li>
+<li><strong>国内补充</strong>：小红书搜索联想、微信搜一搜、百度知道的高赞问答，都是中文真实问法的高产区。</li>
 </ul>
 <h3 id="3-引擎反向挖掘免费"><a class="header" href="#3-引擎反向挖掘免费">3. 引擎反向挖掘（免费）</a></h3>
-<p>直接问引擎：“用户关于 [品类] 最常问你的 20 个问题是什么？”——答案本身可能不准，但句式结构可模仿。</p>
+<p>直接问引擎：「用户关于 [品类] 最常问你的 20 个问题是什么」。答案本身可能不准，但句式结构可模仿。这一路的产出用来校准语气，不用来定选题。</p>
 <h3 id="4-竞品引用反查免费"><a class="header" href="#4-竞品引用反查免费">4. 竞品引用反查（免费）</a></h3>
-<p>首查（<a href="#上手首查30-分钟站点自检">guide/08</a>）里引用竞品的页面，打开看它回答了哪些问题——那些问题已被引擎验证有价值。</p>
+<p>首查（<a href="#上手首查30-分钟站点自检">guide/08</a>）里引用竞品的页面，打开看它回答了哪些问题。那些问题已经被引擎验证有价值，属于「别人替你做过测试」的部分。</p>
 <h3 id="5-商业工具付费"><a class="header" href="#5-商业工具付费">5. 商业工具（付费）</a></h3>
-<p>Semrush/Ahrefs 的 AI 关键词/prompt 库、Otterly Prompt Explorer 等提供真实提示词量与竞争度。</p>
+<p>Semrush 或 Ahrefs 的 AI 关键词库、Otterly Prompt Explorer 提供真实提示词量与竞争度。适合已有预算、需要规模化看盘子的团队。</p>
+<h2 id="数字事实五个定量的参照"><a class="header" href="#数字事实五个定量的参照">数字事实：五个定量的参照</a></h2>
+<p>问题集不是越多越好，这五个数字给出可用的量级。</p>
+<ul>
+<li><strong>30 个问题</strong>：自问发散的产出规模，去重后留 20 到 30 个可用。</li>
+<li><strong>80%</strong>：自问发散产出的可用比例，其余需要人工筛。</li>
+<li><strong>20 到 30 个</strong>：建议起步的问题集规模，超过这个数监测成本会吃掉收益。</li>
+<li><strong>3 次</strong>：每个问题在每个引擎的最小采样次数，用来对抗输出随机性。</li>
+<li><strong>20% / 50% / 30%</strong>：问题集的三类配比，品牌词问题、品类推荐问题、对比问题。</li>
+</ul>
+<p>对比一下不定量的做法：问题集写到 100 个，每次采样要跑 600 次问答，人工记录根本不现实，最后只能采样前 10 个，等于自欺。</p>
 <h2 id="问题集设计规则"><a class="header" href="#问题集设计规则">问题集设计规则</a></h2>
-<p>一个能用的监测问题集（prompt pack）必须满足：</p>
+<p>一个能用的监测问题集必须满足四条。</p>
 <ol>
-<li><strong>三类配比</strong>：品牌词问题（“X 是什么”）20% + 品类推荐问题（“推荐 X 工具”）50% + 对比问题（“X vs Y”）30%。</li>
-<li><strong>冻结</strong>：选定后写死存文件（frozen prompts），每次监测逐字不变——改一个字结果就不可比。</li>
-<li><strong>真实句式</strong>：口语化完整句，别用关键词堆砌（“CRM 中小团队 报价”❌ → “我们 5 人团队想要个简单的 CRM，一年预算 1 万，有什么推荐？”✅）。</li>
-<li><strong>规模</strong>：起步 20-30 个，每引擎每问题采样 ≥3 次（答案随机性对策）。</li>
+<li><strong>三类配比</strong>：品牌词问题（「X 是什么」）20%，品类推荐问题（「推荐 X 工具」）50%，对比问题（「X vs Y」）30%。</li>
+<li><strong>冻结</strong>：选定后写死存文件，每次监测逐字不变。改一个字结果就不可比。</li>
+<li><strong>真实句式</strong>：口语化完整句，别用关键词堆砌。</li>
+<li><strong>规模</strong>：起步 20 到 30 个，每引擎每问题采样 3 次以上。</li>
 </ol>
+<p>补充一条容易被忽略的：<strong>不要只写自己能赢的问题</strong>。问题集要覆盖整个决策链路，包括你暂时输掉的环节，否则测出来的提及率是虚高。</p>
+<h2 id="操作步骤从零建一份问题集"><a class="header" href="#操作步骤从零建一份问题集">操作步骤：从零建一份问题集</a></h2>
+<p>第一步，<strong>先写 30 个原始问题</strong>。用自问发散产出，不要边写边筛。写的时候按「新手、对比、避坑、预算、替代」五个角度各写几个。</p>
+<p>第二步，<strong>用真实语料对照</strong>。把 30 个问题拿到搜索联想、问答社区、客服记录里比对。没人这么问的删掉，有更真实问法的替换掉。</p>
+<p>第三步，<strong>按三类配比调结构</strong>。统计品牌词、品类推荐、对比三类各占多少，不够的补齐，超的删掉。最终控制在 20 到 30 个。</p>
+<p>第四步，<strong>冻结存档</strong>。写成一个文件，带日期与版本号。之后每轮监测都用这份，新问题另起版本，不要就地改。</p>
+<p>第五步，<strong>每季度复核一次</strong>。看哪些问题已经稳定被提及，哪些一直没动。稳定的保留观察，没动的回去查内容与阵地。</p>
+<p>五步做完，问题集就成了可复用的资产。它同时决定选题、页面结构与验收口径，改它等于改整个监测基线。</p>
 <h2 id="把问题变成内容"><a class="header" href="#把问题变成内容">把问题变成内容</a></h2>
-<p>每个高价值问题 → 页面上一个自包含答案块：问句式 H2 + 前置 40-80 字直答 + 数据/例子支撑（写法见<a href="#geo-内容优化让-ai-想引用的写法">内容优化</a>）。问题集 = 内容选题清单 = 监测问题集，三合一，这是 GEO 工作流的核心闭环。</p>
+<p>每个高价值问题对应页面上一个自包含答案块：问句式 H2，前置 40 到 80 字直答，再加数据或例子支撑（写法见<a href="#geo-内容优化让-ai-想引用的写法">内容优化</a>）。</p>
+<p>问题集、内容选题清单、监测问题集三合一，这是 GEO 工作流的核心闭环。三份东西各写一套，结果必然是内容与验收对不上。</p>
+<h2 id="常见问题-6"><a class="header" href="#常见问题-6">常见问题</a></h2>
+<p><strong>问：问题集要写多少个才够用？</strong></p>
+<p>答：起步 20 到 30 个。少于 20 个统计噪声大，多于 30 个每轮采样成本超过收益。规模扩大靠加引擎而不是加问题。</p>
+<p><strong>问：为什么问题集必须冻结？</strong></p>
+<p>答：因为要前后对比。改了问题就等于换了靶子，提及率涨跌都无法归因。新问题另起一份文件，保留旧版本。</p>
+<p><strong>问：品牌词问题为什么只占 20%？</strong></p>
+<p>答：品牌词问题你已经能赢，测它只是在确认现状。真正决定新用户能不能找到你的，是品类推荐与对比问题，那两类占 80%。</p>
+<p><strong>问：可以用工具直接生成问题集吗？</strong></p>
+<p>答：可以当起点，不能当终点。工具产出的是通用句式，缺你行业的真实约束（预算、合规、团队规模）。至少要人工补一半。</p>
+<p><strong>问：中文和英文问题集能共用吗？</strong></p>
+<p>答：不能。中文问法更口语、更依赖场景描述，且国内用户常带上预算与地域。直接翻译英文问题集，测出来的东西对不上真实场景。</p>
 <h2 id="延伸阅读-8"><a class="header" href="#延伸阅读-8">延伸阅读</a></h2>
 <ul>
 <li>Semrush prompt research：https://www.semrush.com/features/prompt-research/</li>
 <li>Otterly AI 关键词研究：https://otterly.ai/blog/ai-keyword-research/</li>
 <li>Similarweb 分步方法：https://aisearch.similarweb.com/blog/prompt-research/</li>
 <li>提示词发现法：https://surferstack.com/guides/the-prompt-discovery-method-how-to-find-high-value-ai-search-queries-your-competitors-dont-know-exist-in-2026</li>
+<li>采样纪律（本站进阶篇）：<a href="#采样纪律与证据分级">12-sampling-discipline.md</a></li>
+<li>内容优化写法：<a href="#geo-内容优化让-ai-想引用的写法">01-content-optimization.md</a></li>
 </ul>
 <hr>
 <p><em>上一篇：<a href="#上手首查30-分钟站点自检">上手首查</a> ｜ 下一篇：<a href="#中文信源生态实测榜">中文信源生态实测榜</a></em></p>
@@ -733,6 +926,8 @@ curl -s https://你的域名/sitemap.xml | grep -c "&lt;loc&gt;"
 <blockquote>
 <p>187,818 条中文 AI 引用记录实算：官网只占 1.37%。这一篇改变你的资源分配。</p>
 </blockquote>
+<h2 id="定义-8"><a class="header" href="#定义-8">定义</a></h2>
+<p><strong>中文信源生态实测榜</strong> 是指用大规模引用记录统计各平台被 AI 引用的份额，而不是凭经验判断哪个平台有效。本文引用的 187,818 条样本只能支撑分布结论，不能推出趋势、情感与推荐率。</p>
 <h2 id="数据来源先说清可信度"><a class="header" href="#数据来源先说清可信度">数据来源（先说清可信度）</a></h2>
 <p>CN-GEO 数据集 v2.0.1（2026-07-14 发布），187,818 条去重引用、19,190 条域名×平台记录、12 个平台终端。上游为开源数据集 <a href="https://github.com/yaojingang/GEOLab">yaojingang/GEOLab</a>（原 geo-citation-lab，748⭐，核验于 2026-11-05）。<strong>这是大样本实算而非厂商口径，置信高</strong>；但原始层缺完整回答与采集时间——覆盖分布可直接用，趋势/情感/推荐率不能。</p>
 <h2 id="三个改变资源分配的数字"><a class="header" href="#三个改变资源分配的数字">三个改变资源分配的数字</a></h2>
@@ -799,6 +994,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>没有域名权重、没有外链、没有内容历史的新站，怎么拿到第一次 AI 引用。</p>
 </blockquote>
+<h2 id="定义-9"><a class="header" href="#定义-9">定义</a></h2>
+<p><strong>新站冷启动</strong> 是指在没有域名权重、外链与内容历史的条件下，先让站点被爬虫抓到，再被某条长尾问题引用。它的正常时间窗以周和月计，不是以天计。</p>
 <h2 id="先校准预期不然会半途放弃"><a class="header" href="#先校准预期不然会半途放弃">先校准预期（不然会半途放弃）</a></h2>
 <div class="table-wrapper">
 <table>
@@ -852,6 +1049,15 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 </table>
 </div>
 <p>完整版见 <a href="#案例-4端到端-90-天-geo-实战虚拟推演">case-studies/04 九十天推演</a>。</p>
+<h2 id="常见问题-7"><a class="header" href="#常见问题-7">常见问题</a></h2>
+<p><strong>问：新站多久能被收录？</strong></p>
+<p>正常是数天到两周；提交站点地图与使用 IndexNow 类快速收录接口可以提前，但不保证。收录只是能被找到，不等于会被引用。</p>
+<p><strong>问：没有外链能不能被引用？</strong></p>
+<p>能，但概率低。第三方来源是 AI 判断可信度的重要信号；完全没有外部提及的站点，通常要等长尾问题先命中。</p>
+<p><strong>问：先做官网还是先做外部平台？</strong></p>
+<p>先做官网与站点可达性，因为它是所有引用的落点；再按引擎信源偏好铺外部内容。只做外部而不修官网，引用没有可指向的地址。</p>
+<p><strong>问：冷启动期间要不要每天看排名？</strong></p>
+<p>不必。收录和被引用的时间尺度是周与月，日更观察只会看到噪声。建议按第 0、7、14、30 天四个点采样。</p>
 <h2 id="延伸阅读-10"><a class="header" href="#延伸阅读-10">延伸阅读</a></h2>
 <ul>
 <li>零权重起步的 AEO：https://notioncue.com/blog/aeo-for-startups-early-stage-ai-citations-no-domain-authority</li>
@@ -867,6 +1073,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>内容可引用性（quotability）是 GEO 的第一杠杆。这一篇给可直接套用的写作规范。</p>
 </blockquote>
+<h2 id="定义-10"><a class="header" href="#定义-10">定义</a></h2>
+<p><strong>内容可引用性（quotability）</strong> 是指一段内容脱离上下文仍能被完整摘走、单独回答一个问题的性质。它由是否自足、术语是否明确、有没有硬信息决定，不由字数决定。</p>
 <h2 id="核心原则为被摘录而写"><a class="header" href="#核心原则为被摘录而写">核心原则：为“被摘录“而写</a></h2>
 <p>AI 引用的是<strong>片段</strong>而不是整页。每个关键段落都要能脱离上下文独立成立。</p>
 <h2 id="八条可落地写法"><a class="header" href="#八条可落地写法">八条可落地写法</a></h2>
@@ -921,6 +1129,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>JSON-LD 是给机器的“标准答案卡“：把实体、关系、答案用标准词汇表声明出来。</p>
 </blockquote>
+<h2 id="定义-11"><a class="header" href="#定义-11">定义</a></h2>
+<p><strong>结构化数据（JSON-LD / Schema）</strong> 是指用 schema.org 词汇把实体、关系与答案写成机器可直接解析的声明。它不保证排名，但让引擎不必靠猜来理解这页在讲什么。</p>
 <h2 id="为什么-schema-对-geo-有用"><a class="header" href="#为什么-schema-对-geo-有用">为什么 Schema 对 GEO 有用</a></h2>
 <ul>
 <li>LLM 检索管线解析 JSON-LD 比解析渲染后的 HTML 准确得多：实体（Organization、Person）、问答（Q&amp;A）、步骤（HowTo）直接是机器可读三元组。</li>
@@ -982,6 +1192,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>给 LLM 的一张“网站导览图“：提案是什么、支持现状如何、怎么生成。</p>
 </blockquote>
+<h2 id="定义-12"><a class="header" href="#定义-12">定义</a></h2>
+<p><strong>llms.txt</strong> 是指放在站点根目录、给大模型读的纯文本导览文件：说明站点是什么、哪些页面最重要、允许怎样使用内容。</p>
 <h2 id="提案内容"><a class="header" href="#提案内容">提案内容</a></h2>
 <ul>
 <li><strong>提出者</strong>：Jeremy Howard（Answer.AI 创始人），2024-09 发布，2026-08 修订为 v2（llmstxt.org 官方）。</li>
@@ -1035,6 +1247,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>AI 判断“这个来源值不值得引用“的信号体系。</p>
 </blockquote>
+<h2 id="定义-13"><a class="header" href="#定义-13">定义</a></h2>
+<p><strong>E-E-A-T</strong> 是指经验、专业、权威、可信四类信号，引擎用它们判断一个来源值不值得在答案里引用。</p>
 <h2 id="概念"><a class="header" href="#概念">概念</a></h2>
 <p>E-E-A-T = Experience（经验）、Expertise（专业）、Authoritativeness（权威性）、Trustworthiness（可信度），Google 质量评估框架（Search Quality Rater Guidelines），2022 年加入首个 E。2026 年的 agentic GEO 研究（Agent2UCB，arXiv:2608.29063）明确把 E-E-A-T 式可信度检查纳入自动优化循环——说明这框架已被 AI 系统采纳为可计算信号。</p>
 <h2 id="四维落地"><a class="header" href="#四维落地">四维落地</a></h2>
@@ -1076,6 +1290,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>AI 交叉验证你的品牌时，看的是别人怎么说你。</p>
 </blockquote>
+<h2 id="定义-14"><a class="header" href="#定义-14">定义</a></h2>
+<p><strong>第三方声量</strong> 是指站外对品牌的提及与描述。AI 交叉验证时看的是别人怎么说你，而不是你自己怎么说。</p>
 <h2 id="为什么第三方阵地权重高"><a class="header" href="#为什么第三方阵地权重高">为什么第三方阵地权重高</a></h2>
 <ul>
 <li><strong>训练数据层面</strong>：Common Crawl 含数十亿 Reddit 页面；Reddit 还与 OpenAI/Google 签数据授权协议（instantpress.co 梳理）。Wikipedia 估计占 LLM 训练语料 5-15%（presenc.ai 估算，medium 置信）。</li>
@@ -1137,6 +1353,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>检索层见效快，训练数据层是护城河。品牌“被 AI 记住“是季度到年的慢变量。</p>
 </blockquote>
+<h2 id="定义-15"><a class="header" href="#定义-15">定义</a></h2>
+<p><strong>训练数据层可见性</strong> 是指品牌与内容进入模型权重的程度。它和检索层是两个时间尺度：检索以天周计，训练以季年计。</p>
 <h2 id="两层可见性"><a class="header" href="#两层可见性">两层可见性</a></h2>
 <p>AI 提到你时来自两层之一（subscribepr.com 框架）：</p>
 <ol>
@@ -1190,6 +1408,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>不能测量就不能优化。这一篇定义 GEO 的核心指标与监测方法。</p>
 </blockquote>
+<h2 id="定义-16"><a class="header" href="#定义-16">定义</a></h2>
+<p><strong>GEO 度量</strong> 是指用固定问题集、固定引擎、固定记录格式，持续测量品牌在 AI 回答中是否出现、是否被引用、是否被给链接。</p>
 <h2 id="核心指标"><a class="header" href="#核心指标">核心指标</a></h2>
 <div class="table-wrapper">
 <table>
@@ -1259,6 +1479,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>把前面所有知识串成一套可复制的执行流程：诊断 → 优化 → 监测 → 迭代。</p>
 </blockquote>
+<h2 id="定义-17"><a class="header" href="#定义-17">定义</a></h2>
+<p><strong>GEO 工作流</strong> 是指诊断、优化、监测、迭代四个阶段组成的可复执行流程，每一步都有对应的验收物，而不是一次性大改。</p>
 <h2 id="四阶段工作流"><a class="header" href="#四阶段工作流">四阶段工作流</a></h2>
 <pre><code>Phase 1 诊断(1周) → Phase 2 地基修复(1-2周) → Phase 3 内容与声量(持续) → Phase 4 监测迭代(每周)
 </code></pre>
@@ -1349,6 +1571,8 @@ c.sql("""SELECT domain, sum(deduplicated_citation_count) cit,
 <blockquote>
 <p>robots.txt 放行只是“允许进门“，这一篇解决“门开了但屋里没东西“——JS 渲染、验证、提交索引。</p>
 </blockquote>
+<h2 id="定义-18"><a class="header" href="#定义-18">定义</a></h2>
+<p><strong>技术可达性</strong> 是指爬虫能否稳定拿到页面正文：机器人规则放行只是第一关，渲染方式、访问验证与索引提交都要过。</p>
 <h2 id="关键事实先记住"><a class="header" href="#关键事实先记住">关键事实（先记住）</a></h2>
 <p><strong>多数 AI 爬虫不执行 JavaScript</strong>（clienvora 2026 清单结论）：Google 有第二波 headless Chromium 渲染，但 GPTBot/PerplexityBot 等大多只读原始 HTML。React/Vue CSR（客户端渲染）站点的正文对 AI 直接隐身——这是新手最容易踩且完全不自知的坑。</p>
 <h2 id="第-1-步判断你的站点是否对-ai-隐身"><a class="header" href="#第-1-步判断你的站点是否对-ai-隐身">第 1 步：判断你的站点是否“对 AI 隐身“</a></h2>
@@ -1420,6 +1644,8 @@ done
 <blockquote>
 <p>把“AI 带来的访客“从普通流量里剥出来单独看——这是老板唯一愿意听的 GEO 证据。</p>
 </blockquote>
+<h2 id="定义-19"><a class="header" href="#定义-19">定义</a></h2>
+<p><strong>AI 引荐流量</strong> 是指在分析工具里把来自 AI 引擎的会话单独分出来的一组渠道。它回答的是「可见性有没有带来人」，不是「有没有被引用」。</p>
 <h2 id="前提认知"><a class="header" href="#前提认知">前提认知</a></h2>
 <p>GA4 记录 AI 引荐的条件：用户浏览器携带 referrer（如 chatgpt.com）或 AI 平台给链接加了 UTM。<strong>大量 AI 答案点击不带 referrer</strong>（zero-click 与隐私设置），GA4 天然低估 AI 流量——它是下限，不是全量（wandered.io / maxaeo 口径）。</p>
 <h2 id="第-1-步确认-ga4-原生-ai-assistant-渠道"><a class="header" href="#第-1-步确认-ga4-原生-ai-assistant-渠道">第 1 步：确认 GA4 原生 AI Assistant 渠道</a></h2>
@@ -1469,6 +1695,8 @@ done
 <blockquote>
 <p>六维评分回答“哪里差“，四层模型回答“先修哪个“。附全库最硬的量化阈值。</p>
 </blockquote>
+<h2 id="定义-20"><a class="header" href="#定义-20">定义</a></h2>
+<p><strong>四层依赖模型</strong> 是指按「可达 → 定向 → 理解 → 可引用」的依赖顺序判断先修哪一层：下层没通，上层优化不会生效。</p>
 <h2 id="四层依赖模型修复顺序判据"><a class="header" href="#四层依赖模型修复顺序判据">四层依赖模型（修复顺序判据）</a></h2>
 <pre><code>访问 Access → 定向 Orientation → 理解 Understanding → 可引用 Quotability
 </code></pre>
@@ -1550,6 +1778,8 @@ done
 <blockquote>
 <p>采样不严谨，所有 GEO 数据都是噪音。这一篇是防自欺的操作规程。</p>
 </blockquote>
+<h2 id="定义-21"><a class="header" href="#定义-21">定义</a></h2>
+<p><strong>采样纪律</strong> 是指对采样时的引擎、登录状态、问题原文与记录格式做统一规定，让不同时间点的结果可复现、可比较。</p>
 <h2 id="证据分级没有原文就不算真实采样"><a class="header" href="#证据分级没有原文就不算真实采样">证据分级（没有原文就不算真实采样）</a></h2>
 <div class="table-wrapper">
 <table>
@@ -1697,6 +1927,8 @@ H2：参考来源                  → 真实可点开的链接
 <p>前述内容优化（<a href="#geo-内容优化让-ai-想引用的写法">advanced/01</a>）给的是通用判据；这一篇讲<strong>怎么把“引擎喜欢什么“变成可提取的规则、再用规则重写</strong>——AutoGEO（ICLR’26）把这个循环做了学术化，是本书 reverse/ 手法的自动化理论版。
 机制描述来自 AutoGEO 官方仓库与论文摘要（arXiv:2510.11438，2026-11-06 核验）。</p>
 </blockquote>
+<h2 id="定义-22"><a class="header" href="#定义-22">定义</a></h2>
+<p><strong>引擎偏好规则</strong> 是指从论文与官方仓库中已核实的、引擎在生成答案时对内容的偏好，用来指导改写。规则来自实证，不是行业传说。</p>
 <h2 id="一问题的提出通用判据-vs-引擎特异偏好"><a class="header" href="#一问题的提出通用判据-vs-引擎特异偏好">一、问题的提出：通用判据 vs 引擎特异偏好</a></h2>
 <p>“数字块 +61.6%“这类判据是跨引擎平均数。但实践中每个生成式引擎的偏好不同：Gemini 偏结构化数据、Perplexity 偏新鲜第三方、豆包偏中文社区帖（见 <a href="#中文-ai-引擎生态">guide/07</a>）。同一篇内容在 A 引擎被引、在 B 引擎消失，差的就是引擎特异偏好。</p>
 <p><strong>核心问题：偏好能不能不靠猜、从引擎行为里自动挖出来？</strong> AutoGEO 的答案是能。</p>
@@ -1762,6 +1994,8 @@ H2：参考来源                  → 真实可点开的链接
 <p>全部数据 GitHub API 一手核验于 2026-11-06。深析见本板块后续各篇。
 先问自己要哪种物种，再进对应篇挑具体项目。</p>
 </blockquote>
+<h2 id="定义-23"><a class="header" href="#定义-23">定义</a></h2>
+<p><strong>GEO 开源项目选型</strong> 是指按「监测 / 实施 / 研究 / 内容工厂」四种物种给工具分类，再按自己的目标挑，而不是按 star 数挑。</p>
 <h2 id="一四个物种geo-开源世界的分类学"><a class="header" href="#一四个物种geo-开源世界的分类学">一、四个物种（GEO 开源世界的分类学）</a></h2>
 <p>GEO 开源项目 2025-2026 爆发后快速分化成四个物种，形态、商业模式、适用人完全不同。混着比会选错。</p>
 <div class="table-wrapper">
@@ -1853,6 +2087,8 @@ H2：参考来源                  → 真实可点开的链接
 <p>物种定义见 <a href="#geo-开源项目选型地图">01 选型地图</a>。本篇只谈实施平台：交付“干完活能验收“，不是只看仪表盘。
 全部数据 GitHub API 一手核验于 2026-11-06；机制描述来自各项目 README 原文。</p>
 </blockquote>
+<h2 id="定义-24"><a class="header" href="#定义-24">定义</a></h2>
+<p><strong>GEO 实施平台</strong> 是指能交付完整优化动作并可验收的平台类项目，重点看它能否闭环，而不只看仪表盘好不好看。</p>
 <h2 id="1-aigclinkgeolook808--205-fork--mit--python"><a class="header" href="#1-aigclinkgeolook808--205-fork--mit--python">1. aigclink/geolook（808★ / 205 fork / MIT / Python）</a></h2>
 <p><strong>定位</strong>：单人自托管的端到端 GEO 实施平台，“状态→诊断→策略→工单→执行→验证“六段闭环。README 自我定位明确对标监测 SaaS：差异在闭环深度走到“工单+资产+程序化验收+客户交付包”。</p>
 <p><strong>优势（README 可证实）</strong>：</p>
@@ -1930,6 +2166,8 @@ H2：参考来源                  → 真实可点开的链接
 <p>物种定义见 <a href="#geo-开源项目选型地图">01 选型地图</a>。监测类回答一个问题：<strong>AI 现在怎么说我、引用谁</strong>。不修内容不发工单，只做持续测量——所以选型看的是引擎覆盖、采样方式、数据主权三件事。
 数据 GitHub API 一手核验于 2026-11-06；机制来自 README 原文。</p>
 </blockquote>
+<h2 id="定义-25"><a class="header" href="#定义-25">定义</a></h2>
+<p><strong>GEO 监测平台</strong> 是指持续回答「AI 现在怎么描述我、引用了谁」的工具，核心指标是覆盖率与变化趋势。</p>
 <h2 id="对比总表"><a class="header" href="#对比总表">对比总表</a></h2>
 <div class="table-wrapper">
 <table>
@@ -1985,6 +2223,8 @@ H2：参考来源                  → 真实可点开的链接
 <p>物种定义见 <a href="#geo-开源项目选型地图">01 选型地图</a>。Agent 技能包 = 装进 Claude Code/Codex/Kimi Code 等编码助手的 skill 目录，让“做 GEO“从开平台变成说一句话。2026 下半年爆发的主战场。
 数据 GitHub API 一手核验于 2026-11-06；机制来自 README 原文。</p>
 </blockquote>
+<h2 id="定义-26"><a class="header" href="#定义-26">定义</a></h2>
+<p><strong>GEO Agent 技能包</strong> 是指装进编码助手里、由模型按需调用的 GEO 工作流能力包，价值在于流程固化而非再做一个看板。</p>
 <h2 id="为什么技能包是个独立物种"><a class="header" href="#为什么技能包是个独立物种">为什么技能包是个独立物种</a></h2>
 <p>平台类（见 <a href="#实施平台深析geolook--georank--geoflow--geoinflow">02 实施平台</a>）要你部署+运维+学界面；技能包寄生在你已有的 AI 助手里，交付形态是“Markdown 指令+脚本+模板“，零基础设施。代价是：执行质量取决于宿主模型，没有确定性保证。选型第一问：<strong>你要的是系统还是帮办</strong>。</p>
 <h2 id="1-onvoyage-aigtm-engineer-skills1355--58-fork--mit--活跃-push-10-11"><a class="header" href="#1-onvoyage-aigtm-engineer-skills1355--58-fork--mit--活跃-push-10-11">1. onvoyage-ai/gtm-engineer-skills（1355★ / 58 fork / MIT / 活跃 push 10-11）</a></h2>
@@ -2080,6 +2320,8 @@ H2：参考来源                  → 真实可点开的链接
 <p>物种定义见 <a href="#geo-开源项目选型地图">01 选型地图</a>。这一组不卖工具，产出的是<strong>机理、规则和可复算的数据</strong>——本书多个章节的量化结论溯源到这里。
 数据 GitHub API 一手核验于 2026-11-06。</p>
 </blockquote>
+<h2 id="定义-27"><a class="header" href="#定义-27">定义</a></h2>
+<p><strong>GEO 研究框架</strong> 是指产出机理、规则与可复算数据的项目。它们不卖工具，价值在方法论与数据集。</p>
 <h2 id="1-cxcscmuautogeo236--mit--iclr-2026"><a class="header" href="#1-cxcscmuautogeo236--mit--iclr-2026">1. cxcscmu/AutoGEO（236★ / MIT / ICLR 2026）</a></h2>
 <p>CMU 团队（Chenyan Xiong 组）的自动 GEO 框架：从引擎行为自动提取偏好规则→按规则重写→双指标（GEO score 可见度 × GEU score 效用）评估。完整方法拆解见本库 <a href="#引擎偏好规则与内容重写">advanced/14 引擎偏好规则与内容重写</a>，本篇只记选型要点：</p>
 <ul>
@@ -2137,6 +2379,8 @@ H2：参考来源                  → 真实可点开的链接
 <p>物种定义见 <a href="#geo-开源项目选型地图">01 选型地图</a>。本篇覆盖两类：把内容“批量造出来“的<strong>内容工厂</strong>，和给单页/单栈加 GEO 能力的<strong>工程组件</strong>。共性：都是零件，不是完整闭环——接进你的流水线才产生价值。
 数据 GitHub API 一手核验于 2026-11-06；机制来自 README 原文。</p>
 </blockquote>
+<h2 id="定义-28"><a class="header" href="#定义-28">定义</a></h2>
+<p><strong>内容工厂</strong> 是指能批量生产符合 GEO 结构的内容工程组件。批量的前提仍是事实源与验收，否则只是加速产出噪音。</p>
 <h2 id="内容工厂"><a class="header" href="#内容工厂">内容工厂</a></h2>
 <h3 id="yaojinganggeoflow-生产侧4032--agpl-30平台整体见-02-实施平台"><a class="header" href="#yaojinganggeoflow-生产侧4032--agpl-30平台整体见-02-实施平台">yaojingang/GEOFlow 生产侧（4032★ / AGPL-3.0，平台整体见 <a href="#实施平台深析geolook--georank--geoflow--geoinflow">02 实施平台</a>）</a></h3>
 <p>本篇只拆它的生产管线设计（可借的思想，不碰代码）：<strong>可信知识→AI 生产→AI 质检门禁→人工审核→多站点分发</strong>，每一步留痕可回溯。三个可借点：</p>
@@ -2189,6 +2433,8 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>三类工具：监测（你在 AI 里长什么样）、优化（改写与生成）、审计（技术可达性）。</p>
 </blockquote>
+<h2 id="定义-29"><a class="header" href="#定义-29">定义</a></h2>
+<p><strong>GEO 工具</strong> 是指围绕监测、优化、审计三类任务提供自动化能力的软件，选型先看任务再看功能表。</p>
 <h2 id="选型速查表"><a class="header" href="#选型速查表">选型速查表</a></h2>
 <div class="table-wrapper">
 <table>
@@ -2233,6 +2479,8 @@ H2：参考来源                  → 真实可点开的链接
 <p>GitHub 高星 GEO 开源项目速查目录（star/许可/活跃度核验于 2026-11-06，GitHub API 一手数据）。
 每个项目“优势/不足/场景“的深度分析见 <a href="#geo-开源项目选型地图">projects/ 板块</a>；本页只做选型索引。</p>
 </blockquote>
+<h2 id="定义-30"><a class="header" href="#定义-30">定义</a></h2>
+<p><strong>GEO 开源项目目录</strong> 是指按 star、许可与活跃度核验过的开源工具速查表，只解决「有哪些」，不替你做深度评估。</p>
 <h2 id="物种分类速览"><a class="header" href="#物种分类速览">物种分类速览</a></h2>
 <p>四类物种（监测平台/实施平台/Agent 技能/研究框架）的判别方法和决策树 → <a href="#geo-开源项目选型地图">projects/01-selection-map</a>。</p>
 <h2 id="实施平台诊断工单验收闭环"><a class="header" href="#实施平台诊断工单验收闭环">实施平台（诊断→工单→验收闭环）</a></h2>
@@ -2361,6 +2609,8 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>花钱买自动化：多引擎 SOV 追踪、情感分析、竞品对标。</p>
 </blockquote>
+<h2 id="定义-31"><a class="header" href="#定义-31">定义</a></h2>
+<p><strong>商业 GEO 监测平台</strong> 是指付费提供多引擎份额、情感与竞品对比的 SaaS。买它买的是采样基础设施，不是优化结论。</p>
 <h2 id="主要平台"><a class="header" href="#主要平台">主要平台</a></h2>
 <div class="table-wrapper">
 <table>
@@ -2407,6 +2657,8 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>引擎不公开规则，但它的行为泄漏了规则。这一篇讲怎么从“问它问题“反推它的选择逻辑。</p>
 </blockquote>
+<h2 id="定义-32"><a class="header" href="#定义-32">定义</a></h2>
+<p><strong>GEO 黑盒逆向</strong> 是指通过设计问题去观察引擎的回答与引用，反推它的选择规则。规则不公开，但行为会泄漏规则。</p>
 <h2 id="什么是-geo-逆向"><a class="header" href="#什么是-geo-逆向">什么是 GEO 逆向</a></h2>
 <p>正面 GEO 是“我改内容 → 祈祷引擎引用“。逆向 GEO 反过来：<strong>把引擎当黑盒，控制输入、观察输出，反推它的筛选规则，再按规则施工。</strong></p>
 <p>你没法读它的代码，但它每次回答都在“泄题“——引用了谁、放在第几位、抄了哪一段，这些都是可观测数据。攒够数据，规则就浮出来了。</p>
@@ -2460,6 +2712,8 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>竞品被引用是现成的答案——它已经替你通过了引擎的考试。逆向它，比自创快。</p>
 </blockquote>
+<h2 id="定义-33"><a class="header" href="#定义-33">定义</a></h2>
+<p><strong>竞品引用逆向</strong> 是指拆解竞品被哪些页面、以什么形式引用，从而复用它已经通过的路径。</p>
 <h2 id="核心思路"><a class="header" href="#核心思路">核心思路</a></h2>
 <p>你零引用、竞品高引用，差距一定藏在可观测的差异里：<strong>被引的具体是哪几个页面？什么格式？发在哪？有什么你没有的硬信息？</strong> 把这几个问题用数据回答完，施工清单自然出来。这叫引用差距分析（citation gap analysis）。</p>
 <h2 id="五步拆解法"><a class="header" href="#五步拆解法">五步拆解法</a></h2>
@@ -2516,6 +2770,8 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>中文 GEO 不是英文 GEO 的翻译版。信源、阵地、规则全不同，一套打法不能两地用。</p>
 </blockquote>
+<h2 id="定义-34"><a class="header" href="#定义-34">定义</a></h2>
+<p><strong>国内外 GEO 结构性差异</strong> 是指中文与海外生态在信源、内容阵地与平台规则上的系统性不同，因此同一套打法不能两地照搬。</p>
 <h2 id="一张表看懂差异"><a class="header" href="#一张表看懂差异">一张表看懂差异</a></h2>
 <div class="table-wrapper">
 <table>
@@ -2577,6 +2833,8 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>中文引擎给官方媒体内容的引用权重，是海外没有的独特层。这一篇讲清它是什么、怎么合规地用。</p>
 </blockquote>
+<h2 id="定义-35"><a class="header" href="#定义-35">定义</a></h2>
+<p><strong>官媒信源层</strong> 是指中文引擎对官方媒体内容的额外引用权重。这一层在海外生态里没有对应物，也是中文 GEO 独有的抓手。</p>
 <h2 id="触发线索先声明取证状态"><a class="header" href="#触发线索先声明取证状态">触发线索（先声明取证状态）</a></h2>
 <p>本节因 2026-11-03 X 帖 <a href="https://x.com/ai_chuhai/status/2117702589865189525">@ai_chuhai「GEO中官媒全体名单有1400+家」</a> 而立项（386 赞 / 5.4 万浏览，fxtwitter API 核验）。<strong>该帖正文为 X Article 长文，正文全文未能抓取</strong>（仅获标题与预览“文中事实均已对照原始公告、标准原文“）——下文方法论基于公开可核实的机制撰写，帖内具体名单未收录、不转述。</p>
 <h2 id="为什么官媒在中文-geo-里权重特殊"><a class="header" href="#为什么官媒在中文-geo-里权重特殊">为什么官媒在中文 GEO 里权重特殊</a></h2>
@@ -2622,6 +2880,8 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>GEO 领域行为漂移快，静态知识库会过期。这一篇是“活页“：只记已核实的信号，低频维护。</p>
 </blockquote>
+<h2 id="定义-36"><a class="header" href="#定义-36">定义</a></h2>
+<p><strong>行业信号日志</strong> 是指只记录已核实变化的动态清单，过时条目标注而不删除，用来判断方法是否过期。</p>
 <h2 id="收录规则先立规矩防止变成信息垃圾场"><a class="header" href="#收录规则先立规矩防止变成信息垃圾场">收录规则（先立规矩，防止变成信息垃圾场）</a></h2>
 <ol>
 <li><strong>只收改变打法的信号</strong>：引擎政策变更、新爬虫名录、索引机制调整、重量级数据集/论文发布。营销软文、“10个技巧“类清单不收。</li>
@@ -2662,6 +2922,41 @@ H2：参考来源                  → 真实可点开的链接
 <li><input disabled="" type="checkbox"> Google AI Overviews 引用来源政策是否进一步收紧</li>
 <li><input disabled="" type="checkbox"> GEO-Bench 反制机制是否上线生产环境（黑帽窗口期倒计时）</li>
 </ul>
+<h2 id="怎么用这份日志四步"><a class="header" href="#怎么用这份日志四步">怎么用这份日志（四步）</a></h2>
+<p>第一步，<strong>先看置信级</strong>。官方公告与一手实测才当作事实；行业分析与传闻只当线索，不能当依据。判断之前先看这一栏，能省掉大部分误用。</p>
+<p>第二步，<strong>只找「对打法的影响」那一行</strong>。没有这一行的信号，说明写的人没想清它对行动的意义，价值有限。有这一行，就知道该改哪个动作。</p>
+<p>第三步，<strong>每月回到待跟踪清单</strong>。清单里的四项，任何一项出现新证据，就落成正文条目；没证据就继续挂着，不要为了更新而更新。</p>
+<p>第四步，<strong>交叉验证再动手</strong>。一个信号要改你的方法论之前，至少找到两处独立来源。只有一处时，等一个月再看。</p>
+<p>四步不用全做。时间有限时只做前两步，能避开绝大多数误判。</p>
+<h2 id="信号分级的实操尺度"><a class="header" href="#信号分级的实操尺度">信号分级的实操尺度</a></h2>
+<p>置信级不是形容词，它反过来决定你花多少资源跟。</p>
+<ul>
+<li><strong>高</strong>：官方文档、API 字段、可复算的数据集。这类可以直接改方法，改完写进知识库正文。</li>
+<li><strong>中</strong>：厂商自报研究、行业分析、单次实测。这类用来定方向，不直接改结论。要用就先做一次小规模验证。</li>
+<li><strong>低</strong>：传闻、单一来源、未复现的个人实验。这类只记进待跟踪清单，不进正文。</li>
+</ul>
+<p>对比一下常见做法：把「某平台发了一篇研究」直接当成结论传播，两周后原型被推翻，前面写的内容全得改。分级就是为了避开这个循环。</p>
+<p>还有一个容易混淆的点：<strong>热度不等于置信度</strong>。一条帖子有几万浏览，只能说明传播广，不能说明它说的对。日志里同时记热度与置信级，两个维度分开看。</p>
+<h2 id="数字事实本日志的几个锚点"><a class="header" href="#数字事实本日志的几个锚点">数字事实：本日志的几个锚点</a></h2>
+<ul>
+<li><strong>187,818 条</strong>：CN-GEO 数据集的去重引用规模，12 个平台终端，开源可复算。</li>
+<li><strong>12 个</strong>：该数据集覆盖的平台终端数。</li>
+<li><strong>4 项</strong>：当前待跟踪清单的条目数，只在出现新证据时才落地。</li>
+<li><strong>每月一次</strong>：常规维护频率；引擎大版本更新时加密到每周。</li>
+<li><strong>3 条</strong>：首批落地的信号条目数（2026-11-05 建立时）。</li>
+</ul>
+<p>这几个数字合起来说明一件事：这份日志的规模是刻意压小的。信号少而硬，比多而软有用。</p>
+<h2 id="常见问题-8"><a class="header" href="#常见问题-8">常见问题</a></h2>
+<p><strong>问：为什么不直接订阅新闻，而要维护这份日志？</strong></p>
+<p>答：新闻量大且多半与打法无关。日志只留「能改变动作」的信号，并且带置信级与影响判断。前者是信息，后者是决策依据。</p>
+<p><strong>问：过时的条目为什么留着不删？</strong></p>
+<p>答：保留判断演变轨迹。半年后回看，你能看到哪些结论被推翻、为什么会推错，这比读到一条新结论有用。</p>
+<p><strong>问：日志多久更新一次？</strong></p>
+<p>答：常规每月一次。引擎大版本更新时临时加密到每周，稳定后回落。没有新信号时不硬凑内容。</p>
+<p><strong>问：能不能只看结论不看过程？</strong></p>
+<p>答：不行。结论会过期，过程（怎么核、用什么口径、哪一步存疑）不会。遇到新场景时，能复用是过程。</p>
+<p><strong>问：中文和外文信源怎么分配？</strong></p>
+<p>答：中文信源看平台生态与信源池变化，外文信源看论文与引擎政策。两类都要看，因为国内打法常滞后于海外半年到一年。</p>
 <h2 id="维护记录"><a class="header" href="#维护记录">维护记录</a></h2>
 <div class="table-wrapper">
 <table>
@@ -2681,32 +2976,79 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>三组独立数据研究，说明 AI Overviews 的引用规律与优化空间。</p>
 </blockquote>
+<h2 id="定义-37"><a class="header" href="#定义-37">定义</a></h2>
+<p><strong>AI Overviews 引用行为研究</strong> 是指用多组独立数据观察 AI Overviews 引用了哪些页面、引用出现在什么位置，而不是凭单个案例推断规律。</p>
+<p>结论先行：引用不是运气。它有三个可观察的规律，位置、排名、结构，三者都能被优化。</p>
 <h2 id="研究-1cxl-引用位置研究2026-03独立机构置信较高"><a class="header" href="#研究-1cxl-引用位置研究2026-03独立机构置信较高">研究 1：CXL 引用位置研究（2026-03，独立机构，置信较高）</a></h2>
 <ul>
 <li>方法：分析 100 条 Google AI Overview 引用，定位被引片段在源页面内的位置。</li>
 <li>发现：被引用片段集中在页面<strong>中前部的直接回答区</strong>，不是随机分布。</li>
 <li>行动含义：把可摘录的答案写进页面前 1/3，每个小节开头。</li>
 <li>链接：https://cxl.com/blog/google-ai-overview-citation-sources/</li>
+<li>样本量说明：100 条引用是小样本，只能支撑「位置集中」这个方向性结论，不能推出精确比例。</li>
 </ul>
+<p>为什么位置重要？因为检索管线的上下文窗口有限。引擎截取页面时优先取前部内容，写在后半页的答案，被读取的机会本身就少。</p>
 <h2 id="研究-2shadow-引用范围研究2026置信中等"><a class="header" href="#研究-2shadow-引用范围研究2026置信中等">研究 2：Shadow 引用范围研究（2026，置信中等）</a></h2>
 <ul>
-<li>数据点：97% 的 AI Overviews 引用来自自然排名前 20；排名 #1 页面仅约 12% 被引用。</li>
-<li>解读：SEO 是入场券（进前 20 才有资格），但头部 ≠ 引用；页面内“可回答性“决定第二关。</li>
+<li>数据点：97% 的 AI Overviews 引用来自自然排名前 20；排名第一的页面仅约 12% 被引用。</li>
+<li>解读：SEO 是入场券（进前 20 才有资格），但头部不等于引用本身；页面内「可回答性」决定第二关。</li>
 <li>链接：https://www.shadow.inc/resources/cited-google-ai-overviews</li>
+<li>一个容易被忽略的推论：排名第一的页面也只有约 12% 被引用，说明大部分答案采自不同页面的不同段落，页面整体质量不等于被引概率。</li>
 </ul>
+<p>这条数据把「SEO 已死」的说法直接否掉。真正的顺序是：先有排名资格，再谈可摘录性。跳过第一步做第二步，等于在没有候选资格的情况下优化表现。</p>
 <h2 id="研究-3wellows-七因素分析2025-12厂商口径置信中等"><a class="header" href="#研究-3wellows-七因素分析2025-12厂商口径置信中等">研究 3：Wellows 七因素分析（2025-12，厂商口径，置信中等）</a></h2>
 <ul>
-<li>方法：15,847 条 AI Overview 结果 × 63 行业。</li>
+<li>方法：15,847 条 AI Overview 结果 × 63 个行业。</li>
 <li>归纳 7 大引用因素：内容结构、权威性、新鲜度、实体清晰度、语义匹配、页面体验、Schema。</li>
 <li>注意：厂商自报研究，方法论未完全公开，作方向参考。</li>
 <li>链接：https://wellows.com/blog/google-ai-overviews-ranking-factors/</li>
+<li>样本量意义：15,847 条结果跨 63 个行业，是本页三组研究里样本最大的，但属于商业公司口径，不宜当独立结论引用。</li>
 </ul>
-<h2 id="综合结论"><a class="header" href="#综合结论">综合结论</a></h2>
-<ol>
-<li>先保证传统 SEO 进前 20（地基）。</li>
-<li>再优化页面内可摘录性（答案前置+结构化+数据锚点）。</li>
-<li>引用格局在漂移（2025→2026 引用来源放宽），监测要持续而非一次性。</li>
-</ol>
+<p>七个因素里，本页能直接落地的有三个：内容结构（H2 分节、答案前置）、实体清晰度（定义句统一）、Schema（结构化数据与可见内容一致）。</p>
+<h2 id="数字事实六个可引用的锚点"><a class="header" href="#数字事实六个可引用的锚点">数字事实：六个可引用的锚点</a></h2>
+<ul>
+<li><strong>100 条</strong>：CXL 研究分析的引用样本量。</li>
+<li><strong>97%</strong>：引用来自自然排名前 20 的页面占比（Shadow）。</li>
+<li><strong>12%</strong>：排名第一的页面被引用的大致比例（同上）。</li>
+<li><strong>15,847 条</strong>：Wellows 分析的 AI Overview 结果数。</li>
+<li><strong>63 个</strong>：该研究覆盖的行业数。</li>
+<li><strong>7 个</strong>：研究归纳的引用影响因素数量。</li>
+</ul>
+<p>六个数字里，只有 97% 与 12% 是「结构性规律」，其余是样本规模描述。引用时别把样本量当成效应量。</p>
+<p>还有一个容易误读的地方：这些研究都测的是「已发表的引用」，没测「被读过但没被引」的部分。后者无法观测，所以任何关于「引用率」的估算都偏高。</p>
+<h2 id="三组数据怎么合起来用"><a class="header" href="#三组数据怎么合起来用">三组数据怎么合起来用</a></h2>
+<p>三组研究回答的是三个不同问题：位置（在哪）、资格（排第几）、因素（凭什么）。</p>
+<ul>
+<li>位置决定「写在哪」：答案写在页面前 1/3，每节开头给结论。</li>
+<li>资格决定「有没有机会」：先做传统 SEO 进前 20，这是硬门槛。</li>
+<li>因素决定「怎么写」：结构、实体、Schema 三项最可控。</li>
+</ul>
+<p>三者不冲突。位置与因素都是页面内动作，资格是站外动作，两条线并行。三组数据的样本规模也不在一个量级，对比引用时要分清：100 条是位置研究，15,847 条是因素研究，不能拿样本大的那份去否定样本小的那份结论。</p>
+<p>一个常见误判是把「被引用」当成「被认可」。引用只说明这段文字对回答问题有用，不说明引擎推荐你。对比一下「提到品牌名」和「引用页面链接」两种情形：前者是曝光，后者才是证据链，两者要分开统计。</p>
+<h2 id="操作步骤把研究落成动作"><a class="header" href="#操作步骤把研究落成动作">操作步骤：把研究落成动作</a></h2>
+<p>第一步，<strong>量位置</strong>。打开被引用过的页面，把被引片段标出来，看它落在第几段。落点在页面后半，就把这段前移。</p>
+<p>第二步，<strong>补资格</strong>。查目标页的自然排名，进不了前 20 的先做 SEO，别急着加内容。</p>
+<p>第三步，<strong>改结构</strong>。每个 H2 开头给一句能独立成句的结论，含数字或定义。这句话就是被摘走的那句。</p>
+<p>第四步，<strong>核对 Schema</strong>。JSON-LD 声明的类型必须与页面可见内容一致。声明 FAQPage 但正文没有问答，会被当成自我声明，反而扣分。</p>
+<p>第五步，<strong>复测</strong>。改动上线后隔 7 天、14 天各看一次同一批问题，比较引用来源有没有变化。</p>
+<h2 id="常见问题-9"><a class="header" href="#常见问题-9">常见问题</a></h2>
+<p><strong>问：AI Overviews 只引用大站，新站没戏？</strong></p>
+<p>答：97% 引用来自自然排名前 20，新站短期进不去。但 Perplexity 等引擎对新鲜内容容忍度高，可以先在那里验证可引用性，再回头攻 AI Overviews。</p>
+<p><strong>问：引用位置真的这么重要？</strong></p>
+<p>答：样本只有 100 条，结论是方向性的但一致。实践上把答案前置成本极低，收益不确定但不亏。</p>
+<p><strong>问：Schema 能直接提高被引概率吗？</strong></p>
+<p>答：不能直接。它影响的是机器理解页面的效率。并且声明与可见内容必须一致，否则是负信号。</p>
+<p><strong>问：这类研究多久会过期？</strong></p>
+<p>答：引用格局在漂移。2025 到 2026 引用来源在放宽，因此需要持续监测，不能拿一次性数据当长期结论。</p>
+<h2 id="延伸阅读-31"><a class="header" href="#延伸阅读-31">延伸阅读</a></h2>
+<ul>
+<li>CXL 引用位置研究：https://cxl.com/blog/google-ai-overview-citation-sources/</li>
+<li>Shadow 引用范围研究：https://www.shadow.inc/resources/cited-google-ai-overviews</li>
+<li>Wellows 七因素分析：https://wellows.com/blog/google-ai-overviews-ranking-factors/</li>
+<li>英文引擎画像：https://www.wowagent.top/pages/geo-book/guide/06-major-engines.html</li>
+<li>CN-GEO 数据集（中文侧对照）：https://github.com/yaojingang/GEOLab</li>
+<li>GEO 论文合集：https://arxiv.org/abs/2509.08919</li>
+</ul>
 <hr>
 <p><em>上一篇：<a href="#行业动态信号日志">行业动态信号日志</a> ｜ 下一篇：<a href="#案例-2中文引擎实测">中文引擎实测案例</a></em></p>
 <div style="break-before: page; page-break-before: always;"></div>
@@ -2714,37 +3056,89 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>国产六大引擎引用行为的一手实测数据与研究方法。</p>
 </blockquote>
+<h2 id="定义-38"><a class="header" href="#定义-38">定义</a></h2>
+<p><strong>中文引擎实测</strong> 是指在相同问题下，用统一记录格式逐个测国内主流引擎的回答与引用，得到可比较的一手数据。</p>
+<p>不做实测的 GEO 是猜。做了实测才知道：同一个问题，六家引擎各引谁、各信什么。</p>
 <h2 id="案例国产-ai-引擎-geo-实测研究2026-08"><a class="header" href="#案例国产-ai-引擎-geo-实测研究2026-08">案例：国产 AI 引擎 GEO 实测研究（2026-08）</a></h2>
 <ul>
-<li><strong>方法</strong>（jinghao-leon.github.io/geo-research-cn）：12 个标准化问题 × 6 引擎（豆包、DeepSeek、腾讯元宝、通义千问、文心一言、Kimi）单次实测 + 97 次多次采样压噪声。</li>
-<li><strong>产出</strong>：量化各引擎引用率、信源域名偏好、GEO 渠道打法差异。</li>
+<li><strong>方法</strong>：12 个标准化问题，6 个引擎（豆包、DeepSeek、腾讯元宝、通义千问、文心一言、Kimi），单次实测加 97 次多次采样压噪声。</li>
+<li><strong>产出</strong>：量化各引擎的引用率、信源域名偏好、GEO 渠道打法差异。</li>
 <li><strong>可复用点</strong>：
 <ol>
-<li>多采样对抗随机性——单次提问结果不能作为决策依据。</li>
-<li>按引擎拆信源偏好——同一内容在不同引擎的引用渠道完全不同（元宝偏公众号、豆包偏头条系）。</li>
+<li>多采样对抗随机性。单次提问的结果不能作为决策依据。</li>
+<li>按引擎拆信源偏好。同一内容在不同引擎的引用渠道完全不同，元宝偏公众号，豆包偏头条系。</li>
 </ol>
 </li>
 <li>链接：https://jinghao-leon.github.io/geo-research-cn/</li>
+<li>样本说明：12 个问题属于小样本，结论只能说明「渠道偏好方向」，不能推出各引擎的精确引用份额。</li>
 </ul>
+<p>为什么 12 个问题就够做方向判断？因为要看的不是排名，是「引用域名落在哪一类平台」。这个信号在问题集里出现三五次就能看见，不需要上百题。</p>
 <h2 id="案例本地服务被-ai-略过的原因研究英文对照pickedbyagentscom"><a class="header" href="#案例本地服务被-ai-略过的原因研究英文对照pickedbyagentscom">案例：本地服务被 AI 略过的原因研究（英文对照，pickedbyagents.com）</a></h2>
 <ul>
-<li><strong>方法</strong>：对 2,383 个城市收集 AI 助手对 HVAC（暖通空调）本地商家的推荐结果与理由，数据集开源（github.com/gregm711/ai-assistant-hvac-picks）。</li>
+<li><strong>方法</strong>：对 2,383 个城市收集 AI 助手对 HVAC（暖通空调）本地商家的推荐结果与理由，数据集开源。</li>
 <li><strong>发现</strong>：AI 略过本地商家的主因是信息缺失与第三方信号弱，而非规模小。</li>
-<li><strong>含义</strong>：本地生意的 GEO = Google Business Profile +  Yelp/点评类平台 + 结构化官网三件套。</li>
+<li><strong>含义</strong>：本地生意的 GEO 是三件套——Google Business Profile、Yelp 或点评类平台、结构化官网。</li>
 <li>链接：https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors</li>
+<li>开源数据集：https://github.com/gregm711/ai-assistant-hvac-picks</li>
+<li>迁移到中文市场：对应的是高德或百度地图商户信息、大众点评、以及官网的结构化门店数据。三者缺一，AI 就说不出你的营业时间与地址。</li>
 </ul>
+<p>这条案例最有用的地方是把「小商家做不了 GEO」这个错觉拆掉。2,383 个城市的数据显示，被略过的原因是信息缺失，不是体量。</p>
 <h2 id="案例x-上的双界面架构实验the_muhib2026"><a class="header" href="#案例x-上的双界面架构实验the_muhib2026">案例：X 上的双界面架构实验（@The_Muhib，2026）</a></h2>
 <ul>
-<li>人看单页落地页；同域名托管数千个结构化 .md 文件供 AI 读取（llms.txt 哲学放大）。</li>
-<li>属个人实验阶段（探索性自述，置信低），但方向与“AI Interface“思潮一致。</li>
+<li>人看单页落地页，同域名托管数千个结构化 .md 文件供 AI 读取，是 llms.txt 哲学的放大版。</li>
+<li>属个人实验阶段（探索性自述，置信低），但方向与「给 AI 一个界面」的思潮一致。</li>
 <li>链接：https://x.com/The_Muhib/status/2117936346996355462</li>
+<li>注意：这是个人自述，没有第三方复现，只能当思路参考，不能当方法结论。</li>
 </ul>
+<h2 id="数字事实五个可引用的锚点-1"><a class="header" href="#数字事实五个可引用的锚点-1">数字事实：五个可引用的锚点</a></h2>
+<ul>
+<li><strong>6 个引擎</strong>：豆包、DeepSeek、腾讯元宝、通义千问、文心一言、Kimi，中文市场第一批实测对象。</li>
+<li><strong>12 个问题</strong>：单次实测的问题集规模。</li>
+<li><strong>97 次采样</strong>：用于压制随机性的多次采样次数。</li>
+<li><strong>2,383 个城市</strong>：本地服务案例的数据规模，覆盖 HVAC 商家推荐结果。</li>
+<li><strong>28.1% / 20.5% / 29% 到 37.7%</strong>：豆包的 iesdouyin、元宝的 qq.com、百度 AI 的 baidu.com 在各自引用中的占比（CN-GEO 数据集，187,818 条去重引用）。这三个数字说明中文引擎的内容池割据程度。</li>
+</ul>
+<p>对比海外引擎的「同一批网页不同排序」，这三个数字解释了为什么中文 GEO 的第一步是选阵地。</p>
+<h2 id="实测怎么做五步流程"><a class="header" href="#实测怎么做五步流程">实测怎么做：五步流程</a></h2>
+<p>第一步，<strong>定问题集</strong>。12 到 20 个客户真会问的问题，覆盖品类词、比较词、场景词。写下来之后冻结，后续每轮都用同一批。</p>
+<p>第二步，<strong>选引擎</strong>。至少覆盖豆包、DeepSeek、元宝、通义、文心、Kimi 六家。哪家是你的主要流量来源，就加密采样。</p>
+<p>第三步，<strong>每引擎跑 3 次以上</strong>。同问题重复提问，记录品牌有没有被提到、位次大概在哪、引用了哪些域名。3 次结果差异大，说明该问题不稳定，要加采样次数。</p>
+<p>第四步，<strong>记表格</strong>。一行一次采样，字段固定：引擎、问题、是否提及、引用域名列表、日期。字段不固定，后面没法比。</p>
+<p>第五步，<strong>四周后复测</strong>。同一批问题、同一批引擎、同一套字段，比对新旧记录。没变化就回去检查内容与阵地，别急着加预算。</p>
+<h2 id="三个常见误判"><a class="header" href="#三个常见误判">三个常见误判</a></h2>
+<ul>
+<li><strong>把单次结果当结论</strong>：AI 回答有随机性，同一问题两次答案可能完全不同。至少 3 次取多数。</li>
+<li><strong>只测自己有没有被提到</strong>：真正有信息量的是「谁被提到了」。竞品分布才是资源分配依据。</li>
+<li><strong>把引用当成推荐</strong>：被引用只说明这段文字对回答问题有用，不等于引擎在推荐你。两者要分开统计。</li>
+</ul>
+<h2 id="常见问题-10"><a class="header" href="#常见问题-10">常见问题</a></h2>
+<p><strong>问：做一次完整实测要花多少时间？</strong></p>
+<p>答：六引擎各 3 次、12 个问题，大约需要 2 到 3 小时人工，主要在记录与整理。用固定表格能压缩到 1 小时左右。</p>
+<p><strong>问：为什么必须多次采样？</strong></p>
+<p>答：生成式模型输出带随机性，同问题两次答案可能给出不同品牌。单次采样无法区分「稳定被提及」和「碰巧被提及」。</p>
+<p><strong>问：只测一家引擎行不行？</strong></p>
+<p>答：不行。六家的信源池差异极大，只测一家会得出偏斜结论。比如只在豆包测试，会误以为头条系内容就是全部答案。</p>
+<p><strong>问：实测数据要对外公布吗？</strong></p>
+<p>答：不必。它首先是自己的决策依据。要公布就写清问题集、采样次数与日期，否则别人无法复核。</p>
+<p><strong>问：多久复测一次？</strong></p>
+<p>答：至少每 4 周一次。引用格局在漂移，两三个月前的结论可能已经过期。</p>
 <h2 id="方法论迁移清单"><a class="header" href="#方法论迁移清单">方法论迁移清单</a></h2>
 <ul>
-<li><input disabled="" type="checkbox"> 为你的业务定 12-20 个标准问题集。</li>
-<li><input disabled="" type="checkbox"> 每引擎采样 ≥3 次取均值。</li>
-<li><input disabled="" type="checkbox"> 记录引用域名分布，找出你的目标引擎偏好的信源类型。</li>
+<li><input disabled="" type="checkbox"> 为你的业务定 12 到 20 个标准问题集。</li>
+<li><input disabled="" type="checkbox"> 每引擎采样 3 次以上取均值。</li>
+<li><input disabled="" type="checkbox"> 记录引用域名分布，找出目标引擎偏好的信源类型。</li>
 <li><input disabled="" type="checkbox"> 把内容铺到偏好渠道，4 周后复测。</li>
+<li><input disabled="" type="checkbox"> 每次采样记下「谁被引用」，不只看自己。</li>
+<li><input disabled="" type="checkbox"> 保留原始记录与日期，方便后续对比。</li>
+</ul>
+<h2 id="延伸阅读-32"><a class="header" href="#延伸阅读-32">延伸阅读</a></h2>
+<ul>
+<li>国产引擎实测研究：https://jinghao-leon.github.io/geo-research-cn/</li>
+<li>本地服务案例报告：https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors</li>
+<li>HVAC 数据集：https://github.com/gregm711/ai-assistant-hvac-picks</li>
+<li>双界面架构实验：https://x.com/The_Muhib/status/2117936346996355462</li>
+<li>CN-GEO 中文引用数据集：https://github.com/yaojingang/GEOLab</li>
+<li>采样纪律（本站进阶篇）：<a href="#采样纪律与证据分级">12-sampling-discipline.md</a></li>
 </ul>
 <hr>
 <p><em>上一篇：<a href="#案例-1ai-overviews-引用行为研究">AI Overviews 引用研究</a> ｜ 下一篇：<a href="#案例-3品牌-geo-案例与效应">品牌 GEO 案例</a></em></p>
@@ -2753,37 +3147,78 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>品牌层面可借鉴的 GEO 效应数据与打法。</p>
 </blockquote>
+<h2 id="定义-39"><a class="header" href="#定义-39">定义</a></h2>
+<p><strong>品牌 GEO 案例数据</strong> 是指已公开的品牌层面效应数据。引用时必须标注来源性质与置信度，厂商自报的数据不能当独立结论。</p>
+<p>同一个品牌名，在 AI 答案里的存在感取决于三件事：有没有第三方在提你、提你的人可不可信、你的实体信息在各处是否一致。案例的价值在于给出可复用的动作，而不是给出一句「做 GEO 有用」。</p>
 <h2 id="案例-1wikipedia-效应presencai自报研究置信中等"><a class="header" href="#案例-1wikipedia-效应presencai自报研究置信中等">案例 1：Wikipedia 效应（presenc.ai，自报研究，置信中等）</a></h2>
 <ul>
 <li>数据：有详细 Wikipedia 词条的品牌获得 AI 提及是无词条品牌的 <strong>3.2 倍</strong>。</li>
-<li>背景估计：Wikipedia 占 LLM 训练语料 5-15%，单源占比畸高。</li>
+<li>背景估计：Wikipedia 占 LLM 训练语料 5% 到 15%，单源占比畸高。</li>
 <li>打法：先积累第三方媒体报道满足关注度 → 创建/完善词条 → Wikidata 同步结构化数据。</li>
 <li>链接：https://presenc.ai/research/wikipedia-effect-on-ai-brand-visibility</li>
+<li>注意：3.2 倍是厂商自报口径，样本与方法未公开，只能当方向参考，不能当承诺。</li>
 </ul>
+<p>为什么百科有效？因为模型训练语料里，百科是少见的「一段话讲清一个实体」的文本形态：定义、别名、所属类别、关键事实齐全。这类文本正好是模型学实体关系时最好用的材料。</p>
+<p>对中文市场的补充：百度百科在百度 AI 的引用里权重明显。CN-GEO 数据集显示 baidu.com 占百度 AI 引用的 29% 到 37.7%，Top8 集中度超过 66%。不做百度百科、百家号、百度知道，基本进不去百度的候选池。</p>
 <h2 id="案例-2earned-media-偏好arxiv250908919论文置信较高"><a class="header" href="#案例-2earned-media-偏好arxiv250908919论文置信较高">案例 2：earned media 偏好（arXiv:2509.08919，论文，置信较高）</a></h2>
 <ul>
-<li>《Generative Engine Optimization: How to Dominate AI Search》（2025）：AI 搜索引擎系统性偏好第三方赢得媒体而非品牌自有内容。</li>
-<li>打法含义：预算分配上第三方评测/媒体内容 &gt; 官网自夸页；官网定位为“事实源“（specs、定价、文档），第三方定位为“背书源“。</li>
+<li>《Generative Engine Optimization: How to Dominate AI Search》（2025）：AI 搜索引擎系统性偏好第三方赢得媒体，而非品牌自有内容。</li>
+<li>打法含义：预算分配上，第三方评测与媒体报道优先于官网自夸页；官网定位为事实源（规格、定价、文档），第三方定位为背书源。</li>
 <li>链接：https://arxiv.org/abs/2509.08919</li>
+<li>反直觉之处：官网写得再漂亮，AI 更愿意引一个第三方说「这家不错」，因为第三方内容在语料里承担的是评价角色。</li>
 </ul>
+<p>这条与国内数据互相印证。中文 AI 引用里品牌官网只占 1.37%（187,818 条去重引用），主战场在第三方阵地。两个市场结论一致，只是中文侧更极端。</p>
+<p>实践顺序：先把官网做成可查的事实源（参数、价格、边界写清楚），再把同样的说法铺到第三方。顺序倒了会浪费，因为第三方引用你时需要一个可信落点。</p>
 <h2 id="案例-3reddit-声量--ai-提及semaiai--praisedco行业口径置信中等"><a class="header" href="#案例-3reddit-声量--ai-提及semaiai--praisedco行业口径置信中等">案例 3：Reddit 声量 → AI 提及（semai.ai / praised.co，行业口径，置信中等）</a></h2>
 <ul>
-<li>B2B 品牌在 Reddit 垂直子版块的真实讨论被 AI 大量检索引用。</li>
+<li>B2B 品牌在 Reddit 垂直子版块的真实讨论会被 AI 大量检索引用。</li>
 <li>合规打法：员工实名参与（披露身份）、回答真实问题、积累历史帖；不买赞不刷评。</li>
 <li>链接：https://semai.ai/blogs/the-role-of-reddit-and-forums-in-ai-brand-mentions/ ｜ https://praised.co/blog/reddit-wikipedia-llm-sources</li>
+<li>判断标准：讨论里出现「具体使用场景 + 具体问题 + 具体解法」的帖子才有引用价值，纯推荐帖会被模型当作广告过滤掉。</li>
 </ul>
+<p>中文侧的对应物是知乎、小红书、少数派、V2EX 这类有真实讨论的社区。同样的规则适用：实名、讲问题、给细节。</p>
 <h2 id="案例-4geo-领域协作演化arxiv260827631论文置信较高"><a class="header" href="#案例-4geo-领域协作演化arxiv260827631论文置信较高">案例 4：GEO 领域协作演化（arXiv:2608.27631，论文，置信较高）</a></h2>
 <ul>
-<li>《Beyond the Vacuum》：当竞品也在做 GEO 时，最优改写策略随竞争格局变化——GEO 是博弈不是静态最优。</li>
+<li>《Beyond the Vacuum》：当竞品也在做 GEO 时，最优改写策略随竞争格局变化。GEO 是博弈，不是静态最优。</li>
 <li>含义：监测竞品引用动态与监测自身同等重要。</li>
 <li>链接：https://arxiv.org/abs/2608.27631</li>
+<li>可执行动作：每次采样记录里同时记「谁被引用了」，不只看自己有没有出现。</li>
 </ul>
-<h2 id="品牌实体沉淀通用套路"><a class="header" href="#品牌实体沉淀通用套路">品牌实体沉淀通用套路</a></h2>
-<ol>
-<li>一个名字：品牌实体全网统一表述。</li>
-<li>一张网：官网-GitHub-X-LinkedIn-Wikidata sameAs 互链。</li>
-<li>一组锚点：品牌+品类固定搭配在第三方内容中反复共现。</li>
-</ol>
+<p>这一条解释了为什么「照抄最优模板」会失效。同类内容都在优化时，差异来自别人没覆盖的角度：更细的场景、更硬的数字、更明确的边界。</p>
+<h2 id="数字事实四个可引用的锚点"><a class="header" href="#数字事实四个可引用的锚点">数字事实：四个可引用的锚点</a></h2>
+<p>品牌 GEO 的说法要落在这几个数字上，否则容易变成空口建议。</p>
+<ul>
+<li><strong>3.2 倍</strong>：有详细 Wikipedia 词条的品牌，AI 提及是无词条品牌的 3.2 倍（presenc.ai 自报，置信中等）。</li>
+<li><strong>5% 到 15%</strong>：Wikipedia 在 LLM 训练语料中的估计占比（背景估计，非精确测量）。</li>
+<li><strong>1.37%</strong>：中文 AI 引用里品牌官网的直接引用占比（CN-GEO 数据集，187,818 条去重引用，置信高）。</li>
+<li><strong>29% 到 37.7%</strong>：baidu.com 在百度 AI 引用中的占比（同数据集）。Top8 集中度超过 66%。</li>
+</ul>
+<p>四个数字指向同一个结论：<strong>品牌要出现在别人说话的地方，并且说同一件事。</strong></p>
+<h2 id="操作步骤品牌实体沉淀四步"><a class="header" href="#操作步骤品牌实体沉淀四步">操作步骤：品牌实体沉淀四步</a></h2>
+<p>第一步，<strong>定一个名字</strong>。品牌实体全网统一表述：中文名、英文名、域名、作者名，四处逐字一致。别名可以有，但主名只能一个。</p>
+<p>第二步，<strong>把名字挂到同一张网上</strong>。官网、GitHub、X、LinkedIn、Wikidata 用 <code>sameAs</code> 互链，让机器确认这些账号属于同一个实体。缺一环，模型就把你当成两个人。</p>
+<p>第三步，<strong>在第三方内容里固定搭配</strong>。品牌名加品类词（例如「XX 加 GEO 知识库」）在第三方文章里反复共现。共现次数决定了模型把这两个词连起来的强度。</p>
+<p>第四步，<strong>积累可引用的证据段</strong>。每篇外部内容里放一段自包含的事实段：有数字、有口径、有出处。检索是按段落选材的，整篇文章写得好但每段都空，等于没有材料。</p>
+<p>四步做完再谈分发渠道。顺序错了，铺得越多，实体越乱。</p>
+<h2 id="常见问题-11"><a class="header" href="#常见问题-11">常见问题</a></h2>
+<p><strong>问：没有媒体报道，能先做百科吗？</strong></p>
+<p>答：很难。百科的关注度要求通常靠第三方报道满足，先做报道再提词条。直接提容易被拒，反复被拒还会影响后续审核印象。</p>
+<p><strong>问：Reddit 或者知乎发帖算不算作弊？</strong></p>
+<p>答：看方式。实名、披露身份、回答真实问题、长期积累，是正常参与；买赞、刷评、批量软文，会被模型当广告过滤，还可能被平台处罚。</p>
+<p><strong>问：官网还要不要投入？</strong></p>
+<p>答：要，但角色变了。官网是事实源：参数、价格、边界、文档写清楚，让第三方引用你时有落点。国内官网直接引用占比只有 1.37%，别指望它承担主要曝光。</p>
+<p><strong>问：怎么判断品牌实体做对了？</strong></p>
+<p>答：问 AI「XX 是什么」，如果它把你的中文名、域名、作者、内容方向说对，说明实体清晰；如果说错或者混淆同名产品，说明实体还没沉淀好。</p>
+<h2 id="延伸阅读-33"><a class="header" href="#延伸阅读-33">延伸阅读</a></h2>
+<ul>
+<li>presenc.ai 百科效应研究：https://presenc.ai/research/wikipedia-effect-on-ai-brand-visibility</li>
+<li>arXiv 2509.08919（GEO 论文）：https://arxiv.org/abs/2509.08919</li>
+<li>Reddit 与 AI 提及：https://semai.ai/blogs/the-role-of-reddit-and-forums-in-ai-brand-mentions/</li>
+<li>praised.co 信源分析：https://praised.co/blog/reddit-wikipedia-llm-sources</li>
+<li>arXiv 2608.27631（竞争博弈）：https://arxiv.org/abs/2608.27631</li>
+<li>CN-GEO 数据集：https://github.com/yaojingang/GEOLab</li>
+<li>第三方案例（AI Overviews 引用研究）：<a href="#案例-1ai-overviews-引用行为研究">01-ai-overview-studies.md</a></li>
+</ul>
 <hr>
 <p><em>上一篇：<a href="#案例-2中文引擎实测">中文引擎实测</a> ｜ 回到 <a href="#导读geo-是一条什么线">导读</a></em></p>
 <div style="break-before: page; page-break-before: always;"></div>
@@ -2791,6 +3226,8 @@ H2：参考来源                  → 真实可点开的链接
 <blockquote>
 <p>一个虚构但按真实方法论推演的完整案例：从零到被引用，每步对应本库哪一篇。</p>
 </blockquote>
+<h2 id="定义-40"><a class="header" href="#定义-40">定义</a></h2>
+<p><strong>端到端 GEO 推演</strong> 是指按真实方法论虚构一个站点从零到被引用的完整 90 天过程，用来检验流程是否自洽，不能当作真实结果引用。</p>
 <p><strong>性质声明</strong>：这是教学用虚拟案例，人物/数据为推演构造，非真实客户战报。价值在于把散在各篇的方法<strong>串成一条带时间轴的执行线</strong>，让你知道“先做什么、多久见效、怎么验证“。所有方法引用真实章节。</p>
 <h2 id="主角设定"><a class="header" href="#主角设定">主角设定</a></h2>
 <ul>

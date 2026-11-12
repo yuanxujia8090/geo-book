@@ -3,6 +3,10 @@
 > 物种定义见 [01 选型地图](01-selection-map.md)。这一组不卖工具，产出的是**机理、规则和可复算的数据**——本书多个章节的量化结论溯源到这里。
 > 数据 GitHub API 一手核验于 2026-11-06。
 
+## 定义
+
+**GEO 研究框架** 是指产出机理、规则与可复算数据的项目。它们不卖工具，价值在方法论与数据集。
+
 ## 1. cxcscmu/AutoGEO（236★ / MIT / ICLR 2026）
 
 CMU 团队（Chenyan Xiong 组）的自动 GEO 框架：从引擎行为自动提取偏好规则→按规则重写→双指标（GEO score 可见度 × GEU score 效用）评估。完整方法拆解见本库 [advanced/14 引擎偏好规则与内容重写](../advanced/14-preference-rules-rewriting.md)，本篇只记选型要点：

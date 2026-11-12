@@ -2,6 +2,10 @@
 
 > AI 判断"这个来源值不值得引用"的信号体系。
 
+## 定义
+
+**E-E-A-T** 是指经验、专业、权威、可信四类信号，引擎用它们判断一个来源值不值得在答案里引用。
+
 ## 概念
 
 E-E-A-T = Experience（经验）、Expertise（专业）、Authoritativeness（权威性）、Trustworthiness（可信度），Google 质量评估框架（Search Quality Rater Guidelines），2022 年加入首个 E。2026 年的 agentic GEO 研究（Agent2UCB，arXiv:2608.29063）明确把 E-E-A-T 式可信度检查纳入自动优化循环——说明这框架已被 AI 系统采纳为可计算信号。

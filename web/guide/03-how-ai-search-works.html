@@ -28,7 +28,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "coal";
-            window.path_to_searchindex_js = "../searchindex-e4e8339b.js";
+            window.path_to_searchindex_js = "../searchindex-139ed529.js";
         </script>
 <!-- Start loading toc.js asap -->
 <script src="../toc-40a2f85a.js"></script>
@@ -123,7 +123,7 @@
 <span class="fa-svg"><svg viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"></path></svg></span>
 </button>
 </div>
-<h1 class="menu-title">GEO 知识库</h1>
+<div class="menu-title">GEO 知识库</div>
 <div class="right-buttons">
 <a aria-label="Print this book" href="../print.html" title="Print this book">
 <span class="fa-svg" id="print-button"><svg viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"></path></svg></span>
@@ -162,26 +162,38 @@
 <blockquote>
 <p>不理解 RAG，GEO 就是玄学。这一篇讲清 AI 引擎从查询到引用的完整管线。</p>
 </blockquote>
+<h2 id="定义"><a class="header" href="#定义">定义</a></h2>
+<p><strong>AI 搜索（生成式搜索）</strong> 是指用户提问后，系统先从网页索引检索若干候选片段，再把片段与问题一起交给大模型合成答案并标注来源的过程。它与传统搜索的关键差别是检索与生成分两步，排名高不等于被引用。</p>
 <h2 id="小白版"><a class="header" href="#小白版">小白版</a></h2>
-<p>AI 搜索像开卷考试：</p>
+<p>AI 搜索像开卷考试。</p>
 <ol>
 <li>你提问（query）。</li>
-<li>系统先去“书库“里翻出最相关的几页纸（检索）。</li>
-<li>把这几页纸和你的问题一起塞给“考生“（LLM）。</li>
+<li>系统先去「书库」里翻出最相关的几页纸（检索）。</li>
+<li>把这几页纸和你的问题一起塞给「考生」（LLM）。</li>
 <li>考生用自己的话写出答案，并标注抄自哪页纸（引用）。</li>
 </ol>
-<p>GEO 就是让你的“页纸“更容易被翻到、更容易被采信。</p>
+<p>GEO 就是让你的「页纸」更容易被翻到、更容易被采信。</p>
+<p>这个比方能解释一个常见困惑：为什么排名第一的页面也可能不被引用？因为翻书的人只看自己要的那几页，不是按书架的排序取书。</p>
 <h2 id="专业版rag-管线四步"><a class="header" href="#专业版rag-管线四步">专业版：RAG 管线四步</a></h2>
-<p>RAG = Retrieval-Augmented Generation = 检索增强生成，AI 搜索的底层架构（奠基论文 arXiv:2005.11401）。</p>
+<p>RAG 是 Retrieval-Augmented Generation 的缩写，中文叫检索增强生成，是 AI 搜索的底层架构（奠基论文 arXiv:2005.11401）。</p>
 <pre><code>网页 → [Ingestion 摄取] → [Chunking 切块] → [Embedding 向量化] → 向量库
 用户query → [Retrieval 检索] → [Rerank 重排] → [Augmentation 拼装上下文] → [Generation 生成+引用]
 </code></pre>
 <ol>
-<li><strong>Ingestion + Chunking（摄取与切块）</strong>：爬虫抓取网页，切成几百 token 的块（chunk）。标题层级、列表、表格边界都会影响切块质量——结构混乱的页面切出残缺语义块。</li>
-<li><strong>Embedding（嵌入/向量化）</strong>：用嵌入模型把每个块映射成高维向量（如 2560 维），语义相近的文本向量距离近。</li>
-<li><strong>Retrieval + Rerank（检索与重排）</strong>：查询向量化后在向量库做相似度搜索（常混合 BM25 关键词检索），再经重排模型选出 top-k 块。</li>
-<li><strong>Generation（生成）</strong>：LLM 基于选中的块合成答案。系统提示通常要求标注来源，引用标记（[1][2]）即来自这一步的上下文编号。</li>
+<li><strong>Ingestion 与 Chunking（摄取与切块）</strong>：爬虫抓取网页，切成几百 token 的块。标题层级、列表、表格边界都会影响切块质量，结构混乱的页面切出的是残缺语义块。</li>
+<li><strong>Embedding（嵌入或向量化）</strong>：用嵌入模型把每个块映射成高维向量，语义相近的文本向量距离近。</li>
+<li><strong>Retrieval 与 Rerank（检索与重排）</strong>：查询向量化后在向量库做相似度搜索（常混合 BM25 关键词检索），再经重排模型选出 top-k 块。</li>
+<li><strong>Generation（生成）</strong>：LLM 基于选中的块合成答案。系统提示通常要求标注来源，引用标记就是这一步的上下文编号。</li>
 </ol>
+<h2 id="数字事实四个能对照的量级"><a class="header" href="#数字事实四个能对照的量级">数字事实：四个能对照的量级</a></h2>
+<p>管线参数不同厂商不公开，但有几个量级是公开且稳定的。</p>
+<ul>
+<li><strong>几百 token</strong>：单个切块的常见规模。块太大上下文挤，太小语义不全。</li>
+<li><strong>5 到 20 个块</strong>：重排后交给模型的候选块数。这个窗口决定了你的段落有没有机会被读到。</li>
+<li><strong>3 次</strong>：同一问题的最小采样次数，低于这个数无法区分「稳定被引用」与「偶发被引用」。</li>
+<li><strong>97%</strong>：AI Overviews 的引用来自自然排名前 20 的页面（Shadow 研究，2026，置信中等）。说明检索层与排名层高度耦合，不是两套独立体系。</li>
+</ul>
+<p>对比一个常见误解：以为「进了索引就等于有机会被引用」。实际上从索引到答案，中间还要过切块、向量召回、重排窗口三道筛，进了索引只是站到起跑线。</p>
 <h2 id="对-geo-的直接推论"><a class="header" href="#对-geo-的直接推论">对 GEO 的直接推论</a></h2>
 <div class="table-wrapper">
 <table>
@@ -189,24 +201,47 @@
 <tr><th>管线环节</th><th>GEO 动作</th></tr>
 </thead>
 <tbody>
-<tr><td>切块</td><td>每段自包含：小标题+完整答案，别让关键句依赖上文</td></tr>
+<tr><td>切块</td><td>每段自包含：小标题加完整答案，别让关键句依赖上文</td></tr>
 <tr><td>嵌入</td><td>关键词自然密集、语义清晰，避免营销黑话</td></tr>
-<tr><td>检索</td><td>覆盖用户真实提问句式（问句式标题）</td></tr>
+<tr><td>检索</td><td>覆盖用户真实提问句式，用问句式标题</td></tr>
 <tr><td>重排</td><td>权威信号、新鲜度、数据密度影响排序</td></tr>
-<tr><td>生成</td><td>可摘录性（quotability）：简洁、可独立引用的句子更易被 cite</td></tr>
+<tr><td>生成</td><td>可摘录性：简洁、可独立引用的句子更易被 cite</td></tr>
 </tbody>
 </table>
 </div>
+<p>每一条都指向同一个方向：让内容在「被切碎之后」仍然成立。整篇写好但每段不完整，等于把材料切坏。</p>
 <h2 id="两种满足查询的方式"><a class="header" href="#两种满足查询的方式">两种满足查询的方式</a></h2>
 <ul>
-<li><strong>实时检索（live retrieval）</strong>：引擎现场搜网再答（Perplexity、ChatGPT Search、AI Overviews）。GEO 见效快。</li>
-<li><strong>参数记忆（parametric memory）</strong>：答案来自训练数据（模型“记得“你）。见效慢但持久，见<a href="../advanced/06-training-data-visibility.html">进阶-训练数据</a>。</li>
+<li><strong>实时检索（live retrieval）</strong>：引擎现场搜网再答（Perplexity、ChatGPT Search、AI Overviews）。GEO 见效快，改动上线后数天可观察。</li>
+<li><strong>参数记忆（parametric memory）</strong>：答案来自训练数据，模型「记得」你。见效慢但持久，见<a href="../advanced/06-training-data-visibility.html">进阶-训练数据</a>。</li>
 </ul>
+<p>两条路不冲突。多数引擎是混合的：优先实时检索，检索不到再依赖记忆。所以「查不到你」和「模型不认识你」是两个不同的问题，要分开诊断。</p>
+<h2 id="操作步骤按管线顺序排查"><a class="header" href="#操作步骤按管线顺序排查">操作步骤：按管线顺序排查</a></h2>
+<p>不知道从哪下手时，顺着管线倒着查最快。</p>
+<p>第一步，<strong>先查生成层</strong>。拿一个你的核心问题去问引擎，看答案里有没有提到你。完全没有，往下查；提到了但没给链接，重点在可摘录性。</p>
+<p>第二步，<strong>再查重排层</strong>。同一个问题，看答案引用了谁。如果被引的都是大站与官方文档，说明你的权威信号不够，先补第三方与结构化数据。</p>
+<p>第三步，<strong>查检索层</strong>。拿你页面上一句独有的话去引擎里检索，能搜到说明进了索引，搜不到说明抓取或索引有问题。</p>
+<p>第四步，<strong>查切块层</strong>。打开被引用的页面，看被引片段是不是恰好一段完整的话。如果没有一段能独立成义，就改结构：每节开头给结论。</p>
+<p>第五步，<strong>查抓取层</strong>。用命令行抓一次页面，确认静态 HTML 里有正文。这一步不过，前面四步都是白查。</p>
+<p>五步查完，问题基本能定位到具体环节。跳过顺序直接改内容，是最常见的浪费。</p>
+<h2 id="常见问题"><a class="header" href="#常见问题">常见问题</a></h2>
+<p><strong>问：RAG 和把内容塞进训练数据有什么区别？</strong></p>
+<p>答：RAG 是提问时现查现用，内容更新后下一次检索就可能生效；训练数据是模型权重的一部分，受训练周期限制。要短期见效，先优化检索层。</p>
+<p><strong>问：为什么搜索排名高，AI 却不引用我？</strong></p>
+<p>答：排名解决的是「候选」，引用还要过三关：能不能抓到、片段是否语义完整、生成时是否选你。任何一关不过，排名再高也不会出现在答案里。</p>
+<p><strong>问：内容要多长才容易被召回？</strong></p>
+<p>答：没有统一阈值。关键是单段能独立成义：一段话讲清一件事，带术语与数字，切出来就是完整答案，而不是靠上下文才能读懂。</p>
+<p><strong>问：一个页面能被引用几次？</strong></p>
+<p>答：取决于它能回答多少问题。一个页面覆盖多个具体问题，就有多次被召回的入口；只讲一个宽泛概念，通常只在一个问题上出现。</p>
+<p><strong>问：llms.txt 会影响检索吗？</strong></p>
+<p>答：目前影响有限。少数引擎较早采纳，多数未公开承诺使用。成本低可以放，但不能替代可抓取与可引用性这两件基础工作。</p>
 <h2 id="延伸阅读"><a class="header" href="#延伸阅读">延伸阅读</a></h2>
 <ul>
 <li>RAG 奠基论文：https://arxiv.org/abs/2005.11401</li>
 <li>Databricks RAG 工作流详解：https://www.databricks.com/blog/rag-workflow</li>
 <li>RAG 管线深度解析：https://dev.to/derrickryangiggs/rag-pipeline-deep-dive-ingestion-chunking-embedding-and-vector-search-2877</li>
+<li>AI Overviews 引用研究：https://www.shadow.inc/resources/cited-google-ai-overviews</li>
+<li>训练数据可见性（本站进阶篇）：<a href="../advanced/06-training-data-visibility.html">06-training-data-visibility.md</a></li>
 </ul>
 <hr/>
 <p><em>上一篇：<a href="02-geo-vs-seo-vs-aeo.html">GEO vs SEO vs AEO</a> ｜ 下一篇：<a href="04-ai-crawlers.html">AI 爬虫与抓取</a></em></p>
@@ -225,7 +260,7 @@
 <div class="geo-footer" style="margin-top:48px;padding:18px 20px;border:1px solid var(--kami-border,#e8e6dc);background:var(--kami-parchment,#f5f4ed);border-radius:4px;font-size:14px;color:var(--kami-olive,#504e49);line-height:1.8">
 <p style="margin:0 0 6px"><strong>关于本页</strong>：AI 搜索的工作原理（RAG 入门），出自开源知识库《GEO 知识库》（入门指南板块），作者 Aaron（袁旭佳），最后更新 2026-11-06。</p>
 <p style="margin:0 0 6px"><strong>关于《GEO 知识库》</strong>：中文 GEO（Generative Engine Optimization，生成式引擎优化）实践知识库，覆盖 46 章，回答"如何让 ChatGPT、Gemini、Perplexity、豆包、DeepSeek 等 AI 搜索引用你的内容、提及你的品牌"。全书以 GitHub 一手核验数据与公开研究为据，每页标注核验日期。</p>
-<p style="margin:0"><strong>来源</strong>：<a href="https://www.wowagent.top/pages/geo-book/">https://www.wowagent.top/pages/geo-book/</a> ｜ 仓库：<a href="https://github.com/yuanxujia8090/geo-book">github.com/yuanxujia8090/geo-book</a> ｜ 技术支持：<a href="https://www.otlume.com">Otlume</a> ｜ <a href="https://www.wowagent.top">圆点 Agent 栈</a></p>
+<p style="margin:0"><strong>来源</strong>：<a href="https://www.wowagent.top/pages/geo-book/">https://www.wowagent.top/pages/geo-book/</a> ｜ 仓库：<a href="https://github.com/yuanxujia8090/geo-book">github.com/yuanxujia8090/geo-book</a> ｜ 技术支持：<a href="https://www.otlume.com">Otlume</a> ｜ <a href="https://www.wowagent.top">圆点Agent栈</a></p>
 </div></div>
 </div>
 <nav aria-label="Page navigation" class="nav-wide-wrapper">

@@ -2,6 +2,10 @@
 
 > AI 交叉验证你的品牌时，看的是别人怎么说你。
 
+## 定义
+
+**第三方声量** 是指站外对品牌的提及与描述。AI 交叉验证时看的是别人怎么说你，而不是你自己怎么说。
+
 ## 为什么第三方阵地权重高
 
 - **训练数据层面**：Common Crawl 含数十亿 Reddit 页面；Reddit 还与 OpenAI/Google 签数据授权协议（instantpress.co 梳理）。Wikipedia 估计占 LLM 训练语料 5-15%（presenc.ai 估算，medium 置信）。

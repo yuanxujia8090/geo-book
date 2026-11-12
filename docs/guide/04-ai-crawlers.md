@@ -2,6 +2,10 @@
 
 > 先让机器进得来，才谈得上被引用。这一篇认清主要 AI 爬虫并做出放行/拦截决策。
 
+## 定义
+
+**AI 爬虫** 是指为 AI 产品的训练或实时检索而抓取网页的自动程序。同一家公司的爬虫用途可能完全不同——OpenAI 的 GPTBot 采训练数据、OAI-SearchBot 供 ChatGPT 搜索实时检索，两者的放行与拦截要分开决定。
+
 ## 主要 AI 爬虫名录
 
 | 爬虫 | 归属 | 用途 |
@@ -67,6 +71,24 @@ Allow: /
 **robots 放行 ≠ 真放行**：WAF/CDN（Cloudflare Bot Fight、阿里云 WAF）可对 AI 爬虫 UA 单独返回 403，浏览器里一切正常，站长自己看不出来。必须用真实 UA（GPTBot/ClaudeBot/PerplexityBot）逐个抓一次首页做差异探测。
 
 **X-Robots-Tag 响应头 noindex**：页面源码里看不到，常是 CDN/中间件全局注入，最容易带病上线——检查响应头而不只查 meta。
+
+## 常见问题
+
+**问：GPTBot 和 OAI-SearchBot 要分开设置吗？**
+
+要。两者用途独立：GPTBot 对应训练数据采集，OAI-SearchBot 对应 ChatGPT 搜索的实时检索。放行搜索、拦掉训练是官方支持的做法，只拦一个不会连带影响另一个。
+
+**问：只放行 OAI-SearchBot，站点还能出现在 ChatGPT 回答里吗？**
+
+能出现的范围是搜索类回答。OpenAI 文档写明：选择退出 OAI-SearchBot 的站点不会出现在 ChatGPT 搜索的答案里，但仍可能作为导航链接出现。
+
+**问：改了 robots.txt，多久生效？**
+
+OpenAI 官方说明是搜索场景约 24 小时，其后按抓取节奏更新已抓内容。
+
+**问：ChatGPT-User 是爬虫吗？**
+
+是用户触发的那一类：用户在对话里让 ChatGPT 访问某个页面时才会请求，不是后台批量爬。它对 robots.txt 的处理与其他爬虫不同，别把它当训练爬虫拦。
 
 ## 延伸阅读
 

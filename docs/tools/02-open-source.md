@@ -3,6 +3,10 @@
 > GitHub 高星 GEO 开源项目速查目录（star/许可/活跃度核验于 2026-11-06，GitHub API 一手数据）。
 > 每个项目"优势/不足/场景"的深度分析见 [projects/ 板块](../projects/01-selection-map.md)；本页只做选型索引。
 
+## 定义
+
+**GEO 开源项目目录** 是指按 star、许可与活跃度核验过的开源工具速查表，只解决「有哪些」，不替你做深度评估。
+
 ## 物种分类速览
 
 四类物种（监测平台/实施平台/Agent 技能/研究框架）的判别方法和决策树 → [projects/01-selection-map](../projects/01-selection-map.md)。

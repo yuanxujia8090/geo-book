@@ -28,7 +28,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "coal";
-            window.path_to_searchindex_js = "../searchindex-e4e8339b.js";
+            window.path_to_searchindex_js = "../searchindex-139ed529.js";
         </script>
 <!-- Start loading toc.js asap -->
 <script src="../toc-40a2f85a.js"></script>
@@ -123,7 +123,7 @@
 <span class="fa-svg"><svg viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"></path></svg></span>
 </button>
 </div>
-<h1 class="menu-title">GEO 知识库</h1>
+<div class="menu-title">GEO 知识库</div>
 <div class="right-buttons">
 <a aria-label="Print this book" href="../print.html" title="Print this book">
 <span class="fa-svg" id="print-button"><svg viewbox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"></path></svg></span>
@@ -162,6 +162,8 @@
 <blockquote>
 <p>GEO 领域行为漂移快，静态知识库会过期。这一篇是“活页“：只记已核实的信号，低频维护。</p>
 </blockquote>
+<h2 id="定义"><a class="header" href="#定义">定义</a></h2>
+<p><strong>行业信号日志</strong> 是指只记录已核实变化的动态清单，过时条目标注而不删除，用来判断方法是否过期。</p>
 <h2 id="收录规则先立规矩防止变成信息垃圾场"><a class="header" href="#收录规则先立规矩防止变成信息垃圾场">收录规则（先立规矩，防止变成信息垃圾场）</a></h2>
 <ol>
 <li><strong>只收改变打法的信号</strong>：引擎政策变更、新爬虫名录、索引机制调整、重量级数据集/论文发布。营销软文、“10个技巧“类清单不收。</li>
@@ -202,6 +204,41 @@
 <li><input disabled="" type="checkbox"/> Google AI Overviews 引用来源政策是否进一步收紧</li>
 <li><input disabled="" type="checkbox"/> GEO-Bench 反制机制是否上线生产环境（黑帽窗口期倒计时）</li>
 </ul>
+<h2 id="怎么用这份日志四步"><a class="header" href="#怎么用这份日志四步">怎么用这份日志（四步）</a></h2>
+<p>第一步，<strong>先看置信级</strong>。官方公告与一手实测才当作事实；行业分析与传闻只当线索，不能当依据。判断之前先看这一栏，能省掉大部分误用。</p>
+<p>第二步，<strong>只找「对打法的影响」那一行</strong>。没有这一行的信号，说明写的人没想清它对行动的意义，价值有限。有这一行，就知道该改哪个动作。</p>
+<p>第三步，<strong>每月回到待跟踪清单</strong>。清单里的四项，任何一项出现新证据，就落成正文条目；没证据就继续挂着，不要为了更新而更新。</p>
+<p>第四步，<strong>交叉验证再动手</strong>。一个信号要改你的方法论之前，至少找到两处独立来源。只有一处时，等一个月再看。</p>
+<p>四步不用全做。时间有限时只做前两步，能避开绝大多数误判。</p>
+<h2 id="信号分级的实操尺度"><a class="header" href="#信号分级的实操尺度">信号分级的实操尺度</a></h2>
+<p>置信级不是形容词，它反过来决定你花多少资源跟。</p>
+<ul>
+<li><strong>高</strong>：官方文档、API 字段、可复算的数据集。这类可以直接改方法，改完写进知识库正文。</li>
+<li><strong>中</strong>：厂商自报研究、行业分析、单次实测。这类用来定方向，不直接改结论。要用就先做一次小规模验证。</li>
+<li><strong>低</strong>：传闻、单一来源、未复现的个人实验。这类只记进待跟踪清单，不进正文。</li>
+</ul>
+<p>对比一下常见做法：把「某平台发了一篇研究」直接当成结论传播，两周后原型被推翻，前面写的内容全得改。分级就是为了避开这个循环。</p>
+<p>还有一个容易混淆的点：<strong>热度不等于置信度</strong>。一条帖子有几万浏览，只能说明传播广，不能说明它说的对。日志里同时记热度与置信级，两个维度分开看。</p>
+<h2 id="数字事实本日志的几个锚点"><a class="header" href="#数字事实本日志的几个锚点">数字事实：本日志的几个锚点</a></h2>
+<ul>
+<li><strong>187,818 条</strong>：CN-GEO 数据集的去重引用规模，12 个平台终端，开源可复算。</li>
+<li><strong>12 个</strong>：该数据集覆盖的平台终端数。</li>
+<li><strong>4 项</strong>：当前待跟踪清单的条目数，只在出现新证据时才落地。</li>
+<li><strong>每月一次</strong>：常规维护频率；引擎大版本更新时加密到每周。</li>
+<li><strong>3 条</strong>：首批落地的信号条目数（2026-11-05 建立时）。</li>
+</ul>
+<p>这几个数字合起来说明一件事：这份日志的规模是刻意压小的。信号少而硬，比多而软有用。</p>
+<h2 id="常见问题"><a class="header" href="#常见问题">常见问题</a></h2>
+<p><strong>问：为什么不直接订阅新闻，而要维护这份日志？</strong></p>
+<p>答：新闻量大且多半与打法无关。日志只留「能改变动作」的信号，并且带置信级与影响判断。前者是信息，后者是决策依据。</p>
+<p><strong>问：过时的条目为什么留着不删？</strong></p>
+<p>答：保留判断演变轨迹。半年后回看，你能看到哪些结论被推翻、为什么会推错，这比读到一条新结论有用。</p>
+<p><strong>问：日志多久更新一次？</strong></p>
+<p>答：常规每月一次。引擎大版本更新时临时加密到每周，稳定后回落。没有新信号时不硬凑内容。</p>
+<p><strong>问：能不能只看结论不看过程？</strong></p>
+<p>答：不行。结论会过期，过程（怎么核、用什么口径、哪一步存疑）不会。遇到新场景时，能复用是过程。</p>
+<p><strong>问：中文和外文信源怎么分配？</strong></p>
+<p>答：中文信源看平台生态与信源池变化，外文信源看论文与引擎政策。两类都要看，因为国内打法常滞后于海外半年到一年。</p>
 <h2 id="维护记录"><a class="header" href="#维护记录">维护记录</a></h2>
 <div class="table-wrapper">
 <table>
@@ -231,7 +268,7 @@
 <div class="geo-footer" style="margin-top:48px;padding:18px 20px;border:1px solid var(--kami-border,#e8e6dc);background:var(--kami-parchment,#f5f4ed);border-radius:4px;font-size:14px;color:var(--kami-olive,#504e49);line-height:1.8">
 <p style="margin:0 0 6px"><strong>关于本页</strong>：行业动态信号日志，出自开源知识库《GEO 知识库》（行业动态板块），作者 Aaron（袁旭佳），最后更新 2026-11-06。</p>
 <p style="margin:0 0 6px"><strong>关于《GEO 知识库》</strong>：中文 GEO（Generative Engine Optimization，生成式引擎优化）实践知识库，覆盖 46 章，回答"如何让 ChatGPT、Gemini、Perplexity、豆包、DeepSeek 等 AI 搜索引用你的内容、提及你的品牌"。全书以 GitHub 一手核验数据与公开研究为据，每页标注核验日期。</p>
-<p style="margin:0"><strong>来源</strong>：<a href="https://www.wowagent.top/pages/geo-book/">https://www.wowagent.top/pages/geo-book/</a> ｜ 仓库：<a href="https://github.com/yuanxujia8090/geo-book">github.com/yuanxujia8090/geo-book</a> ｜ 技术支持：<a href="https://www.otlume.com">Otlume</a> ｜ <a href="https://www.wowagent.top">圆点 Agent 栈</a></p>
+<p style="margin:0"><strong>来源</strong>：<a href="https://www.wowagent.top/pages/geo-book/">https://www.wowagent.top/pages/geo-book/</a> ｜ 仓库：<a href="https://github.com/yuanxujia8090/geo-book">github.com/yuanxujia8090/geo-book</a> ｜ 技术支持：<a href="https://www.otlume.com">Otlume</a> ｜ <a href="https://www.wowagent.top">圆点Agent栈</a></p>
 </div></div>
 </div>
 <nav aria-label="Page navigation" class="nav-wide-wrapper">

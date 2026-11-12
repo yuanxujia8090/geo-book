@@ -2,6 +2,10 @@
 
 > robots.txt 放行只是"允许进门"，这一篇解决"门开了但屋里没东西"——JS 渲染、验证、提交索引。
 
+## 定义
+
+**技术可达性** 是指爬虫能否稳定拿到页面正文：机器人规则放行只是第一关，渲染方式、访问验证与索引提交都要过。
+
 ## 关键事实（先记住）
 
 **多数 AI 爬虫不执行 JavaScript**（clienvora 2026 清单结论）：Google 有第二波 headless Chromium 渲染，但 GPTBot/PerplexityBot 等大多只读原始 HTML。React/Vue CSR（客户端渲染）站点的正文对 AI 直接隐身——这是新手最容易踩且完全不自知的坑。

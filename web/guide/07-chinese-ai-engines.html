@@ -28,7 +28,7 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "coal";
-            window.path_to_searchindex_js = "../searchindex-139ed529.js";
+            window.path_to_searchindex_js = "../searchindex-ffb11211.js";
         </script>
 <!-- Start loading toc.js asap -->
 <script src="../toc-40a2f85a.js"></script>
@@ -163,7 +163,7 @@
 <p>中文用户的提问发生在另一个生态：豆包、DeepSeek、Kimi、元宝。信源逻辑与海外完全不同。</p>
 </blockquote>
 <h2 id="定义"><a class="header" href="#定义">定义</a></h2>
-<p><strong>中文 AI 引擎</strong> 是指以中文语料为主、服务中文用户提问的生成式产品，如豆包、DeepSeek、Kimi、腾讯元宝。它们的信源生态与海外差异很大，公众号、头条号、知乎、技术社区各占一块，所以中文 GEO 的重点在内容阵地，不只在官网。</p>
+<p><strong>中文 AI 引擎</strong> 是指以中文语料为主、服务中文用户提问的生成式产品，如豆包、DeepSeek、Kimi、腾讯元宝。它们各自依赖不同的内容池，公众号、头条号、知乎、技术社区各占一块，所以中文 GEO 的重点在阵地，不只在官网。</p>
 <h2 id="中文引擎与信源依赖"><a class="header" href="#中文引擎与信源依赖">中文引擎与信源依赖</a></h2>
 <div class="table-wrapper">
 <table>
@@ -171,34 +171,67 @@
 <tr><th>引擎</th><th>归属</th><th>主要信源生态</th><th>GEO 抓手</th></tr>
 </thead>
 <tbody>
-<tr><td>豆包</td><td>字节</td><td>今日头条、抖音、夸克系内容；自建索引</td><td>头条号/抖音内容矩阵；被今日头条系收录权重高</td></tr>
-<tr><td>DeepSeek</td><td>DeepSeek</td><td>通用中文网页索引，学术/技术容忍度高</td><td>技术社区（CSDN、掘金）、知乎长文</td></tr>
-<tr><td>Kimi</td><td>月之暗面</td><td>长文档解析强；用户上传文件场景多</td><td>结构化长文、可下载 PDF/白皮书</td></tr>
+<tr><td>豆包</td><td>字节</td><td>今日头条、抖音、夸克系内容；自建索引</td><td>头条号与抖音内容矩阵；被今日头条系收录权重高</td></tr>
+<tr><td>DeepSeek</td><td>DeepSeek</td><td>通用中文网页索引，学术与技术内容容忍度高</td><td>技术社区（CSDN、掘金）、知乎长文</td></tr>
+<tr><td>Kimi</td><td>月之暗面</td><td>长文档解析强；用户上传文件场景多</td><td>结构化长文、可下载 PDF 或白皮书</td></tr>
 <tr><td>腾讯元宝</td><td>腾讯</td><td>微信公众号内容独占优势</td><td>公众号文章是被元宝引用的主通道</td></tr>
-<tr><td>文心一言/文小言</td><td>百度</td><td>百家号、百度百科、百度知道</td><td>百度系资产（百科/知道/贴吧）</td></tr>
+<tr><td>文心一言 / 文小言</td><td>百度</td><td>百家号、百度百科、百度知道</td><td>百度系资产（百科、知道、贴吧）</td></tr>
 <tr><td>通义千问</td><td>阿里</td><td>夸克搜索索引</td><td>夸克收录、阿里系内容分发</td></tr>
 </tbody>
 </table>
 </div>
+<h2 id="数字事实五个能对照的锚点"><a class="header" href="#数字事实五个能对照的锚点">数字事实：五个能对照的锚点</a></h2>
+<ul>
+<li><strong>28.1%</strong>：豆包 App 的 iesdouyin 在豆包引用中的占比（CN-GEO 数据集，187,818 条去重引用，置信高）。</li>
+<li><strong>20.5%</strong>：元宝的 qq.com 在元宝引用中的占比（同数据集）。</li>
+<li><strong>29% 到 37.7%</strong>：baidu.com 在百度 AI 引用中的占比（同数据集），Top8 集中度超过 66%。</li>
+<li><strong>1.37%</strong>：品牌官网在全部中文 AI 引用中的占比。对比上面三个数字，就能看出官网在中文生态里的真实位置。</li>
+<li><strong>12 个</strong>：该数据集覆盖的平台终端数。</li>
+</ul>
+<p>这五个数字合起来是一句话：<strong>在中文市场，你先进哪个池子，比你把页面写得多好，更早决定结果。</strong></p>
 <h2 id="中文-geo-的三个结构性差异"><a class="header" href="#中文-geo-的三个结构性差异">中文 GEO 的三个结构性差异</a></h2>
 <ol>
-<li><strong>封闭内容孤岛</strong>：微信公众号、今日头条内容不对通用爬虫开放，对应引擎自有独占信源——想被元宝引用几乎必须发公众号，想被豆包引用要走头条/抖音系。</li>
-<li><strong>百科/问答权重高</strong>：百度百科、百度知道、知乎在中文训练与检索语料中占比大，类似 Wikipedia/Reddit 在英文生态的角色。</li>
-<li><strong>实测数据（一手，置信较高）</strong>：国产六大引擎实测研究（jinghao-leon.github.io/geo-research-cn，2026-08，12 题 × 6 引擎 + 97 次采样）量化了各引擎引用率与信源偏好差异——做中文 GEO 前先跑该报告看你的目标引擎偏好哪类站点。</li>
+<li><strong>封闭内容孤岛</strong>：微信公众号、今日头条的内容不对通用爬虫开放，对应引擎有独占信源。想被元宝引用几乎必须发公众号，想被豆包引用要走头条或抖音系。</li>
+<li><strong>百科与问答权重高</strong>：百度百科、百度知道、知乎在中文训练与检索语料里占比大，承担的是 Wikipedia 与 Reddit 在英文生态里的角色。</li>
+<li><strong>实测数据可参照</strong>：国产六大引擎实测研究（2026-08，12 题乘 6 引擎加 97 次采样）量化了各引擎的引用率与信源偏好。做中文 GEO 前先看这份报告，确认你的目标引擎偏好哪类站点。</li>
 </ol>
 <h2 id="中文内容落地要点"><a class="header" href="#中文内容落地要点">中文内容落地要点</a></h2>
 <ul>
-<li>标题用用户真实提问句式（“XX 是什么”“XX 怎么选”）。</li>
-<li>正文前置 40-80 字自包含答案段（中文引擎切块同样偏好自包含语义块）。</li>
-<li>同一内容按引擎生态分发：官网 + 公众号 + 知乎 + 百家号，多点包围。</li>
-<li>阿里云开发者社区实测方法总结（developer.aliyun.com，2026-07）：问题标题 → 前置 FAQ → 因果链正文 → 权威引用 → 知识图谱钩子，5 步结构与英文结论一致。</li>
+<li>标题用用户真实提问句式，比如「XX 是什么」「XX 怎么选」。</li>
+<li>正文前置 40 到 80 字的自包含答案段。中文引擎切块同样偏好自包含语义块。</li>
+<li>同一内容按引擎生态分发：官网、公众号、知乎、百家号，多点包围。</li>
+<li>阿里云开发者社区的方法总结（2026-07）：问题标题、前置 FAQ、因果链正文、权威引用、知识图谱钩子。五步结构与英文结论一致。</li>
 </ul>
+<h2 id="操作步骤中文市场五步起步"><a class="header" href="#操作步骤中文市场五步起步">操作步骤：中文市场五步起步</a></h2>
+<p>第一步，<strong>先定主池</strong>。看你的品类在哪个引擎里被问最多，再决定主攻哪个内容池。做 B2B 技术选型，知乎与技术社区优先；做消费类，头条与抖音系优先。</p>
+<p>第二步，<strong>查准入条件</strong>。公众号要注册并持续更新，百家号要过新手期，知乎要账号权重。这些前置条件往往比内容质量更早卡住人。</p>
+<p>第三步，<strong>官网先做成事实源</strong>。参数、价格、边界、文档写清楚，让第三方引用你时有落点。别指望官网承担曝光，它只承担核实。</p>
+<p>第四步，<strong>同一件事在三个池子说一遍</strong>。口径必须一致：品牌名、一句话定义、关键数字三处逐字相同。口径漂移比没有内容更糟。</p>
+<p>第五步，<strong>按月看引用域名</strong>。同一个问题问三遍，记录答案引用了谁。引用域名往你控制的阵地迁移，才算有效。</p>
+<p>五步里第一、二步是中文特有。海外不需要选池，中文必须先选。顺序错了，后面每一步都会打在错的池子里。</p>
+<h2 id="一个常见误判"><a class="header" href="#一个常见误判">一个常见误判</a></h2>
+<p>很多人把中文 GEO 当成「在官网加 FAQ 与 Schema」。做完发现提及率没动。</p>
+<p>原因很简单：官网在中文 AI 引用里只占 1.37%。你在 1.37% 的池子里优化到极致，也影响不了另外 98% 的答案。</p>
+<p>正确顺序是反过来：先看目标引擎引谁，再决定把内容做到哪里，最后才回官网补事实源。顺序倒了，投入大、产出小。</p>
+<h2 id="常见问题"><a class="header" href="#常见问题">常见问题</a></h2>
+<p><strong>问：只做官网，中文 GEO 有效吗？</strong></p>
+<p>答：有限。官网承担事实源角色，中文 AI 直接引用官网的比例只有 1.37%。要曝光必须进内容池。</p>
+<p><strong>问：公众号内容 AI 能读到吗？</strong></p>
+<p>答：能，但要通过引擎自己的通道。腾讯元宝对公众号内容有独占优势，通用爬虫抓不到。这也是为什么元宝的 qq.com 占比高达 20.5%。</p>
+<p><strong>问：知乎还值得做吗？</strong></p>
+<p>答：值得。知乎在中文语料里权重高，且内容可被通用爬虫抓取，同时服务多个引擎。缺点是反馈慢，需要长期积累账号权重。</p>
+<p><strong>问：要不要做百家号？</strong></p>
+<p>答：如果目标引擎包含百度 AI，要做。baidu.com 在百度 AI 引用中占 29% 到 37.7%，不做百度系资产基本进不去候选池。</p>
+<p><strong>问：中文和海外能共用一套内容吗？</strong></p>
+<p>答：不能。中文要选池、要账号、要平台规则；海外主要看内容质量与外链。同一篇稿子两边都发，通常两边都不行。</p>
 <h2 id="延伸阅读"><a class="header" href="#延伸阅读">延伸阅读</a></h2>
 <ul>
 <li>中文引擎 GEO 分引擎打法：https://elephane.cn/blog/geo-for-chinese-ai-search/</li>
 <li>国产引擎引用行为实测：https://jinghao-leon.github.io/geo-research-cn/</li>
 <li>中文 GEO 完全指南：https://geoecho.ai/zh/blog/geo-complete-guide/</li>
 <li>5 步落地方法：https://developer.aliyun.com/article/1747511</li>
+<li>CN-GEO 数据集：https://github.com/yaojingang/GEOLab</li>
+<li>国内外结构性差异：<a href="../cn-vs-global/01-structural-differences.html">../cn-vs-global/01-structural-differences.md</a></li>
 </ul>
 <hr/>
 <p><em>上一篇：<a href="06-major-engines.html">主流海外引擎画像</a> ｜ 下一篇：<a href="08-first-audit.html">上手首查</a></em></p>
